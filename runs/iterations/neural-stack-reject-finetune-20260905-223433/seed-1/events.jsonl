@@ -1,0 +1,11 @@
+{"local_errors":728,"minimum_margin":-0.9996431445970942,"seconds":0.001114291,"step":0}
+{"local_errors":276,"minimum_margin":-0.9937829549542023,"seconds":0.180100208,"step":500}
+{"local_errors":52,"minimum_margin":-0.9880381438146635,"seconds":0.364896333,"step":1000}
+{"local_errors":24,"minimum_margin":-0.9660670514041507,"seconds":0.555173916,"step":1500}
+{"local_errors":17,"minimum_margin":-0.9356613228072125,"seconds":0.746643958,"step":2000}
+{"local_errors":9,"minimum_margin":-0.9391803031945232,"seconds":0.936151333,"step":2500}
+{"local_errors":4,"minimum_margin":-0.9143328625774585,"seconds":1.127487458,"step":3000}
+{"local_errors":2,"minimum_margin":-0.7369830003381862,"seconds":1.319306833,"step":3500}
+{"local_errors":2,"minimum_margin":-0.40439602769170624,"seconds":1.5092636659999998,"step":4000}
+{"local_errors":0,"minimum_margin":0.16008928713740883,"seconds":1.701247166,"step":4500}
+{"local_errors":0,"minimum_margin":0.16008928713740883,"seconds":1.7083635830000001,"step":4500}

@@ -1,0 +1,28 @@
+{
+  "composition_baselines": {
+    "all": {
+      "always_one_correct": 9216,
+      "always_zero_correct": 10240,
+      "count": 19456
+    },
+    "two-gate": {
+      "always_one_correct": 5632,
+      "always_zero_correct": 6656,
+      "count": 12288
+    },
+    "xor": {
+      "always_one_correct": 3584,
+      "always_zero_correct": 3584,
+      "count": 7168
+    }
+  },
+  "independent_labels": 31744,
+  "initializations_verified": 2,
+  "prior_checkpoints_unchanged": 29,
+  "scores_reproduced": true,
+  "selected_sha256": {
+    "1": "faf66844d380f7a856c65e1a54ed19e2467d55be6110c878e2db2cbc2ba50417",
+    "2": "53d58070c5080eaf5bccca43632b7a987630ede3593ff45efa450daae60982cd"
+  },
+  "warm_start": false
+}

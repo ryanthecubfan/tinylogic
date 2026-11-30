@@ -1,0 +1,24 @@
+{
+  "architecture": "named-raw-rnn-v1",
+  "batch": 32,
+  "clip": 1,
+  "dataset_sha256": "0d00cc0778b99ced8c5e4fe0265ebdd5bdfa6e13440ce5440511f59798291d09",
+  "hidden": 64,
+  "optimizer": "Adam",
+  "parameters": 6401,
+  "parent": null,
+  "plan": "experiments/named-raw-rnn-plan.md",
+  "rate": 0.001,
+  "sampling_seed_base": 101200,
+  "seeds": [
+    1,
+    2
+  ],
+  "selection": "training correct then mean final loss",
+  "stage_limits": [
+    10000,
+    15000
+  ],
+  "stage_seconds": 120,
+  "supervision": "final-answer-only"
+}

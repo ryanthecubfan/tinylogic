@@ -1,0 +1,28 @@
+{
+  "architecture": "named-raw-rnn-v1",
+  "batch": 32,
+  "clip": 1,
+  "composition": true,
+  "dataset_sha256": "10bb33b879679122a571760207ef479676b6607b571e609f61a8d00719917b82",
+  "hidden": 64,
+  "optimizer": "Adam",
+  "parameters": 6401,
+  "parents": {
+    "runs/iterations/named-raw-rnn-20260906-044621.807713000/seed-1/selected.json": "faf66844d380f7a856c65e1a54ed19e2467d55be6110c878e2db2cbc2ba50417",
+    "runs/iterations/named-raw-rnn-20260906-044621.807713000/seed-2/selected.json": "53d58070c5080eaf5bccca43632b7a987630ede3593ff45efa450daae60982cd"
+  },
+  "plan": "experiments/named-raw-rnn-plan.md",
+  "rate": 0.001,
+  "sampling_seed_base": 101200,
+  "seeds": [
+    1,
+    2
+  ],
+  "selection": "training correct then mean final loss",
+  "stage_limits": [
+    15000,
+    15000
+  ],
+  "stage_seconds": 180,
+  "supervision": "final-answer-only"
+}

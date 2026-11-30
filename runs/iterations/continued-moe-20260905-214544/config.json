@@ -1,0 +1,11 @@
+{
+  "architecture": "dense-moe",
+  "max_seconds": 240,
+  "max_steps": 250000,
+  "parameters": 14392,
+  "parent": "runs/iterations/diverse-moe-20260905-214118",
+  "parent_checkpoint_sha256": "47acbc8543ce8a39524b40aca10d9f329a38cef8d88c99f35e5a0b0c852d2e34",
+  "parent_step": 185000,
+  "rate_schedule": "linear .0001 to .00001",
+  "training_ops_max": 10
+}

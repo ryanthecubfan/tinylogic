@@ -1,0 +1,16 @@
+{
+  "local_count": 446976,
+  "local_errors": 0,
+  "minimum_margin": 0.1406534973096461,
+  "parameters": 5198,
+  "register_width": 8,
+  "score": {
+    "count": 25344,
+    "correct": 25344,
+    "runtime_errors": 0,
+    "failures": []
+  },
+  "supervision": "local actions and input lookup; not final-answer-only",
+  "training_seconds": 14.913186166,
+  "updates": 10500
+}

@@ -1,0 +1,168 @@
+{
+  "trial_id": "trial-20260905-195850.170727000",
+  "evaluation_hash": "3ec9ea1465b5b93e0cb7838ac7fa2abb6ae0e54909252dd27450539fd841fde4",
+  "selection_rule": "highest development accuracy, then lowest loss, then earliest snapshot order",
+  "scope": "known-shape single-output development only; reserved test groups untouched",
+  "checkpoints": [
+    {
+      "snapshot": {
+        "file": "minute-000.json",
+        "label": "Initialization · minute 0",
+        "step": 0,
+        "seconds": 0,
+        "minute": 0
+      },
+      "development": {
+        "group": "development",
+        "count": 78,
+        "bits": 78,
+        "correct": 37,
+        "correct_bits": 37,
+        "loss": 0.7131499753979603,
+        "exact_accuracy": 0.47435897435897434,
+        "bit_accuracy": 0.47435897435897434,
+        "all_zero_exact_accuracy": 0.5,
+        "failures": [
+          {
+            "program": "0\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "(!0)\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "(0\u00260)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "(1\u00260)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "(1\u00261)\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "(0|0)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "snapshot": {
+        "file": "minute-001.json",
+        "label": "Minute 1",
+        "step": 200127,
+        "seconds": 60.000056923000734,
+        "minute": 1
+      },
+      "development": {
+        "group": "development",
+        "count": 78,
+        "bits": 78,
+        "correct": 78,
+        "correct_bits": 78,
+        "loss": 0.000052183052369632494,
+        "exact_accuracy": 1,
+        "bit_accuracy": 1,
+        "all_zero_exact_accuracy": 0.5,
+        "failures": []
+      }
+    },
+    {
+      "snapshot": {
+        "file": "minute-002.json",
+        "label": "Minute 2",
+        "step": 387669,
+        "seconds": 120.00013862299734,
+        "minute": 2
+      },
+      "development": {
+        "group": "development",
+        "count": 78,
+        "bits": 78,
+        "correct": 78,
+        "correct_bits": 78,
+        "loss": 0.000009664435702174199,
+        "exact_accuracy": 1,
+        "bit_accuracy": 1,
+        "all_zero_exact_accuracy": 0.5,
+        "failures": []
+      }
+    },
+    {
+      "snapshot": {
+        "file": "step-000500000-1788638487679797000.json",
+        "label": "Trial complete",
+        "step": 500000,
+        "seconds": 156.21653535399483,
+        "minute": -1
+      },
+      "development": {
+        "group": "development",
+        "count": 78,
+        "bits": 78,
+        "correct": 78,
+        "correct_bits": 78,
+        "loss": 2.532707470146651e-7,
+        "exact_accuracy": 1,
+        "bit_accuracy": 1,
+        "all_zero_exact_accuracy": 0.5,
+        "failures": []
+      }
+    }
+  ],
+  "best": {
+    "snapshot": {
+      "file": "step-000500000-1788638487679797000.json",
+      "label": "Trial complete",
+      "step": 500000,
+      "seconds": 156.21653535399483,
+      "minute": -1
+    },
+    "development": {
+      "group": "development",
+      "count": 78,
+      "bits": 78,
+      "correct": 78,
+      "correct_bits": 78,
+      "loss": 2.532707470146651e-7,
+      "exact_accuracy": 1,
+      "bit_accuracy": 1,
+      "all_zero_exact_accuracy": 0.5,
+      "failures": []
+    }
+  }
+}

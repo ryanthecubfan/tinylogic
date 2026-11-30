@@ -1,0 +1,57 @@
+{
+  "local_errors": 0,
+  "minimum_margin": 0.07798364099197846,
+  "scores": {
+    "continued-moe-20260905-214544/development": {
+      "count": 2920,
+      "correct": 2920,
+      "loss": 0,
+      "failures": []
+    },
+    "continued-moe-20260905-214544/final-evaluation.json": {
+      "count": 2472,
+      "correct": 2472,
+      "loss": 0,
+      "failures": []
+    },
+    "depth_stress": {
+      "count": 926,
+      "correct": 926,
+      "loss": 0,
+      "failures": []
+    },
+    "diverse-moe-20260905-214118/development": {
+      "count": 536,
+      "correct": 536,
+      "loss": 0,
+      "failures": []
+    },
+    "diverse-moe-20260905-214118/existing-evaluation.json": {
+      "count": 530,
+      "correct": 530,
+      "loss": 0,
+      "failures": []
+    },
+    "diverse-moe-20260905-214118/final-evaluation.json": {
+      "count": 2384,
+      "correct": 2384,
+      "loss": 0,
+      "failures": []
+    },
+    "fresh_final": {
+      "count": 11744,
+      "correct": 11744,
+      "loss": 0,
+      "failures": []
+    },
+    "original": {
+      "count": 530,
+      "correct": 530,
+      "loss": 0,
+      "failures": []
+    }
+  },
+  "seconds": 1.918066084,
+  "seed": 2,
+  "updates": 3000
+}

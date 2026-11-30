@@ -1,0 +1,3733 @@
+{
+  "protocol": "godelquark-moe-v1",
+  "training_shapes": [
+    "?",
+    "(!?)",
+    "(?\u0026?)",
+    "(?|?)",
+    "(!(!?))",
+    "((!?)\u0026?)",
+    "(?\u0026(!?))",
+    "((!?)|?)",
+    "(?|(!?))",
+    "((?\u0026?)\u0026?)",
+    "(?\u0026(?\u0026?))",
+    "((?|?)|?)",
+    "(?|(?|?))",
+    "((?\u0026?)|?)",
+    "(?\u0026(?|?))"
+  ],
+  "examples": [
+    {
+      "program": "0.",
+      "targets": [
+        0
+      ],
+      "group": "development"
+    },
+    {
+      "program": "1.",
+      "targets": [
+        1
+      ],
+      "group": "development"
+    },
+    {
+      "program": "(!0).",
+      "targets": [
+        1
+      ],
+      "group": "development"
+    },
+    {
+      "program": "(!1).",
+      "targets": [
+        0
+      ],
+      "group": "development"
+    },
+    {
+      "program": "(0\u00260).",
+      "targets": [
+        0
+      ],
+      "group": "development"
+    },
+    {
+      "program": "(1\u00260).",
+      "targets": [
+        0
+      ],
+      "group": "development"
+    },
+    {
+      "program": "(0\u00261).",
+      "targets": [
+        0
+      ],
+      "group": "development"
+    },
+    {
+      "program": "(1\u00261).",
+      "targets": [
+        1
+      ],
+      "group": "development"
+    },
+    {
+      "program": "(0|0).",
+      "targets": [
+        0
+      ],
+      "group": "development"
+    },
+    {
+      "program": "(1|0).",
+      "targets": [
+        1
+      ],
+      "group": "development"
+    },
+    {
+      "program": "(0|1).",
+      "targets": [
+        1
+      ],
+      "group": "development"
+    },
+    {
+      "program": "(1|1).",
+      "targets": [
+        1
+      ],
+      "group": "development"
+    },
+    {
+      "program": "(!(!0)).",
+      "targets": [
+        0
+      ],
+      "group": "development"
+    },
+    {
+      "program": "(!(!1)).",
+      "targets": [
+        1
+      ],
+      "group": "development"
+    },
+    {
+      "program": "((!0)\u00260).",
+      "targets": [
+        0
+      ],
+      "group": "development"
+    },
+    {
+      "program": "((!1)\u00260).",
+      "targets": [
+        0
+      ],
+      "group": "development"
+    },
+    {
+      "program": "((!0)\u00261).",
+      "targets": [
+        1
+      ],
+      "group": "development"
+    },
+    {
+      "program": "((!1)\u00261).",
+      "targets": [
+        0
+      ],
+      "group": "development"
+    },
+    {
+      "program": "(0\u0026(!0)).",
+      "targets": [
+        0
+      ],
+      "group": "development"
+    },
+    {
+      "program": "(1\u0026(!0)).",
+      "targets": [
+        1
+      ],
+      "group": "development"
+    },
+    {
+      "program": "(0\u0026(!1)).",
+      "targets": [
+        0
+      ],
+      "group": "development"
+    },
+    {
+      "program": "(1\u0026(!1)).",
+      "targets": [
+        0
+      ],
+      "group": "development"
+    },
+    {
+      "program": "((!0)|0).",
+      "targets": [
+        1
+      ],
+      "group": "development"
+    },
+    {
+      "program": "((!1)|0).",
+      "targets": [
+        0
+      ],
+      "group": "development"
+    },
+    {
+      "program": "((!0)|1).",
+      "targets": [
+        1
+      ],
+      "group": "development"
+    },
+    {
+      "program": "((!1)|1).",
+      "targets": [
+        1
+      ],
+      "group": "development"
+    },
+    {
+      "program": "(0|(!0)).",
+      "targets": [
+        1
+      ],
+      "group": "development"
+    },
+    {
+      "program": "(1|(!0)).",
+      "targets": [
+        1
+      ],
+      "group": "development"
+    },
+    {
+      "program": "(0|(!1)).",
+      "targets": [
+        0
+      ],
+      "group": "development"
+    },
+    {
+      "program": "(1|(!1)).",
+      "targets": [
+        1
+      ],
+      "group": "development"
+    },
+    {
+      "program": "((0\u00260)\u00260).",
+      "targets": [
+        0
+      ],
+      "group": "development"
+    },
+    {
+      "program": "((1\u00260)\u00260).",
+      "targets": [
+        0
+      ],
+      "group": "development"
+    },
+    {
+      "program": "((0\u00261)\u00260).",
+      "targets": [
+        0
+      ],
+      "group": "development"
+    },
+    {
+      "program": "((1\u00261)\u00260).",
+      "targets": [
+        0
+      ],
+      "group": "development"
+    },
+    {
+      "program": "((0\u00260)\u00261).",
+      "targets": [
+        0
+      ],
+      "group": "development"
+    },
+    {
+      "program": "((1\u00260)\u00261).",
+      "targets": [
+        0
+      ],
+      "group": "development"
+    },
+    {
+      "program": "((0\u00261)\u00261).",
+      "targets": [
+        0
+      ],
+      "group": "development"
+    },
+    {
+      "program": "((1\u00261)\u00261).",
+      "targets": [
+        1
+      ],
+      "group": "development"
+    },
+    {
+      "program": "(0\u0026(0\u00260)).",
+      "targets": [
+        0
+      ],
+      "group": "development"
+    },
+    {
+      "program": "(1\u0026(0\u00260)).",
+      "targets": [
+        0
+      ],
+      "group": "development"
+    },
+    {
+      "program": "(0\u0026(1\u00260)).",
+      "targets": [
+        0
+      ],
+      "group": "development"
+    },
+    {
+      "program": "(1\u0026(1\u00260)).",
+      "targets": [
+        0
+      ],
+      "group": "development"
+    },
+    {
+      "program": "(0\u0026(0\u00261)).",
+      "targets": [
+        0
+      ],
+      "group": "development"
+    },
+    {
+      "program": "(1\u0026(0\u00261)).",
+      "targets": [
+        0
+      ],
+      "group": "development"
+    },
+    {
+      "program": "(0\u0026(1\u00261)).",
+      "targets": [
+        0
+      ],
+      "group": "development"
+    },
+    {
+      "program": "(1\u0026(1\u00261)).",
+      "targets": [
+        1
+      ],
+      "group": "development"
+    },
+    {
+      "program": "((0|0)|0).",
+      "targets": [
+        0
+      ],
+      "group": "development"
+    },
+    {
+      "program": "((1|0)|0).",
+      "targets": [
+        1
+      ],
+      "group": "development"
+    },
+    {
+      "program": "((0|1)|0).",
+      "targets": [
+        1
+      ],
+      "group": "development"
+    },
+    {
+      "program": "((1|1)|0).",
+      "targets": [
+        1
+      ],
+      "group": "development"
+    },
+    {
+      "program": "((0|0)|1).",
+      "targets": [
+        1
+      ],
+      "group": "development"
+    },
+    {
+      "program": "((1|0)|1).",
+      "targets": [
+        1
+      ],
+      "group": "development"
+    },
+    {
+      "program": "((0|1)|1).",
+      "targets": [
+        1
+      ],
+      "group": "development"
+    },
+    {
+      "program": "((1|1)|1).",
+      "targets": [
+        1
+      ],
+      "group": "development"
+    },
+    {
+      "program": "(0|(0|0)).",
+      "targets": [
+        0
+      ],
+      "group": "development"
+    },
+    {
+      "program": "(1|(0|0)).",
+      "targets": [
+        1
+      ],
+      "group": "development"
+    },
+    {
+      "program": "(0|(1|0)).",
+      "targets": [
+        1
+      ],
+      "group": "development"
+    },
+    {
+      "program": "(1|(1|0)).",
+      "targets": [
+        1
+      ],
+      "group": "development"
+    },
+    {
+      "program": "(0|(0|1)).",
+      "targets": [
+        1
+      ],
+      "group": "development"
+    },
+    {
+      "program": "(1|(0|1)).",
+      "targets": [
+        1
+      ],
+      "group": "development"
+    },
+    {
+      "program": "(0|(1|1)).",
+      "targets": [
+        1
+      ],
+      "group": "development"
+    },
+    {
+      "program": "(1|(1|1)).",
+      "targets": [
+        1
+      ],
+      "group": "development"
+    },
+    {
+      "program": "((0\u00260)|0).",
+      "targets": [
+        0
+      ],
+      "group": "development"
+    },
+    {
+      "program": "((1\u00260)|0).",
+      "targets": [
+        0
+      ],
+      "group": "development"
+    },
+    {
+      "program": "((0\u00261)|0).",
+      "targets": [
+        0
+      ],
+      "group": "development"
+    },
+    {
+      "program": "((1\u00261)|0).",
+      "targets": [
+        1
+      ],
+      "group": "development"
+    },
+    {
+      "program": "((0\u00260)|1).",
+      "targets": [
+        1
+      ],
+      "group": "development"
+    },
+    {
+      "program": "((1\u00260)|1).",
+      "targets": [
+        1
+      ],
+      "group": "development"
+    },
+    {
+      "program": "((0\u00261)|1).",
+      "targets": [
+        1
+      ],
+      "group": "development"
+    },
+    {
+      "program": "((1\u00261)|1).",
+      "targets": [
+        1
+      ],
+      "group": "development"
+    },
+    {
+      "program": "(0\u0026(0|0)).",
+      "targets": [
+        0
+      ],
+      "group": "development"
+    },
+    {
+      "program": "(1\u0026(0|0)).",
+      "targets": [
+        0
+      ],
+      "group": "development"
+    },
+    {
+      "program": "(0\u0026(1|0)).",
+      "targets": [
+        0
+      ],
+      "group": "development"
+    },
+    {
+      "program": "(1\u0026(1|0)).",
+      "targets": [
+        1
+      ],
+      "group": "development"
+    },
+    {
+      "program": "(0\u0026(0|1)).",
+      "targets": [
+        0
+      ],
+      "group": "development"
+    },
+    {
+      "program": "(1\u0026(0|1)).",
+      "targets": [
+        1
+      ],
+      "group": "development"
+    },
+    {
+      "program": "(0\u0026(1|1)).",
+      "targets": [
+        0
+      ],
+      "group": "development"
+    },
+    {
+      "program": "(1\u0026(1|1)).",
+      "targets": [
+        1
+      ],
+      "group": "development"
+    },
+    {
+      "program": "(!(0\u00260)).",
+      "targets": [
+        1
+      ],
+      "group": "withheld_composition"
+    },
+    {
+      "program": "(!(1\u00260)).",
+      "targets": [
+        1
+      ],
+      "group": "withheld_composition"
+    },
+    {
+      "program": "(!(0\u00261)).",
+      "targets": [
+        1
+      ],
+      "group": "withheld_composition"
+    },
+    {
+      "program": "(!(1\u00261)).",
+      "targets": [
+        0
+      ],
+      "group": "withheld_composition"
+    },
+    {
+      "program": "(!(0|0)).",
+      "targets": [
+        1
+      ],
+      "group": "withheld_composition"
+    },
+    {
+      "program": "(!(1|0)).",
+      "targets": [
+        0
+      ],
+      "group": "withheld_composition"
+    },
+    {
+      "program": "(!(0|1)).",
+      "targets": [
+        0
+      ],
+      "group": "withheld_composition"
+    },
+    {
+      "program": "(!(1|1)).",
+      "targets": [
+        0
+      ],
+      "group": "withheld_composition"
+    },
+    {
+      "program": "((0|0)\u00260).",
+      "targets": [
+        0
+      ],
+      "group": "withheld_composition"
+    },
+    {
+      "program": "((1|0)\u00260).",
+      "targets": [
+        0
+      ],
+      "group": "withheld_composition"
+    },
+    {
+      "program": "((0|1)\u00260).",
+      "targets": [
+        0
+      ],
+      "group": "withheld_composition"
+    },
+    {
+      "program": "((1|1)\u00260).",
+      "targets": [
+        0
+      ],
+      "group": "withheld_composition"
+    },
+    {
+      "program": "((0|0)\u00261).",
+      "targets": [
+        0
+      ],
+      "group": "withheld_composition"
+    },
+    {
+      "program": "((1|0)\u00261).",
+      "targets": [
+        1
+      ],
+      "group": "withheld_composition"
+    },
+    {
+      "program": "((0|1)\u00261).",
+      "targets": [
+        1
+      ],
+      "group": "withheld_composition"
+    },
+    {
+      "program": "((1|1)\u00261).",
+      "targets": [
+        1
+      ],
+      "group": "withheld_composition"
+    },
+    {
+      "program": "(0|(0\u00260)).",
+      "targets": [
+        0
+      ],
+      "group": "withheld_composition"
+    },
+    {
+      "program": "(1|(0\u00260)).",
+      "targets": [
+        1
+      ],
+      "group": "withheld_composition"
+    },
+    {
+      "program": "(0|(1\u00260)).",
+      "targets": [
+        0
+      ],
+      "group": "withheld_composition"
+    },
+    {
+      "program": "(1|(1\u00260)).",
+      "targets": [
+        1
+      ],
+      "group": "withheld_composition"
+    },
+    {
+      "program": "(0|(0\u00261)).",
+      "targets": [
+        0
+      ],
+      "group": "withheld_composition"
+    },
+    {
+      "program": "(1|(0\u00261)).",
+      "targets": [
+        1
+      ],
+      "group": "withheld_composition"
+    },
+    {
+      "program": "(0|(1\u00261)).",
+      "targets": [
+        1
+      ],
+      "group": "withheld_composition"
+    },
+    {
+      "program": "(1|(1\u00261)).",
+      "targets": [
+        1
+      ],
+      "group": "withheld_composition"
+    },
+    {
+      "program": "(!(!(!0))).",
+      "targets": [
+        1
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "(!(!(!1))).",
+      "targets": [
+        0
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "(0\u0026(!(0|0))).",
+      "targets": [
+        0
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "(1\u0026(!(0|0))).",
+      "targets": [
+        1
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "(0\u0026(!(1|0))).",
+      "targets": [
+        0
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "(1\u0026(!(1|0))).",
+      "targets": [
+        0
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "(0\u0026(!(0|1))).",
+      "targets": [
+        0
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "(1\u0026(!(0|1))).",
+      "targets": [
+        0
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "(0\u0026(!(1|1))).",
+      "targets": [
+        0
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "(1\u0026(!(1|1))).",
+      "targets": [
+        0
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "((0\u00260)|((!0)\u00260)).",
+      "targets": [
+        0
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "((1\u00260)|((!0)\u00260)).",
+      "targets": [
+        0
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "((0\u00261)|((!0)\u00260)).",
+      "targets": [
+        0
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "((1\u00261)|((!0)\u00260)).",
+      "targets": [
+        1
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "((0\u00260)|((!1)\u00260)).",
+      "targets": [
+        0
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "((1\u00260)|((!1)\u00260)).",
+      "targets": [
+        0
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "((0\u00261)|((!1)\u00260)).",
+      "targets": [
+        0
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "((1\u00261)|((!1)\u00260)).",
+      "targets": [
+        1
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "((0\u00260)|((!0)\u00261)).",
+      "targets": [
+        1
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "((1\u00260)|((!0)\u00261)).",
+      "targets": [
+        1
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "((0\u00261)|((!0)\u00261)).",
+      "targets": [
+        1
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "((1\u00261)|((!0)\u00261)).",
+      "targets": [
+        1
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "((0\u00260)|((!1)\u00261)).",
+      "targets": [
+        0
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "((1\u00260)|((!1)\u00261)).",
+      "targets": [
+        0
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "((0\u00261)|((!1)\u00261)).",
+      "targets": [
+        0
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "((1\u00261)|((!1)\u00261)).",
+      "targets": [
+        1
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "((0\u0026(0|0))\u0026(!0)).",
+      "targets": [
+        0
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "((1\u0026(0|0))\u0026(!0)).",
+      "targets": [
+        0
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "((0\u0026(1|0))\u0026(!0)).",
+      "targets": [
+        0
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "((1\u0026(1|0))\u0026(!0)).",
+      "targets": [
+        1
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "((0\u0026(0|1))\u0026(!0)).",
+      "targets": [
+        0
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "((1\u0026(0|1))\u0026(!0)).",
+      "targets": [
+        1
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "((0\u0026(1|1))\u0026(!0)).",
+      "targets": [
+        0
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "((1\u0026(1|1))\u0026(!0)).",
+      "targets": [
+        1
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "((0\u0026(0|0))\u0026(!1)).",
+      "targets": [
+        0
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "((1\u0026(0|0))\u0026(!1)).",
+      "targets": [
+        0
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "((0\u0026(1|0))\u0026(!1)).",
+      "targets": [
+        0
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "((1\u0026(1|0))\u0026(!1)).",
+      "targets": [
+        0
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "((0\u0026(0|1))\u0026(!1)).",
+      "targets": [
+        0
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "((1\u0026(0|1))\u0026(!1)).",
+      "targets": [
+        0
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "((0\u0026(1|1))\u0026(!1)).",
+      "targets": [
+        0
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "((1\u0026(1|1))\u0026(!1)).",
+      "targets": [
+        0
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "(!((0\u00260)|(0\u00260))).",
+      "targets": [
+        1
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "(!((1\u00260)|(0\u00260))).",
+      "targets": [
+        1
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "(!((0\u00261)|(0\u00260))).",
+      "targets": [
+        1
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "(!((1\u00261)|(0\u00260))).",
+      "targets": [
+        0
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "(!((0\u00260)|(1\u00260))).",
+      "targets": [
+        1
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "(!((1\u00260)|(1\u00260))).",
+      "targets": [
+        1
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "(!((0\u00261)|(1\u00260))).",
+      "targets": [
+        1
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "(!((1\u00261)|(1\u00260))).",
+      "targets": [
+        0
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "(!((0\u00260)|(0\u00261))).",
+      "targets": [
+        1
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "(!((1\u00260)|(0\u00261))).",
+      "targets": [
+        1
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "(!((0\u00261)|(0\u00261))).",
+      "targets": [
+        1
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "(!((1\u00261)|(0\u00261))).",
+      "targets": [
+        0
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "(!((0\u00260)|(1\u00261))).",
+      "targets": [
+        0
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "(!((1\u00260)|(1\u00261))).",
+      "targets": [
+        0
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "(!((0\u00261)|(1\u00261))).",
+      "targets": [
+        0
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "(!((1\u00261)|(1\u00261))).",
+      "targets": [
+        0
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "((0\u00260)|(0\u00260)).",
+      "targets": [
+        0
+      ],
+      "group": "fresh_composition"
+    },
+    {
+      "program": "((1\u00260)|(0\u00260)).",
+      "targets": [
+        0
+      ],
+      "group": "fresh_composition"
+    },
+    {
+      "program": "((0\u00261)|(0\u00260)).",
+      "targets": [
+        0
+      ],
+      "group": "fresh_composition"
+    },
+    {
+      "program": "((1\u00261)|(0\u00260)).",
+      "targets": [
+        1
+      ],
+      "group": "fresh_composition"
+    },
+    {
+      "program": "((0\u00260)|(1\u00260)).",
+      "targets": [
+        0
+      ],
+      "group": "fresh_composition"
+    },
+    {
+      "program": "((1\u00260)|(1\u00260)).",
+      "targets": [
+        0
+      ],
+      "group": "fresh_composition"
+    },
+    {
+      "program": "((0\u00261)|(1\u00260)).",
+      "targets": [
+        0
+      ],
+      "group": "fresh_composition"
+    },
+    {
+      "program": "((1\u00261)|(1\u00260)).",
+      "targets": [
+        1
+      ],
+      "group": "fresh_composition"
+    },
+    {
+      "program": "((0\u00260)|(0\u00261)).",
+      "targets": [
+        0
+      ],
+      "group": "fresh_composition"
+    },
+    {
+      "program": "((1\u00260)|(0\u00261)).",
+      "targets": [
+        0
+      ],
+      "group": "fresh_composition"
+    },
+    {
+      "program": "((0\u00261)|(0\u00261)).",
+      "targets": [
+        0
+      ],
+      "group": "fresh_composition"
+    },
+    {
+      "program": "((1\u00261)|(0\u00261)).",
+      "targets": [
+        1
+      ],
+      "group": "fresh_composition"
+    },
+    {
+      "program": "((0\u00260)|(1\u00261)).",
+      "targets": [
+        1
+      ],
+      "group": "fresh_composition"
+    },
+    {
+      "program": "((1\u00260)|(1\u00261)).",
+      "targets": [
+        1
+      ],
+      "group": "fresh_composition"
+    },
+    {
+      "program": "((0\u00261)|(1\u00261)).",
+      "targets": [
+        1
+      ],
+      "group": "fresh_composition"
+    },
+    {
+      "program": "((1\u00261)|(1\u00261)).",
+      "targets": [
+        1
+      ],
+      "group": "fresh_composition"
+    },
+    {
+      "program": "((0|0)\u0026(0|0)).",
+      "targets": [
+        0
+      ],
+      "group": "fresh_composition"
+    },
+    {
+      "program": "((1|0)\u0026(0|0)).",
+      "targets": [
+        0
+      ],
+      "group": "fresh_composition"
+    },
+    {
+      "program": "((0|1)\u0026(0|0)).",
+      "targets": [
+        0
+      ],
+      "group": "fresh_composition"
+    },
+    {
+      "program": "((1|1)\u0026(0|0)).",
+      "targets": [
+        0
+      ],
+      "group": "fresh_composition"
+    },
+    {
+      "program": "((0|0)\u0026(1|0)).",
+      "targets": [
+        0
+      ],
+      "group": "fresh_composition"
+    },
+    {
+      "program": "((1|0)\u0026(1|0)).",
+      "targets": [
+        1
+      ],
+      "group": "fresh_composition"
+    },
+    {
+      "program": "((0|1)\u0026(1|0)).",
+      "targets": [
+        1
+      ],
+      "group": "fresh_composition"
+    },
+    {
+      "program": "((1|1)\u0026(1|0)).",
+      "targets": [
+        1
+      ],
+      "group": "fresh_composition"
+    },
+    {
+      "program": "((0|0)\u0026(0|1)).",
+      "targets": [
+        0
+      ],
+      "group": "fresh_composition"
+    },
+    {
+      "program": "((1|0)\u0026(0|1)).",
+      "targets": [
+        1
+      ],
+      "group": "fresh_composition"
+    },
+    {
+      "program": "((0|1)\u0026(0|1)).",
+      "targets": [
+        1
+      ],
+      "group": "fresh_composition"
+    },
+    {
+      "program": "((1|1)\u0026(0|1)).",
+      "targets": [
+        1
+      ],
+      "group": "fresh_composition"
+    },
+    {
+      "program": "((0|0)\u0026(1|1)).",
+      "targets": [
+        0
+      ],
+      "group": "fresh_composition"
+    },
+    {
+      "program": "((1|0)\u0026(1|1)).",
+      "targets": [
+        1
+      ],
+      "group": "fresh_composition"
+    },
+    {
+      "program": "((0|1)\u0026(1|1)).",
+      "targets": [
+        1
+      ],
+      "group": "fresh_composition"
+    },
+    {
+      "program": "((1|1)\u0026(1|1)).",
+      "targets": [
+        1
+      ],
+      "group": "fresh_composition"
+    },
+    {
+      "program": "(!((!0)\u00260)).",
+      "targets": [
+        1
+      ],
+      "group": "fresh_composition"
+    },
+    {
+      "program": "(!((!1)\u00260)).",
+      "targets": [
+        1
+      ],
+      "group": "fresh_composition"
+    },
+    {
+      "program": "(!((!0)\u00261)).",
+      "targets": [
+        0
+      ],
+      "group": "fresh_composition"
+    },
+    {
+      "program": "(!((!1)\u00261)).",
+      "targets": [
+        1
+      ],
+      "group": "fresh_composition"
+    },
+    {
+      "program": "(!(0|(!0))).",
+      "targets": [
+        0
+      ],
+      "group": "fresh_composition"
+    },
+    {
+      "program": "(!(1|(!0))).",
+      "targets": [
+        0
+      ],
+      "group": "fresh_composition"
+    },
+    {
+      "program": "(!(0|(!1))).",
+      "targets": [
+        1
+      ],
+      "group": "fresh_composition"
+    },
+    {
+      "program": "(!(1|(!1))).",
+      "targets": [
+        0
+      ],
+      "group": "fresh_composition"
+    },
+    {
+      "program": "((!(0\u00260))|0).",
+      "targets": [
+        1
+      ],
+      "group": "fresh_composition"
+    },
+    {
+      "program": "((!(1\u00260))|0).",
+      "targets": [
+        1
+      ],
+      "group": "fresh_composition"
+    },
+    {
+      "program": "((!(0\u00261))|0).",
+      "targets": [
+        1
+      ],
+      "group": "fresh_composition"
+    },
+    {
+      "program": "((!(1\u00261))|0).",
+      "targets": [
+        0
+      ],
+      "group": "fresh_composition"
+    },
+    {
+      "program": "((!(0\u00260))|1).",
+      "targets": [
+        1
+      ],
+      "group": "fresh_composition"
+    },
+    {
+      "program": "((!(1\u00260))|1).",
+      "targets": [
+        1
+      ],
+      "group": "fresh_composition"
+    },
+    {
+      "program": "((!(0\u00261))|1).",
+      "targets": [
+        1
+      ],
+      "group": "fresh_composition"
+    },
+    {
+      "program": "((!(1\u00261))|1).",
+      "targets": [
+        1
+      ],
+      "group": "fresh_composition"
+    },
+    {
+      "program": "(0\u0026(!(0\u00260))).",
+      "targets": [
+        0
+      ],
+      "group": "fresh_composition"
+    },
+    {
+      "program": "(1\u0026(!(0\u00260))).",
+      "targets": [
+        1
+      ],
+      "group": "fresh_composition"
+    },
+    {
+      "program": "(0\u0026(!(1\u00260))).",
+      "targets": [
+        0
+      ],
+      "group": "fresh_composition"
+    },
+    {
+      "program": "(1\u0026(!(1\u00260))).",
+      "targets": [
+        1
+      ],
+      "group": "fresh_composition"
+    },
+    {
+      "program": "(0\u0026(!(0\u00261))).",
+      "targets": [
+        0
+      ],
+      "group": "fresh_composition"
+    },
+    {
+      "program": "(1\u0026(!(0\u00261))).",
+      "targets": [
+        1
+      ],
+      "group": "fresh_composition"
+    },
+    {
+      "program": "(0\u0026(!(1\u00261))).",
+      "targets": [
+        0
+      ],
+      "group": "fresh_composition"
+    },
+    {
+      "program": "(1\u0026(!(1\u00261))).",
+      "targets": [
+        0
+      ],
+      "group": "fresh_composition"
+    },
+    {
+      "program": "((!(!0))|0).",
+      "targets": [
+        0
+      ],
+      "group": "fresh_composition"
+    },
+    {
+      "program": "((!(!1))|0).",
+      "targets": [
+        1
+      ],
+      "group": "fresh_composition"
+    },
+    {
+      "program": "((!(!0))|1).",
+      "targets": [
+        1
+      ],
+      "group": "fresh_composition"
+    },
+    {
+      "program": "((!(!1))|1).",
+      "targets": [
+        1
+      ],
+      "group": "fresh_composition"
+    },
+    {
+      "program": "(0|(!(!0))).",
+      "targets": [
+        0
+      ],
+      "group": "fresh_composition"
+    },
+    {
+      "program": "(1|(!(!0))).",
+      "targets": [
+        1
+      ],
+      "group": "fresh_composition"
+    },
+    {
+      "program": "(0|(!(!1))).",
+      "targets": [
+        1
+      ],
+      "group": "fresh_composition"
+    },
+    {
+      "program": "(1|(!(!1))).",
+      "targets": [
+        1
+      ],
+      "group": "fresh_composition"
+    },
+    {
+      "program": "((0\u00260)\u0026(0|0)).",
+      "targets": [
+        0
+      ],
+      "group": "fresh_composition"
+    },
+    {
+      "program": "((1\u00260)\u0026(0|0)).",
+      "targets": [
+        0
+      ],
+      "group": "fresh_composition"
+    },
+    {
+      "program": "((0\u00261)\u0026(0|0)).",
+      "targets": [
+        0
+      ],
+      "group": "fresh_composition"
+    },
+    {
+      "program": "((1\u00261)\u0026(0|0)).",
+      "targets": [
+        0
+      ],
+      "group": "fresh_composition"
+    },
+    {
+      "program": "((0\u00260)\u0026(1|0)).",
+      "targets": [
+        0
+      ],
+      "group": "fresh_composition"
+    },
+    {
+      "program": "((1\u00260)\u0026(1|0)).",
+      "targets": [
+        0
+      ],
+      "group": "fresh_composition"
+    },
+    {
+      "program": "((0\u00261)\u0026(1|0)).",
+      "targets": [
+        0
+      ],
+      "group": "fresh_composition"
+    },
+    {
+      "program": "((1\u00261)\u0026(1|0)).",
+      "targets": [
+        1
+      ],
+      "group": "fresh_composition"
+    },
+    {
+      "program": "((0\u00260)\u0026(0|1)).",
+      "targets": [
+        0
+      ],
+      "group": "fresh_composition"
+    },
+    {
+      "program": "((1\u00260)\u0026(0|1)).",
+      "targets": [
+        0
+      ],
+      "group": "fresh_composition"
+    },
+    {
+      "program": "((0\u00261)\u0026(0|1)).",
+      "targets": [
+        0
+      ],
+      "group": "fresh_composition"
+    },
+    {
+      "program": "((1\u00261)\u0026(0|1)).",
+      "targets": [
+        1
+      ],
+      "group": "fresh_composition"
+    },
+    {
+      "program": "((0\u00260)\u0026(1|1)).",
+      "targets": [
+        0
+      ],
+      "group": "fresh_composition"
+    },
+    {
+      "program": "((1\u00260)\u0026(1|1)).",
+      "targets": [
+        0
+      ],
+      "group": "fresh_composition"
+    },
+    {
+      "program": "((0\u00261)\u0026(1|1)).",
+      "targets": [
+        0
+      ],
+      "group": "fresh_composition"
+    },
+    {
+      "program": "((1\u00261)\u0026(1|1)).",
+      "targets": [
+        1
+      ],
+      "group": "fresh_composition"
+    },
+    {
+      "program": "((0|0)|(0\u00260)).",
+      "targets": [
+        0
+      ],
+      "group": "fresh_composition"
+    },
+    {
+      "program": "((1|0)|(0\u00260)).",
+      "targets": [
+        1
+      ],
+      "group": "fresh_composition"
+    },
+    {
+      "program": "((0|1)|(0\u00260)).",
+      "targets": [
+        1
+      ],
+      "group": "fresh_composition"
+    },
+    {
+      "program": "((1|1)|(0\u00260)).",
+      "targets": [
+        1
+      ],
+      "group": "fresh_composition"
+    },
+    {
+      "program": "((0|0)|(1\u00260)).",
+      "targets": [
+        0
+      ],
+      "group": "fresh_composition"
+    },
+    {
+      "program": "((1|0)|(1\u00260)).",
+      "targets": [
+        1
+      ],
+      "group": "fresh_composition"
+    },
+    {
+      "program": "((0|1)|(1\u00260)).",
+      "targets": [
+        1
+      ],
+      "group": "fresh_composition"
+    },
+    {
+      "program": "((1|1)|(1\u00260)).",
+      "targets": [
+        1
+      ],
+      "group": "fresh_composition"
+    },
+    {
+      "program": "((0|0)|(0\u00261)).",
+      "targets": [
+        0
+      ],
+      "group": "fresh_composition"
+    },
+    {
+      "program": "((1|0)|(0\u00261)).",
+      "targets": [
+        1
+      ],
+      "group": "fresh_composition"
+    },
+    {
+      "program": "((0|1)|(0\u00261)).",
+      "targets": [
+        1
+      ],
+      "group": "fresh_composition"
+    },
+    {
+      "program": "((1|1)|(0\u00261)).",
+      "targets": [
+        1
+      ],
+      "group": "fresh_composition"
+    },
+    {
+      "program": "((0|0)|(1\u00261)).",
+      "targets": [
+        1
+      ],
+      "group": "fresh_composition"
+    },
+    {
+      "program": "((1|0)|(1\u00261)).",
+      "targets": [
+        1
+      ],
+      "group": "fresh_composition"
+    },
+    {
+      "program": "((0|1)|(1\u00261)).",
+      "targets": [
+        1
+      ],
+      "group": "fresh_composition"
+    },
+    {
+      "program": "((1|1)|(1\u00261)).",
+      "targets": [
+        1
+      ],
+      "group": "fresh_composition"
+    },
+    {
+      "program": "(((!0)\u00260)|(0|0)).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(((!1)\u00260)|(0|0)).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(((!0)\u00261)|(0|0)).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(((!1)\u00261)|(0|0)).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(((!0)\u00260)|(1|0)).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(((!1)\u00260)|(1|0)).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(((!0)\u00261)|(1|0)).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(((!1)\u00261)|(1|0)).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(((!0)\u00260)|(0|1)).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(((!1)\u00260)|(0|1)).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(((!0)\u00261)|(0|1)).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(((!1)\u00261)|(0|1)).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(((!0)\u00260)|(1|1)).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(((!1)\u00260)|(1|1)).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(((!0)\u00261)|(1|1)).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(((!1)\u00261)|(1|1)).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(0\u0026((0\u00260)\u0026(!0))).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(1\u0026((0\u00260)\u0026(!0))).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(0\u0026((1\u00260)\u0026(!0))).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(1\u0026((1\u00260)\u0026(!0))).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(0\u0026((0\u00261)\u0026(!0))).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(1\u0026((0\u00261)\u0026(!0))).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(0\u0026((1\u00261)\u0026(!0))).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(1\u0026((1\u00261)\u0026(!0))).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(0\u0026((0\u00260)\u0026(!1))).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(1\u0026((0\u00260)\u0026(!1))).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(0\u0026((1\u00260)\u0026(!1))).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(1\u0026((1\u00260)\u0026(!1))).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(0\u0026((0\u00261)\u0026(!1))).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(1\u0026((0\u00261)\u0026(!1))).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(0\u0026((1\u00261)\u0026(!1))).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(1\u0026((1\u00261)\u0026(!1))).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(0|((0|0)\u00260)).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(1|((0|0)\u00260)).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(0|((1|0)\u00260)).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(1|((1|0)\u00260)).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(0|((0|1)\u00260)).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(1|((0|1)\u00260)).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(0|((1|1)\u00260)).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(1|((1|1)\u00260)).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(0|((0|0)\u00261)).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(1|((0|0)\u00261)).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(0|((1|0)\u00261)).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(1|((1|0)\u00261)).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(0|((0|1)\u00261)).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(1|((0|1)\u00261)).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(0|((1|1)\u00261)).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(1|((1|1)\u00261)).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(!(0\u0026(!(0|0)))).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(!(1\u0026(!(0|0)))).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(!(0\u0026(!(1|0)))).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(!(1\u0026(!(1|0)))).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(!(0\u0026(!(0|1)))).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(!(1\u0026(!(0|1)))).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(!(0\u0026(!(1|1)))).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(!(1\u0026(!(1|1)))).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(!((0|0)\u0026(!0))).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(!((1|0)\u0026(!0))).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(!((0|1)\u0026(!0))).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(!((1|1)\u0026(!0))).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(!((0|0)\u0026(!1))).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(!((1|0)\u0026(!1))).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(!((0|1)\u0026(!1))).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(!((1|1)\u0026(!1))).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((!(!(!0)))\u00260).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((!(!(!1)))\u00260).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((!(!(!0)))\u00261).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((!(!(!1)))\u00261).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((0\u00260)\u0026((0|0)|0)).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((1\u00260)\u0026((0|0)|0)).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((0\u00261)\u0026((0|0)|0)).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((1\u00261)\u0026((0|0)|0)).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((0\u00260)\u0026((1|0)|0)).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((1\u00260)\u0026((1|0)|0)).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((0\u00261)\u0026((1|0)|0)).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((1\u00261)\u0026((1|0)|0)).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((0\u00260)\u0026((0|1)|0)).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((1\u00260)\u0026((0|1)|0)).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((0\u00261)\u0026((0|1)|0)).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((1\u00261)\u0026((0|1)|0)).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((0\u00260)\u0026((1|1)|0)).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((1\u00260)\u0026((1|1)|0)).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((0\u00261)\u0026((1|1)|0)).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((1\u00261)\u0026((1|1)|0)).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((0\u00260)\u0026((0|0)|1)).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((1\u00260)\u0026((0|0)|1)).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((0\u00261)\u0026((0|0)|1)).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((1\u00261)\u0026((0|0)|1)).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((0\u00260)\u0026((1|0)|1)).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((1\u00260)\u0026((1|0)|1)).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((0\u00261)\u0026((1|0)|1)).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((1\u00261)\u0026((1|0)|1)).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((0\u00260)\u0026((0|1)|1)).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((1\u00260)\u0026((0|1)|1)).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((0\u00261)\u0026((0|1)|1)).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((1\u00261)\u0026((0|1)|1)).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((0\u00260)\u0026((1|1)|1)).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((1\u00260)\u0026((1|1)|1)).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((0\u00261)\u0026((1|1)|1)).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((1\u00261)\u0026((1|1)|1)).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(!(0\u0026(0\u00260))).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(!(1\u0026(0\u00260))).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(!(0\u0026(1\u00260))).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(!(1\u0026(1\u00260))).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(!(0\u0026(0\u00261))).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(!(1\u0026(0\u00261))).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(!(0\u0026(1\u00261))).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(!(1\u0026(1\u00261))).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((0|0)\u0026(0\u0026(!0))).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((1|0)\u0026(0\u0026(!0))).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((0|1)\u0026(0\u0026(!0))).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((1|1)\u0026(0\u0026(!0))).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((0|0)\u0026(1\u0026(!0))).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((1|0)\u0026(1\u0026(!0))).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((0|1)\u0026(1\u0026(!0))).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((1|1)\u0026(1\u0026(!0))).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((0|0)\u0026(0\u0026(!1))).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((1|0)\u0026(0\u0026(!1))).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((0|1)\u0026(0\u0026(!1))).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((1|1)\u0026(0\u0026(!1))).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((0|0)\u0026(1\u0026(!1))).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((1|0)\u0026(1\u0026(!1))).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((0|1)\u0026(1\u0026(!1))).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((1|1)\u0026(1\u0026(!1))).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((!0)\u0026(!(!0))).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((!1)\u0026(!(!0))).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((!0)\u0026(!(!1))).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((!1)\u0026(!(!1))).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((0|0)\u0026(!(!0))).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((1|0)\u0026(!(!0))).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((0|1)\u0026(!(!0))).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((1|1)\u0026(!(!0))).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((0|0)\u0026(!(!1))).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((1|0)\u0026(!(!1))).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((0|1)\u0026(!(!1))).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((1|1)\u0026(!(!1))).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((!(!0))|(!0)).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((!(!1))|(!0)).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((!(!0))|(!1)).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((!(!1))|(!1)).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(0|(0|((0\u00260)|0))).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(1|(0|((0\u00260)|0))).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(0|(1|((0\u00260)|0))).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(1|(1|((0\u00260)|0))).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(0|(0|((1\u00260)|0))).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(1|(0|((1\u00260)|0))).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(0|(1|((1\u00260)|0))).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(1|(1|((1\u00260)|0))).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(0|(0|((0\u00261)|0))).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(1|(0|((0\u00261)|0))).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(0|(1|((0\u00261)|0))).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(1|(1|((0\u00261)|0))).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(0|(0|((1\u00261)|0))).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(1|(0|((1\u00261)|0))).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(0|(1|((1\u00261)|0))).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(1|(1|((1\u00261)|0))).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(0|(0|((0\u00260)|1))).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(1|(0|((0\u00260)|1))).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(0|(1|((0\u00260)|1))).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(1|(1|((0\u00260)|1))).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(0|(0|((1\u00260)|1))).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(1|(0|((1\u00260)|1))).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(0|(1|((1\u00260)|1))).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(1|(1|((1\u00260)|1))).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(0|(0|((0\u00261)|1))).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(1|(0|((0\u00261)|1))).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(0|(1|((0\u00261)|1))).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(1|(1|((0\u00261)|1))).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(0|(0|((1\u00261)|1))).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(1|(0|((1\u00261)|1))).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(0|(1|((1\u00261)|1))).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(1|(1|((1\u00261)|1))).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((!(!0))\u0026(0|0)).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((!(!1))\u0026(0|0)).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((!(!0))\u0026(1|0)).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((!(!1))\u0026(1|0)).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((!(!0))\u0026(0|1)).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((!(!1))\u0026(0|1)).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((!(!0))\u0026(1|1)).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((!(!1))\u0026(1|1)).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(!(!(0\u0026(!0)))).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(!(!(1\u0026(!0)))).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(!(!(0\u0026(!1)))).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(!(!(1\u0026(!1)))).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((!(!0))\u00260).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((!(!1))\u00260).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((!(!0))\u00261).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((!(!1))\u00261).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(0\u0026((0\u00260)\u0026(0\u00260))).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(1\u0026((0\u00260)\u0026(0\u00260))).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(0\u0026((1\u00260)\u0026(0\u00260))).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(1\u0026((1\u00260)\u0026(0\u00260))).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(0\u0026((0\u00261)\u0026(0\u00260))).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(1\u0026((0\u00261)\u0026(0\u00260))).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(0\u0026((1\u00261)\u0026(0\u00260))).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(1\u0026((1\u00261)\u0026(0\u00260))).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(0\u0026((0\u00260)\u0026(1\u00260))).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(1\u0026((0\u00260)\u0026(1\u00260))).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(0\u0026((1\u00260)\u0026(1\u00260))).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(1\u0026((1\u00260)\u0026(1\u00260))).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(0\u0026((0\u00261)\u0026(1\u00260))).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(1\u0026((0\u00261)\u0026(1\u00260))).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(0\u0026((1\u00261)\u0026(1\u00260))).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(1\u0026((1\u00261)\u0026(1\u00260))).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(0\u0026((0\u00260)\u0026(0\u00261))).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(1\u0026((0\u00260)\u0026(0\u00261))).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(0\u0026((1\u00260)\u0026(0\u00261))).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(1\u0026((1\u00260)\u0026(0\u00261))).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(0\u0026((0\u00261)\u0026(0\u00261))).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(1\u0026((0\u00261)\u0026(0\u00261))).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(0\u0026((1\u00261)\u0026(0\u00261))).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(1\u0026((1\u00261)\u0026(0\u00261))).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(0\u0026((0\u00260)\u0026(1\u00261))).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(1\u0026((0\u00260)\u0026(1\u00261))).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(0\u0026((1\u00260)\u0026(1\u00261))).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(1\u0026((1\u00260)\u0026(1\u00261))).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(0\u0026((0\u00261)\u0026(1\u00261))).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(1\u0026((0\u00261)\u0026(1\u00261))).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(0\u0026((1\u00261)\u0026(1\u00261))).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(1\u0026((1\u00261)\u0026(1\u00261))).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((!(0\u00260))|(!0)).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((!(1\u00260))|(!0)).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((!(0\u00261))|(!0)).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((!(1\u00261))|(!0)).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((!(0\u00260))|(!1)).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((!(1\u00260))|(!1)).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((!(0\u00261))|(!1)).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((!(1\u00261))|(!1)).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(!(!(!(0|0)))).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(!(!(!(1|0)))).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(!(!(!(0|1)))).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(!(!(!(1|1)))).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(!(0|(0|0))).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(!(1|(0|0))).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(!(0|(1|0))).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(!(1|(1|0))).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(!(0|(0|1))).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(!(1|(0|1))).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(!(0|(1|1))).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(!(1|(1|1))).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((0\u0026(!0))|(0\u00260)).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((1\u0026(!0))|(0\u00260)).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((0\u0026(!1))|(0\u00260)).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((1\u0026(!1))|(0\u00260)).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((0\u0026(!0))|(1\u00260)).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((1\u0026(!0))|(1\u00260)).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((0\u0026(!1))|(1\u00260)).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((1\u0026(!1))|(1\u00260)).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((0\u0026(!0))|(0\u00261)).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((1\u0026(!0))|(0\u00261)).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((0\u0026(!1))|(0\u00261)).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((1\u0026(!1))|(0\u00261)).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((0\u0026(!0))|(1\u00261)).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((1\u0026(!0))|(1\u00261)).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((0\u0026(!1))|(1\u00261)).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((1\u0026(!1))|(1\u00261)).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((!(!0))|(0\u00260)).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((!(!1))|(0\u00260)).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((!(!0))|(1\u00260)).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((!(!1))|(1\u00260)).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((!(!0))|(0\u00261)).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((!(!1))|(0\u00261)).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((!(!0))|(1\u00261)).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "((!(!1))|(1\u00261)).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(!(!(0\u0026(0\u00260)))).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(!(!(1\u0026(0\u00260)))).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(!(!(0\u0026(1\u00260)))).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(!(!(1\u0026(1\u00260)))).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(!(!(0\u0026(0\u00261)))).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(!(!(1\u0026(0\u00261)))).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(!(!(0\u0026(1\u00261)))).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(!(!(1\u0026(1\u00261)))).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(!(!(!(!0)))).",
+      "targets": [
+        0
+      ],
+      "group": "moe_unseen"
+    },
+    {
+      "program": "(!(!(!(!1)))).",
+      "targets": [
+        1
+      ],
+      "group": "moe_unseen"
+    }
+  ],
+  "sha256": "356ab91adc3a7b052bae2aa5da0189bfb626f7d4bf1ecb36b08e80bfacbebf4c"
+}

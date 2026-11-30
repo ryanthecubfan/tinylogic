@@ -1,0 +1,9 @@
+{
+  "parent": "runs/iterations/named-raw-rnn-compose-20260906-045047.909657000",
+  "seeds": [
+    1,
+    2
+  ],
+  "update": 15000,
+  "weights_and_optimizer_identical": true
+}

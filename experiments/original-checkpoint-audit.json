@@ -1,0 +1,4274 @@
+{
+  "trial_id": "trial-20260905-185229.282710000",
+  "evaluation_hash": "3ec9ea1465b5b93e0cb7838ac7fa2abb6ae0e54909252dd27450539fd841fde4",
+  "selection_rule": "highest development accuracy, then lowest loss, then earliest snapshot order",
+  "scope": "known-shape single-output development only; reserved test groups untouched",
+  "checkpoints": [
+    {
+      "snapshot": {
+        "file": "minute-000.json",
+        "label": "Initialization · minute 0",
+        "step": 0,
+        "seconds": 0,
+        "minute": 0
+      },
+      "development": {
+        "group": "development",
+        "count": 78,
+        "bits": 78,
+        "correct": 37,
+        "correct_bits": 37,
+        "loss": 0.7131499753979603,
+        "exact_accuracy": 0.47435897435897434,
+        "bit_accuracy": 0.47435897435897434,
+        "all_zero_exact_accuracy": 0.5,
+        "failures": [
+          {
+            "program": "0\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "(!0)\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "(0\u00260)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "(1\u00260)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "(1\u00261)\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "(0|0)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "snapshot": {
+        "file": "minute-001.json",
+        "label": "Minute 1",
+        "step": 196852,
+        "seconds": 60.00037686400002,
+        "minute": 1
+      },
+      "development": {
+        "group": "development",
+        "count": 78,
+        "bits": 78,
+        "correct": 77,
+        "correct_bits": 77,
+        "loss": 0.07902179659176854,
+        "exact_accuracy": 0.9871794871794872,
+        "bit_accuracy": 0.9871794871794872,
+        "all_zero_exact_accuracy": 0.5,
+        "failures": [
+          {
+            "program": "((1\u00261)\u00260)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "snapshot": {
+        "file": "minute-002.json",
+        "label": "Minute 2",
+        "step": 375481,
+        "seconds": 120.00006260599922,
+        "minute": 2
+      },
+      "development": {
+        "group": "development",
+        "count": 78,
+        "bits": 78,
+        "correct": 74,
+        "correct_bits": 74,
+        "loss": 0.2670755982709611,
+        "exact_accuracy": 0.9487179487179487,
+        "bit_accuracy": 0.9487179487179487,
+        "all_zero_exact_accuracy": 0.5,
+        "failures": [
+          {
+            "program": "((!0)\u00260)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "((!1)\u00261)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "((!1)|0)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "((0\u00260)|1)\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "snapshot": {
+        "file": "step-000516368-1788634518452489000.json",
+        "label": "Paused",
+        "step": 516368,
+        "seconds": 167.75377182700402,
+        "minute": -1
+      },
+      "development": {
+        "group": "development",
+        "count": 78,
+        "bits": 78,
+        "correct": 78,
+        "correct_bits": 78,
+        "loss": 0.010334734234823702,
+        "exact_accuracy": 1,
+        "bit_accuracy": 1,
+        "all_zero_exact_accuracy": 0.5,
+        "failures": []
+      }
+    },
+    {
+      "snapshot": {
+        "file": "minute-003.json",
+        "label": "Minute 3",
+        "step": 552987,
+        "seconds": 180.00020881700223,
+        "minute": 3
+      },
+      "development": {
+        "group": "development",
+        "count": 78,
+        "bits": 78,
+        "correct": 75,
+        "correct_bits": 75,
+        "loss": 0.0813952258980773,
+        "exact_accuracy": 0.9615384615384616,
+        "bit_accuracy": 0.9615384615384616,
+        "all_zero_exact_accuracy": 0.5,
+        "failures": [
+          {
+            "program": "((1|0)|0)\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "(0|(1|1))\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "((1\u00261)|0)\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "snapshot": {
+        "file": "minute-004.json",
+        "label": "Minute 4",
+        "step": 731663,
+        "seconds": 240.0002445430001,
+        "minute": 4
+      },
+      "development": {
+        "group": "development",
+        "count": 78,
+        "bits": 78,
+        "correct": 70,
+        "correct_bits": 70,
+        "loss": 0.33018978436851254,
+        "exact_accuracy": 0.8974358974358975,
+        "bit_accuracy": 0.8974358974358975,
+        "all_zero_exact_accuracy": 0.5,
+        "failures": [
+          {
+            "program": "(0|(!0))\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "((1\u00260)\u00261)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "((0|0)|0)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "(0|(1|0))\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "(0|(0|1))\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "(0|(1|1))\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "snapshot": {
+        "file": "minute-005.json",
+        "label": "Minute 5",
+        "step": 912819,
+        "seconds": 300.00040252400333,
+        "minute": 5
+      },
+      "development": {
+        "group": "development",
+        "count": 78,
+        "bits": 78,
+        "correct": 73,
+        "correct_bits": 73,
+        "loss": 0.1992729284462669,
+        "exact_accuracy": 0.9358974358974359,
+        "bit_accuracy": 0.9358974358974359,
+        "all_zero_exact_accuracy": 0.5,
+        "failures": [
+          {
+            "program": "(!(!1))\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "((0|0)|0)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "(1|(0|0))\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "(0|(0|1))\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "(1\u0026(0|1))\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "snapshot": {
+        "file": "minute-006.json",
+        "label": "Minute 6",
+        "step": 1092516,
+        "seconds": 360.00023964199806,
+        "minute": 6
+      },
+      "development": {
+        "group": "development",
+        "count": 78,
+        "bits": 78,
+        "correct": 67,
+        "correct_bits": 67,
+        "loss": 0.4130994401897199,
+        "exact_accuracy": 0.8589743589743589,
+        "bit_accuracy": 0.8589743589743589,
+        "all_zero_exact_accuracy": 0.5,
+        "failures": [
+          {
+            "program": "(!(!1))\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "((!0)\u00261)\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "(0\u0026(!0))\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "((1\u00260)\u00261)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "((0\u00261)\u00261)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "(1\u0026(1\u00261))\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "snapshot": {
+        "file": "minute-007.json",
+        "label": "Minute 7",
+        "step": 1268663,
+        "seconds": 420.0000207919952,
+        "minute": 7
+      },
+      "development": {
+        "group": "development",
+        "count": 78,
+        "bits": 78,
+        "correct": 64,
+        "correct_bits": 64,
+        "loss": 0.6202830987054713,
+        "exact_accuracy": 0.8205128205128205,
+        "bit_accuracy": 0.8205128205128205,
+        "all_zero_exact_accuracy": 0.5,
+        "failures": [
+          {
+            "program": "(!(!0))\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "((!0)\u00261)\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "((!0)|0)\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "((1\u00261)\u00261)\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "(1\u0026(1\u00260))\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "(1\u0026(0\u00261))\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "snapshot": {
+        "file": "minute-008.json",
+        "label": "Minute 8",
+        "step": 1444555,
+        "seconds": 480.00016642698256,
+        "minute": 8
+      },
+      "development": {
+        "group": "development",
+        "count": 78,
+        "bits": 78,
+        "correct": 73,
+        "correct_bits": 73,
+        "loss": 0.26828871286258954,
+        "exact_accuracy": 0.9358974358974359,
+        "bit_accuracy": 0.9358974358974359,
+        "all_zero_exact_accuracy": 0.5,
+        "failures": [
+          {
+            "program": "(1\u0026(!1))\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "(0|(!1))\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "((1\u00260)\u00261)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "((0\u00261)\u00261)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "(1\u0026(0|1))\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "snapshot": {
+        "file": "minute-009.json",
+        "label": "Minute 9",
+        "step": 1620156,
+        "seconds": 540.0001628219914,
+        "minute": 9
+      },
+      "development": {
+        "group": "development",
+        "count": 78,
+        "bits": 78,
+        "correct": 72,
+        "correct_bits": 72,
+        "loss": 0.3177445987449992,
+        "exact_accuracy": 0.9230769230769231,
+        "bit_accuracy": 0.9230769230769231,
+        "all_zero_exact_accuracy": 0.5,
+        "failures": [
+          {
+            "program": "((!0)\u00261)\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "(1\u0026(!1))\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "(0|(!1))\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "((1\u00261)\u00260)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "((0\u00261)\u00261)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "((0\u00261)|0)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "snapshot": {
+        "file": "minute-010.json",
+        "label": "Minute 10",
+        "step": 1795244,
+        "seconds": 600.0000508320018,
+        "minute": 10
+      },
+      "development": {
+        "group": "development",
+        "count": 78,
+        "bits": 78,
+        "correct": 61,
+        "correct_bits": 61,
+        "loss": 0.6201270330841393,
+        "exact_accuracy": 0.782051282051282,
+        "bit_accuracy": 0.782051282051282,
+        "all_zero_exact_accuracy": 0.5,
+        "failures": [
+          {
+            "program": "(0|1)\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "((!0)\u00261)\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "(1\u0026(!1))\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "((!0)|0)\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "((!0)|1)\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "(0|(!0))\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "snapshot": {
+        "file": "minute-011.json",
+        "label": "Minute 11",
+        "step": 1975121,
+        "seconds": 660.0001014029962,
+        "minute": 11
+      },
+      "development": {
+        "group": "development",
+        "count": 78,
+        "bits": 78,
+        "correct": 66,
+        "correct_bits": 66,
+        "loss": 0.4012351327984267,
+        "exact_accuracy": 0.8461538461538461,
+        "bit_accuracy": 0.8461538461538461,
+        "all_zero_exact_accuracy": 0.5,
+        "failures": [
+          {
+            "program": "((!0)\u00260)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "(1\u0026(!1))\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "((!1)|0)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "((1\u00261)\u00261)\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "(1\u0026(1\u00260))\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "((0|0)|1)\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "snapshot": {
+        "file": "minute-012.json",
+        "label": "Minute 12",
+        "step": 2159447,
+        "seconds": 720.0000382559836,
+        "minute": 12
+      },
+      "development": {
+        "group": "development",
+        "count": 78,
+        "bits": 78,
+        "correct": 58,
+        "correct_bits": 58,
+        "loss": 0.7712390982087098,
+        "exact_accuracy": 0.7435897435897436,
+        "bit_accuracy": 0.7435897435897436,
+        "all_zero_exact_accuracy": 0.5,
+        "failures": [
+          {
+            "program": "(0|0)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "(0\u0026(!0))\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "(1\u0026(!0))\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "(0\u0026(!1))\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "((!1)|1)\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "(0|(!0))\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "snapshot": {
+        "file": "minute-013.json",
+        "label": "Minute 13",
+        "step": 2343189,
+        "seconds": 780.0000256099582,
+        "minute": 13
+      },
+      "development": {
+        "group": "development",
+        "count": 78,
+        "bits": 78,
+        "correct": 58,
+        "correct_bits": 58,
+        "loss": 0.7145406613418321,
+        "exact_accuracy": 0.7435897435897436,
+        "bit_accuracy": 0.7435897435897436,
+        "all_zero_exact_accuracy": 0.5,
+        "failures": [
+          {
+            "program": "(1\u00260)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "(0|0)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "(!(!1))\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "((!1)\u00261)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "(1\u0026(!1))\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "(0|(!0))\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "snapshot": {
+        "file": "minute-014.json",
+        "label": "Minute 14",
+        "step": 2527500,
+        "seconds": 840.002645320926,
+        "minute": 14
+      },
+      "development": {
+        "group": "development",
+        "count": 78,
+        "bits": 78,
+        "correct": 62,
+        "correct_bits": 62,
+        "loss": 0.5798286198190779,
+        "exact_accuracy": 0.7948717948717948,
+        "bit_accuracy": 0.7948717948717948,
+        "all_zero_exact_accuracy": 0.5,
+        "failures": [
+          {
+            "program": "((!1)\u00261)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "(1\u0026(!0))\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "(1\u0026(!1))\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "((!0)|0)\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "(0|(!0))\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "(0|(!1))\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "snapshot": {
+        "file": "minute-015.json",
+        "label": "Minute 15",
+        "step": 2708439,
+        "seconds": 900.0002227548933,
+        "minute": 15
+      },
+      "development": {
+        "group": "development",
+        "count": 78,
+        "bits": 78,
+        "correct": 55,
+        "correct_bits": 55,
+        "loss": 0.6667405906800931,
+        "exact_accuracy": 0.7051282051282052,
+        "bit_accuracy": 0.7051282051282052,
+        "all_zero_exact_accuracy": 0.5,
+        "failures": [
+          {
+            "program": "(0\u00260)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "(1\u00260)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "((!0)\u00260)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "((!1)\u00260)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "((!1)\u00261)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "(0\u0026(!0))\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "snapshot": {
+        "file": "minute-016.json",
+        "label": "Minute 16",
+        "step": 2880335,
+        "seconds": 960.0000942078619,
+        "minute": 16
+      },
+      "development": {
+        "group": "development",
+        "count": 78,
+        "bits": 78,
+        "correct": 51,
+        "correct_bits": 51,
+        "loss": 0.8096774213132159,
+        "exact_accuracy": 0.6538461538461539,
+        "bit_accuracy": 0.6538461538461539,
+        "all_zero_exact_accuracy": 0.5,
+        "failures": [
+          {
+            "program": "(1|0)\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "((!1)\u00261)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "(1\u0026(!1))\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "((!1)|0)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "((!1)|1)\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "(1|(!0))\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "snapshot": {
+        "file": "minute-017.json",
+        "label": "Minute 17",
+        "step": 3051021,
+        "seconds": 1020.000252087858,
+        "minute": 17
+      },
+      "development": {
+        "group": "development",
+        "count": 78,
+        "bits": 78,
+        "correct": 58,
+        "correct_bits": 58,
+        "loss": 0.5990725575063395,
+        "exact_accuracy": 0.7435897435897436,
+        "bit_accuracy": 0.7435897435897436,
+        "all_zero_exact_accuracy": 0.5,
+        "failures": [
+          {
+            "program": "((!0)\u00260)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "((!1)\u00260)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "((!1)\u00261)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "(1\u0026(!0))\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "(0\u0026(!1))\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "((!1)|0)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "snapshot": {
+        "file": "minute-018.json",
+        "label": "Minute 18",
+        "step": 3221250,
+        "seconds": 1080.0003625858665,
+        "minute": 18
+      },
+      "development": {
+        "group": "development",
+        "count": 78,
+        "bits": 78,
+        "correct": 54,
+        "correct_bits": 54,
+        "loss": 0.9177738222362013,
+        "exact_accuracy": 0.6923076923076923,
+        "bit_accuracy": 0.6923076923076923,
+        "all_zero_exact_accuracy": 0.5,
+        "failures": [
+          {
+            "program": "(0\u00261)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "((!0)\u00261)\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "((!1)|0)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "((!1)|1)\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "(0|(!1))\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "(1|(!1))\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "snapshot": {
+        "file": "minute-019.json",
+        "label": "Minute 19",
+        "step": 3391467,
+        "seconds": 1140.0001308588794,
+        "minute": 19
+      },
+      "development": {
+        "group": "development",
+        "count": 78,
+        "bits": 78,
+        "correct": 60,
+        "correct_bits": 60,
+        "loss": 0.5941025660193838,
+        "exact_accuracy": 0.7692307692307693,
+        "bit_accuracy": 0.7692307692307693,
+        "all_zero_exact_accuracy": 0.5,
+        "failures": [
+          {
+            "program": "((!1)\u00260)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "((!1)\u00261)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "(0\u0026(!0))\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "(1\u0026(!1))\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "((!0)|0)\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "((!1)|0)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "snapshot": {
+        "file": "minute-020.json",
+        "label": "Minute 20",
+        "step": 3566407,
+        "seconds": 1200.0003271528124,
+        "minute": 20
+      },
+      "development": {
+        "group": "development",
+        "count": 78,
+        "bits": 78,
+        "correct": 59,
+        "correct_bits": 59,
+        "loss": 0.7242031240475044,
+        "exact_accuracy": 0.7564102564102564,
+        "bit_accuracy": 0.7564102564102564,
+        "all_zero_exact_accuracy": 0.5,
+        "failures": [
+          {
+            "program": "(1\u00260)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "((!1)\u00261)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "(1\u0026(!0))\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "((!0)|0)\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "(0|(!0))\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "((0\u00260)\u00261)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "snapshot": {
+        "file": "minute-021.json",
+        "label": "Minute 21",
+        "step": 3743126,
+        "seconds": 1260.0002355148404,
+        "minute": 21
+      },
+      "development": {
+        "group": "development",
+        "count": 78,
+        "bits": 78,
+        "correct": 57,
+        "correct_bits": 57,
+        "loss": 0.6291702707946983,
+        "exact_accuracy": 0.7307692307692307,
+        "bit_accuracy": 0.7307692307692307,
+        "all_zero_exact_accuracy": 0.5,
+        "failures": [
+          {
+            "program": "((!1)\u00261)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "(0\u0026(!0))\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "((!1)|0)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "(0\u0026(0\u00260))\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "(0\u0026(1\u00260))\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "(0\u0026(1\u00261))\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "snapshot": {
+        "file": "minute-022.json",
+        "label": "Minute 22",
+        "step": 3920226,
+        "seconds": 1320.0000414558435,
+        "minute": 22
+      },
+      "development": {
+        "group": "development",
+        "count": 78,
+        "bits": 78,
+        "correct": 57,
+        "correct_bits": 57,
+        "loss": 0.8125776366710684,
+        "exact_accuracy": 0.7307692307692307,
+        "bit_accuracy": 0.7307692307692307,
+        "all_zero_exact_accuracy": 0.5,
+        "failures": [
+          {
+            "program": "(1|0)\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "(!(!1))\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "((!1)\u00260)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "((!0)\u00261)\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "((!1)\u00261)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "(0\u0026(!0))\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "snapshot": {
+        "file": "minute-023.json",
+        "label": "Minute 23",
+        "step": 4097558,
+        "seconds": 1380.0002229938318,
+        "minute": 23
+      },
+      "development": {
+        "group": "development",
+        "count": 78,
+        "bits": 78,
+        "correct": 50,
+        "correct_bits": 50,
+        "loss": 0.9753575572687802,
+        "exact_accuracy": 0.6410256410256411,
+        "bit_accuracy": 0.6410256410256411,
+        "all_zero_exact_accuracy": 0.5,
+        "failures": [
+          {
+            "program": "(1|0)\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "((!0)\u00261)\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "((!1)\u00261)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "(1\u0026(!1))\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "((!0)|0)\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "((!1)|0)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "snapshot": {
+        "file": "minute-024.json",
+        "label": "Minute 24",
+        "step": 4279622,
+        "seconds": 1440.000020204847,
+        "minute": 24
+      },
+      "development": {
+        "group": "development",
+        "count": 78,
+        "bits": 78,
+        "correct": 51,
+        "correct_bits": 51,
+        "loss": 0.7864704135911088,
+        "exact_accuracy": 0.6538461538461539,
+        "bit_accuracy": 0.6538461538461539,
+        "all_zero_exact_accuracy": 0.5,
+        "failures": [
+          {
+            "program": "(1\u00260)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "(1|0)\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "(1|1)\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "((!0)\u00261)\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "(1\u0026(!0))\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "((!0)|0)\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "snapshot": {
+        "file": "minute-025.json",
+        "label": "Minute 25",
+        "step": 4466961,
+        "seconds": 1500.0002506468534,
+        "minute": 25
+      },
+      "development": {
+        "group": "development",
+        "count": 78,
+        "bits": 78,
+        "correct": 53,
+        "correct_bits": 53,
+        "loss": 0.6464109702937731,
+        "exact_accuracy": 0.6794871794871795,
+        "bit_accuracy": 0.6794871794871795,
+        "all_zero_exact_accuracy": 0.5,
+        "failures": [
+          {
+            "program": "(0\u00260)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "(0\u00261)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "(0|1)\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "(!(!1))\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "((!0)\u00261)\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "(1\u0026(!1))\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "snapshot": {
+        "file": "minute-026.json",
+        "label": "Minute 26",
+        "step": 4652382,
+        "seconds": 1560.0003101398422,
+        "minute": 26
+      },
+      "development": {
+        "group": "development",
+        "count": 78,
+        "bits": 78,
+        "correct": 47,
+        "correct_bits": 47,
+        "loss": 0.7752652802232503,
+        "exact_accuracy": 0.6025641025641025,
+        "bit_accuracy": 0.6025641025641025,
+        "all_zero_exact_accuracy": 0.5,
+        "failures": [
+          {
+            "program": "(0|0)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "(1|0)\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "(!(!0))\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "((!1)\u00260)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "((!1)\u00261)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "(0\u0026(!0))\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "snapshot": {
+        "file": "minute-027.json",
+        "label": "Minute 27",
+        "step": 4836338,
+        "seconds": 1620.000079768866,
+        "minute": 27
+      },
+      "development": {
+        "group": "development",
+        "count": 78,
+        "bits": 78,
+        "correct": 52,
+        "correct_bits": 52,
+        "loss": 0.8790387186754349,
+        "exact_accuracy": 0.6666666666666666,
+        "bit_accuracy": 0.6666666666666666,
+        "all_zero_exact_accuracy": 0.5,
+        "failures": [
+          {
+            "program": "(1|0)\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "(0|1)\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "(0\u0026(!0))\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "(1\u0026(!1))\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "((!0)|0)\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "(0|(!0))\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "snapshot": {
+        "file": "minute-028.json",
+        "label": "Minute 28",
+        "step": 5019481,
+        "seconds": 1680.0003300768938,
+        "minute": 28
+      },
+      "development": {
+        "group": "development",
+        "count": 78,
+        "bits": 78,
+        "correct": 52,
+        "correct_bits": 52,
+        "loss": 0.8429394400678252,
+        "exact_accuracy": 0.6666666666666666,
+        "bit_accuracy": 0.6666666666666666,
+        "all_zero_exact_accuracy": 0.5,
+        "failures": [
+          {
+            "program": "(!0)\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "(1\u00261)\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "(1|0)\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "((!1)\u00260)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "((!1)\u00261)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "(0\u0026(!0))\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "snapshot": {
+        "file": "minute-029.json",
+        "label": "Minute 29",
+        "step": 5202526,
+        "seconds": 1740.0001265748554,
+        "minute": 29
+      },
+      "development": {
+        "group": "development",
+        "count": 78,
+        "bits": 78,
+        "correct": 48,
+        "correct_bits": 48,
+        "loss": 0.7388068193514801,
+        "exact_accuracy": 0.6153846153846154,
+        "bit_accuracy": 0.6153846153846154,
+        "all_zero_exact_accuracy": 0.5,
+        "failures": [
+          {
+            "program": "(0\u00260)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "(0\u00261)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "(1\u00261)\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "(1|0)\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "((!0)\u00260)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "((!1)\u00260)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "snapshot": {
+        "file": "minute-030.json",
+        "label": "Minute 30",
+        "step": 5382897,
+        "seconds": 1800.0004268488226,
+        "minute": 30
+      },
+      "development": {
+        "group": "development",
+        "count": 78,
+        "bits": 78,
+        "correct": 40,
+        "correct_bits": 40,
+        "loss": 0.7277391722780236,
+        "exact_accuracy": 0.5128205128205128,
+        "bit_accuracy": 0.5128205128205128,
+        "all_zero_exact_accuracy": 0.5,
+        "failures": [
+          {
+            "program": "(!0)\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "(1\u00261)\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "(1|0)\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "(0|1)\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "(1|1)\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "(!(!1))\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "snapshot": {
+        "file": "minute-031.json",
+        "label": "Minute 31",
+        "step": 5562507,
+        "seconds": 1860.0004726988486,
+        "minute": 31
+      },
+      "development": {
+        "group": "development",
+        "count": 78,
+        "bits": 78,
+        "correct": 51,
+        "correct_bits": 51,
+        "loss": 0.8083730301973058,
+        "exact_accuracy": 0.6538461538461539,
+        "bit_accuracy": 0.6538461538461539,
+        "all_zero_exact_accuracy": 0.5,
+        "failures": [
+          {
+            "program": "(!0)\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "(0\u00260)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "(0\u00261)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "(0|0)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "((!0)\u00260)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "((!1)\u00260)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "snapshot": {
+        "file": "minute-032.json",
+        "label": "Minute 32",
+        "step": 5741895,
+        "seconds": 1920.0003262428365,
+        "minute": 32
+      },
+      "development": {
+        "group": "development",
+        "count": 78,
+        "bits": 78,
+        "correct": 48,
+        "correct_bits": 48,
+        "loss": 1.2086464334440183,
+        "exact_accuracy": 0.6153846153846154,
+        "bit_accuracy": 0.6153846153846154,
+        "all_zero_exact_accuracy": 0.5,
+        "failures": [
+          {
+            "program": "(1\u00261)\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "(1|0)\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "(0|1)\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "((!1)\u00261)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "(1\u0026(!0))\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "(0\u0026(!1))\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "snapshot": {
+        "file": "minute-033.json",
+        "label": "Minute 33",
+        "step": 5920838,
+        "seconds": 1980.0001870498386,
+        "minute": 33
+      },
+      "development": {
+        "group": "development",
+        "count": 78,
+        "bits": 78,
+        "correct": 46,
+        "correct_bits": 46,
+        "loss": 0.7243714707913725,
+        "exact_accuracy": 0.5897435897435898,
+        "bit_accuracy": 0.5897435897435898,
+        "all_zero_exact_accuracy": 0.5,
+        "failures": [
+          {
+            "program": "(1|0)\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "(!(!1))\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "((!0)\u00261)\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "(1\u0026(!0))\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "((!0)|0)\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "((!0)|1)\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "snapshot": {
+        "file": "minute-034.json",
+        "label": "Minute 34",
+        "step": 6099860,
+        "seconds": 2040.0003157238414,
+        "minute": 34
+      },
+      "development": {
+        "group": "development",
+        "count": 78,
+        "bits": 78,
+        "correct": 56,
+        "correct_bits": 56,
+        "loss": 0.6854763765117513,
+        "exact_accuracy": 0.717948717948718,
+        "bit_accuracy": 0.717948717948718,
+        "all_zero_exact_accuracy": 0.5,
+        "failures": [
+          {
+            "program": "(0\u00261)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "(0|0)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "(!(!1))\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "((!0)\u00260)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "(0\u0026(!0))\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "(0\u0026(!1))\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "snapshot": {
+        "file": "minute-035.json",
+        "label": "Minute 35",
+        "step": 6279219,
+        "seconds": 2100.0001297837807,
+        "minute": 35
+      },
+      "development": {
+        "group": "development",
+        "count": 78,
+        "bits": 78,
+        "correct": 49,
+        "correct_bits": 49,
+        "loss": 0.8104933843560388,
+        "exact_accuracy": 0.6282051282051282,
+        "bit_accuracy": 0.6282051282051282,
+        "all_zero_exact_accuracy": 0.5,
+        "failures": [
+          {
+            "program": "(1\u00261)\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "(1|0)\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "(!(!1))\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "(0\u0026(!0))\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "(0|(!1))\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "((0\u00261)\u00260)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "snapshot": {
+        "file": "minute-036.json",
+        "label": "Minute 36",
+        "step": 6454885,
+        "seconds": 2160.000080727757,
+        "minute": 36
+      },
+      "development": {
+        "group": "development",
+        "count": 78,
+        "bits": 78,
+        "correct": 52,
+        "correct_bits": 52,
+        "loss": 1.1789989689920615,
+        "exact_accuracy": 0.6666666666666666,
+        "bit_accuracy": 0.6666666666666666,
+        "all_zero_exact_accuracy": 0.5,
+        "failures": [
+          {
+            "program": "(0\u00260)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "(1\u00260)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "((!0)\u00260)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "((!1)\u00261)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "(0\u0026(!0))\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "(1\u0026(!1))\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "snapshot": {
+        "file": "minute-037.json",
+        "label": "Minute 37",
+        "step": 6630377,
+        "seconds": 2220.0000219596154,
+        "minute": 37
+      },
+      "development": {
+        "group": "development",
+        "count": 78,
+        "bits": 78,
+        "correct": 49,
+        "correct_bits": 49,
+        "loss": 0.8656053742583538,
+        "exact_accuracy": 0.6282051282051282,
+        "bit_accuracy": 0.6282051282051282,
+        "all_zero_exact_accuracy": 0.5,
+        "failures": [
+          {
+            "program": "(1\u00261)\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "(0|0)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "(!(!0))\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "((!0)\u00261)\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "((!1)\u00261)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "(0\u0026(!0))\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "snapshot": {
+        "file": "minute-038.json",
+        "label": "Minute 38",
+        "step": 6805436,
+        "seconds": 2280.000033915644,
+        "minute": 38
+      },
+      "development": {
+        "group": "development",
+        "count": 78,
+        "bits": 78,
+        "correct": 50,
+        "correct_bits": 50,
+        "loss": 1.1113855809058215,
+        "exact_accuracy": 0.6410256410256411,
+        "bit_accuracy": 0.6410256410256411,
+        "all_zero_exact_accuracy": 0.5,
+        "failures": [
+          {
+            "program": "(!0)\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "(!1)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "(1\u00260)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "(1|0)\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "(!(!1))\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "((!1)\u00260)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "snapshot": {
+        "file": "minute-039.json",
+        "label": "Minute 39",
+        "step": 6980511,
+        "seconds": 2340.00013596755,
+        "minute": 39
+      },
+      "development": {
+        "group": "development",
+        "count": 78,
+        "bits": 78,
+        "correct": 52,
+        "correct_bits": 52,
+        "loss": 1.0930862860091526,
+        "exact_accuracy": 0.6666666666666666,
+        "bit_accuracy": 0.6666666666666666,
+        "all_zero_exact_accuracy": 0.5,
+        "failures": [
+          {
+            "program": "(0\u00261)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "((!1)\u00260)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "((!1)\u00261)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "(0\u0026(!1))\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "(0|(!0))\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "((0\u00261)\u00260)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "snapshot": {
+        "file": "minute-040.json",
+        "label": "Minute 40",
+        "step": 7155441,
+        "seconds": 2400.000161217515,
+        "minute": 40
+      },
+      "development": {
+        "group": "development",
+        "count": 78,
+        "bits": 78,
+        "correct": 59,
+        "correct_bits": 59,
+        "loss": 0.5416107858619253,
+        "exact_accuracy": 0.7564102564102564,
+        "bit_accuracy": 0.7564102564102564,
+        "all_zero_exact_accuracy": 0.5,
+        "failures": [
+          {
+            "program": "(1\u00261)\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "((!0)\u00260)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "(1\u0026(!0))\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "(1\u0026(!1))\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "(1|(!0))\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "((1\u00261)\u00260)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "snapshot": {
+        "file": "minute-041.json",
+        "label": "Minute 41",
+        "step": 7330330,
+        "seconds": 2460.0000480194917,
+        "minute": 41
+      },
+      "development": {
+        "group": "development",
+        "count": 78,
+        "bits": 78,
+        "correct": 50,
+        "correct_bits": 50,
+        "loss": 0.7749645169998305,
+        "exact_accuracy": 0.6410256410256411,
+        "bit_accuracy": 0.6410256410256411,
+        "all_zero_exact_accuracy": 0.5,
+        "failures": [
+          {
+            "program": "(0\u00261)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "((!0)\u00261)\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "((!1)\u00261)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "(0\u0026(!1))\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "(1\u0026(!1))\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "((!0)|0)\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "snapshot": {
+        "file": "minute-042.json",
+        "label": "Minute 42",
+        "step": 7505121,
+        "seconds": 2520.000043034444,
+        "minute": 42
+      },
+      "development": {
+        "group": "development",
+        "count": 78,
+        "bits": 78,
+        "correct": 50,
+        "correct_bits": 50,
+        "loss": 0.8070531207190863,
+        "exact_accuracy": 0.6410256410256411,
+        "bit_accuracy": 0.6410256410256411,
+        "all_zero_exact_accuracy": 0.5,
+        "failures": [
+          {
+            "program": "(0\u00261)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "(!(!1))\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "((!0)\u00261)\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "(0\u0026(!0))\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "((!1)|0)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "((!0)|1)\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "snapshot": {
+        "file": "minute-043.json",
+        "label": "Minute 43",
+        "step": 7679783,
+        "seconds": 2580.000133757389,
+        "minute": 43
+      },
+      "development": {
+        "group": "development",
+        "count": 78,
+        "bits": 78,
+        "correct": 52,
+        "correct_bits": 52,
+        "loss": 0.7327629219511388,
+        "exact_accuracy": 0.6666666666666666,
+        "bit_accuracy": 0.6666666666666666,
+        "all_zero_exact_accuracy": 0.5,
+        "failures": [
+          {
+            "program": "(1|0)\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "((!1)\u00261)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "(1\u0026(!0))\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "((!0)|0)\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "((!1)|0)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "(0|(!0))\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "snapshot": {
+        "file": "minute-044.json",
+        "label": "Minute 44",
+        "step": 7854439,
+        "seconds": 2640.0001361403342,
+        "minute": 44
+      },
+      "development": {
+        "group": "development",
+        "count": 78,
+        "bits": 78,
+        "correct": 53,
+        "correct_bits": 53,
+        "loss": 0.8042229008066826,
+        "exact_accuracy": 0.6794871794871795,
+        "bit_accuracy": 0.6794871794871795,
+        "all_zero_exact_accuracy": 0.5,
+        "failures": [
+          {
+            "program": "((!1)\u00261)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "(0\u0026(!1))\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "((!0)|0)\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "(0|(!0))\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "(1|(!0))\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "((1\u00260)\u00261)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "snapshot": {
+        "file": "minute-045.json",
+        "label": "Minute 45",
+        "step": 8028947,
+        "seconds": 2700.0000295842997,
+        "minute": 45
+      },
+      "development": {
+        "group": "development",
+        "count": 78,
+        "bits": 78,
+        "correct": 58,
+        "correct_bits": 58,
+        "loss": 0.6990132185453992,
+        "exact_accuracy": 0.7435897435897436,
+        "bit_accuracy": 0.7435897435897436,
+        "all_zero_exact_accuracy": 0.5,
+        "failures": [
+          {
+            "program": "(!1)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "(1\u00260)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "(0\u00261)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "(1\u0026(!1))\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "((!0)|0)\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "((!1)|1)\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "snapshot": {
+        "file": "minute-046.json",
+        "label": "Minute 46",
+        "step": 8203231,
+        "seconds": 2760.000190062172,
+        "minute": 46
+      },
+      "development": {
+        "group": "development",
+        "count": 78,
+        "bits": 78,
+        "correct": 58,
+        "correct_bits": 58,
+        "loss": 0.8562215845328723,
+        "exact_accuracy": 0.7435897435897436,
+        "bit_accuracy": 0.7435897435897436,
+        "all_zero_exact_accuracy": 0.5,
+        "failures": [
+          {
+            "program": "(!1)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "(1\u00260)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "(0|1)\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "((!0)\u00261)\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "(1\u0026(!1))\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "((!0)|0)\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "snapshot": {
+        "file": "minute-047.json",
+        "label": "Minute 47",
+        "step": 8376911,
+        "seconds": 2820.0000868390653,
+        "minute": 47
+      },
+      "development": {
+        "group": "development",
+        "count": 78,
+        "bits": 78,
+        "correct": 58,
+        "correct_bits": 58,
+        "loss": 0.6696821593908717,
+        "exact_accuracy": 0.7435897435897436,
+        "bit_accuracy": 0.7435897435897436,
+        "all_zero_exact_accuracy": 0.5,
+        "failures": [
+          {
+            "program": "(0|1)\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "(!(!0))\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "((!1)\u00260)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "((!1)\u00261)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "(1\u0026(!1))\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "((!0)|1)\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "snapshot": {
+        "file": "minute-048.json",
+        "label": "Minute 48",
+        "step": 8560981,
+        "seconds": 2880.0001930189756,
+        "minute": 48
+      },
+      "development": {
+        "group": "development",
+        "count": 78,
+        "bits": 78,
+        "correct": 59,
+        "correct_bits": 59,
+        "loss": 0.7293155941067085,
+        "exact_accuracy": 0.7564102564102564,
+        "bit_accuracy": 0.7564102564102564,
+        "all_zero_exact_accuracy": 0.5,
+        "failures": [
+          {
+            "program": "(!1)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "(0|1)\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "((!0)\u00261)\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "((!1)\u00261)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "(1\u0026(!0))\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "(0|(!0))\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "snapshot": {
+        "file": "minute-049.json",
+        "label": "Minute 49",
+        "step": 8744000,
+        "seconds": 2940.000618011952,
+        "minute": 49
+      },
+      "development": {
+        "group": "development",
+        "count": 78,
+        "bits": 78,
+        "correct": 56,
+        "correct_bits": 56,
+        "loss": 0.7535548955289827,
+        "exact_accuracy": 0.717948717948718,
+        "bit_accuracy": 0.717948717948718,
+        "all_zero_exact_accuracy": 0.5,
+        "failures": [
+          {
+            "program": "(0|1)\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "((!0)\u00260)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "((!1)\u00260)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "((!0)\u00261)\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "((!1)\u00261)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "(1\u0026(!1))\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "snapshot": {
+        "file": "minute-050.json",
+        "label": "Minute 50",
+        "step": 8926759,
+        "seconds": 3000.0003131378357,
+        "minute": 50
+      },
+      "development": {
+        "group": "development",
+        "count": 78,
+        "bits": 78,
+        "correct": 66,
+        "correct_bits": 66,
+        "loss": 0.4637705487372793,
+        "exact_accuracy": 0.8461538461538461,
+        "bit_accuracy": 0.8461538461538461,
+        "all_zero_exact_accuracy": 0.5,
+        "failures": [
+          {
+            "program": "(0|0)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "((!0)\u00261)\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "((!0)|0)\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "((!0)|1)\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "(0|(!0))\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "((1\u00261)\u00260)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "snapshot": {
+        "file": "minute-051.json",
+        "label": "Minute 51",
+        "step": 9107653,
+        "seconds": 3060.0002328588166,
+        "minute": 51
+      },
+      "development": {
+        "group": "development",
+        "count": 78,
+        "bits": 78,
+        "correct": 58,
+        "correct_bits": 58,
+        "loss": 0.6289065109150007,
+        "exact_accuracy": 0.7435897435897436,
+        "bit_accuracy": 0.7435897435897436,
+        "all_zero_exact_accuracy": 0.5,
+        "failures": [
+          {
+            "program": "(1\u00260)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "(0\u00261)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "((!0)\u00261)\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "((!1)\u00261)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "(1\u0026(!0))\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "((!0)|0)\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "snapshot": {
+        "file": "minute-052.json",
+        "label": "Minute 52",
+        "step": 9288575,
+        "seconds": 3120.0003273307802,
+        "minute": 52
+      },
+      "development": {
+        "group": "development",
+        "count": 78,
+        "bits": 78,
+        "correct": 46,
+        "correct_bits": 46,
+        "loss": 0.9367345820306326,
+        "exact_accuracy": 0.5897435897435898,
+        "bit_accuracy": 0.5897435897435898,
+        "all_zero_exact_accuracy": 0.5,
+        "failures": [
+          {
+            "program": "(0\u00261)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "(1|0)\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "(!(!1))\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "((!1)\u00261)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "(0\u0026(!1))\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "((!0)|1)\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "snapshot": {
+        "file": "minute-053.json",
+        "label": "Minute 53",
+        "step": 9468718,
+        "seconds": 3180.000034384648,
+        "minute": 53
+      },
+      "development": {
+        "group": "development",
+        "count": 78,
+        "bits": 78,
+        "correct": 58,
+        "correct_bits": 58,
+        "loss": 0.5724283502279278,
+        "exact_accuracy": 0.7435897435897436,
+        "bit_accuracy": 0.7435897435897436,
+        "all_zero_exact_accuracy": 0.5,
+        "failures": [
+          {
+            "program": "(1\u00260)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "((!1)\u00261)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "(1\u0026(!0))\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "((!0)|1)\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "((!1)|1)\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "(0|(!0))\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "snapshot": {
+        "file": "minute-054.json",
+        "label": "Minute 54",
+        "step": 9645729,
+        "seconds": 3240.0000680716103,
+        "minute": 54
+      },
+      "development": {
+        "group": "development",
+        "count": 78,
+        "bits": 78,
+        "correct": 52,
+        "correct_bits": 52,
+        "loss": 0.8205510796765803,
+        "exact_accuracy": 0.6666666666666666,
+        "bit_accuracy": 0.6666666666666666,
+        "all_zero_exact_accuracy": 0.5,
+        "failures": [
+          {
+            "program": "(0\u00261)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "(1\u00261)\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "(0|1)\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "(1|1)\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "((!1)\u00260)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "((!1)\u00261)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "snapshot": {
+        "file": "minute-055.json",
+        "label": "Minute 55",
+        "step": 9823637,
+        "seconds": 3300.0003826166135,
+        "minute": 55
+      },
+      "development": {
+        "group": "development",
+        "count": 78,
+        "bits": 78,
+        "correct": 48,
+        "correct_bits": 48,
+        "loss": 0.933175968882642,
+        "exact_accuracy": 0.6153846153846154,
+        "bit_accuracy": 0.6153846153846154,
+        "all_zero_exact_accuracy": 0.5,
+        "failures": [
+          {
+            "program": "(!1)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "(0\u00261)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "((!1)\u00260)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "((!1)\u00261)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "(0\u0026(!1))\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "(1\u0026(!1))\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "snapshot": {
+        "file": "step-010000000-1788637781297766000.json",
+        "label": "Trial complete",
+        "step": 10000000,
+        "seconds": 3359.560952182551,
+        "minute": -1
+      },
+      "development": {
+        "group": "development",
+        "count": 78,
+        "bits": 78,
+        "correct": 56,
+        "correct_bits": 56,
+        "loss": 0.704222821681371,
+        "exact_accuracy": 0.717948717948718,
+        "bit_accuracy": 0.717948717948718,
+        "all_zero_exact_accuracy": 0.5,
+        "failures": [
+          {
+            "program": "(0\u00261)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "((!1)\u00260)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "(0\u0026(!0))\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "(0\u0026(!1))\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "program": "(1|(!1))\u003e.",
+            "target": [
+              1
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "program": "((1\u00261)\u00260)\u003e.",
+            "target": [
+              0
+            ],
+            "prediction": [
+              1
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "best": {
+    "snapshot": {
+      "file": "step-000516368-1788634518452489000.json",
+      "label": "Paused",
+      "step": 516368,
+      "seconds": 167.75377182700402,
+      "minute": -1
+    },
+    "development": {
+      "group": "development",
+      "count": 78,
+      "bits": 78,
+      "correct": 78,
+      "correct_bits": 78,
+      "loss": 0.010334734234823702,
+      "exact_accuracy": 1,
+      "bit_accuracy": 1,
+      "all_zero_exact_accuracy": 0.5,
+      "failures": []
+    }
+  }
+}

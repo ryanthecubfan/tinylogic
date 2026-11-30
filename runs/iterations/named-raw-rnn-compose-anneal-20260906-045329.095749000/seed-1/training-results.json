@@ -1,0 +1,20 @@
+[
+  {
+    "correct": 13824,
+    "count": 13824,
+    "promoted": true,
+    "seconds": 44.736818459,
+    "selected_step": 16500,
+    "stage": 0,
+    "steps": 16500
+  },
+  {
+    "correct": 22016,
+    "count": 22016,
+    "promoted": true,
+    "seconds": 112.149797292,
+    "selected_step": 27000,
+    "stage": 1,
+    "steps": 27000
+  }
+]

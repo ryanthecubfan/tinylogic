@@ -1,0 +1,1719 @@
+{
+  "protocol": "boolean-v1",
+  "training_shapes": [
+    "?",
+    "(!?)",
+    "(?\u0026?)",
+    "(?|?)",
+    "(!(!?))",
+    "((!?)\u0026?)",
+    "(?\u0026(!?))",
+    "((!?)|?)",
+    "(?|(!?))",
+    "((?\u0026?)\u0026?)",
+    "(?\u0026(?\u0026?))",
+    "((?|?)|?)",
+    "(?|(?|?))",
+    "((?\u0026?)|?)",
+    "(?\u0026(?|?))"
+  ],
+  "examples": [
+    {
+      "program": "0\u003e.",
+      "targets": [
+        0
+      ],
+      "group": "development"
+    },
+    {
+      "program": "1\u003e.",
+      "targets": [
+        1
+      ],
+      "group": "development"
+    },
+    {
+      "program": "(!0)\u003e.",
+      "targets": [
+        1
+      ],
+      "group": "development"
+    },
+    {
+      "program": "(!1)\u003e.",
+      "targets": [
+        0
+      ],
+      "group": "development"
+    },
+    {
+      "program": "(0\u00260)\u003e.",
+      "targets": [
+        0
+      ],
+      "group": "development"
+    },
+    {
+      "program": "(1\u00260)\u003e.",
+      "targets": [
+        0
+      ],
+      "group": "development"
+    },
+    {
+      "program": "(0\u00261)\u003e.",
+      "targets": [
+        0
+      ],
+      "group": "development"
+    },
+    {
+      "program": "(1\u00261)\u003e.",
+      "targets": [
+        1
+      ],
+      "group": "development"
+    },
+    {
+      "program": "(0|0)\u003e.",
+      "targets": [
+        0
+      ],
+      "group": "development"
+    },
+    {
+      "program": "(1|0)\u003e.",
+      "targets": [
+        1
+      ],
+      "group": "development"
+    },
+    {
+      "program": "(0|1)\u003e.",
+      "targets": [
+        1
+      ],
+      "group": "development"
+    },
+    {
+      "program": "(1|1)\u003e.",
+      "targets": [
+        1
+      ],
+      "group": "development"
+    },
+    {
+      "program": "(!(!0))\u003e.",
+      "targets": [
+        0
+      ],
+      "group": "development"
+    },
+    {
+      "program": "(!(!1))\u003e.",
+      "targets": [
+        1
+      ],
+      "group": "development"
+    },
+    {
+      "program": "((!0)\u00260)\u003e.",
+      "targets": [
+        0
+      ],
+      "group": "development"
+    },
+    {
+      "program": "((!1)\u00260)\u003e.",
+      "targets": [
+        0
+      ],
+      "group": "development"
+    },
+    {
+      "program": "((!0)\u00261)\u003e.",
+      "targets": [
+        1
+      ],
+      "group": "development"
+    },
+    {
+      "program": "((!1)\u00261)\u003e.",
+      "targets": [
+        0
+      ],
+      "group": "development"
+    },
+    {
+      "program": "(0\u0026(!0))\u003e.",
+      "targets": [
+        0
+      ],
+      "group": "development"
+    },
+    {
+      "program": "(1\u0026(!0))\u003e.",
+      "targets": [
+        1
+      ],
+      "group": "development"
+    },
+    {
+      "program": "(0\u0026(!1))\u003e.",
+      "targets": [
+        0
+      ],
+      "group": "development"
+    },
+    {
+      "program": "(1\u0026(!1))\u003e.",
+      "targets": [
+        0
+      ],
+      "group": "development"
+    },
+    {
+      "program": "((!0)|0)\u003e.",
+      "targets": [
+        1
+      ],
+      "group": "development"
+    },
+    {
+      "program": "((!1)|0)\u003e.",
+      "targets": [
+        0
+      ],
+      "group": "development"
+    },
+    {
+      "program": "((!0)|1)\u003e.",
+      "targets": [
+        1
+      ],
+      "group": "development"
+    },
+    {
+      "program": "((!1)|1)\u003e.",
+      "targets": [
+        1
+      ],
+      "group": "development"
+    },
+    {
+      "program": "(0|(!0))\u003e.",
+      "targets": [
+        1
+      ],
+      "group": "development"
+    },
+    {
+      "program": "(1|(!0))\u003e.",
+      "targets": [
+        1
+      ],
+      "group": "development"
+    },
+    {
+      "program": "(0|(!1))\u003e.",
+      "targets": [
+        0
+      ],
+      "group": "development"
+    },
+    {
+      "program": "(1|(!1))\u003e.",
+      "targets": [
+        1
+      ],
+      "group": "development"
+    },
+    {
+      "program": "((0\u00260)\u00260)\u003e.",
+      "targets": [
+        0
+      ],
+      "group": "development"
+    },
+    {
+      "program": "((1\u00260)\u00260)\u003e.",
+      "targets": [
+        0
+      ],
+      "group": "development"
+    },
+    {
+      "program": "((0\u00261)\u00260)\u003e.",
+      "targets": [
+        0
+      ],
+      "group": "development"
+    },
+    {
+      "program": "((1\u00261)\u00260)\u003e.",
+      "targets": [
+        0
+      ],
+      "group": "development"
+    },
+    {
+      "program": "((0\u00260)\u00261)\u003e.",
+      "targets": [
+        0
+      ],
+      "group": "development"
+    },
+    {
+      "program": "((1\u00260)\u00261)\u003e.",
+      "targets": [
+        0
+      ],
+      "group": "development"
+    },
+    {
+      "program": "((0\u00261)\u00261)\u003e.",
+      "targets": [
+        0
+      ],
+      "group": "development"
+    },
+    {
+      "program": "((1\u00261)\u00261)\u003e.",
+      "targets": [
+        1
+      ],
+      "group": "development"
+    },
+    {
+      "program": "(0\u0026(0\u00260))\u003e.",
+      "targets": [
+        0
+      ],
+      "group": "development"
+    },
+    {
+      "program": "(1\u0026(0\u00260))\u003e.",
+      "targets": [
+        0
+      ],
+      "group": "development"
+    },
+    {
+      "program": "(0\u0026(1\u00260))\u003e.",
+      "targets": [
+        0
+      ],
+      "group": "development"
+    },
+    {
+      "program": "(1\u0026(1\u00260))\u003e.",
+      "targets": [
+        0
+      ],
+      "group": "development"
+    },
+    {
+      "program": "(0\u0026(0\u00261))\u003e.",
+      "targets": [
+        0
+      ],
+      "group": "development"
+    },
+    {
+      "program": "(1\u0026(0\u00261))\u003e.",
+      "targets": [
+        0
+      ],
+      "group": "development"
+    },
+    {
+      "program": "(0\u0026(1\u00261))\u003e.",
+      "targets": [
+        0
+      ],
+      "group": "development"
+    },
+    {
+      "program": "(1\u0026(1\u00261))\u003e.",
+      "targets": [
+        1
+      ],
+      "group": "development"
+    },
+    {
+      "program": "((0|0)|0)\u003e.",
+      "targets": [
+        0
+      ],
+      "group": "development"
+    },
+    {
+      "program": "((1|0)|0)\u003e.",
+      "targets": [
+        1
+      ],
+      "group": "development"
+    },
+    {
+      "program": "((0|1)|0)\u003e.",
+      "targets": [
+        1
+      ],
+      "group": "development"
+    },
+    {
+      "program": "((1|1)|0)\u003e.",
+      "targets": [
+        1
+      ],
+      "group": "development"
+    },
+    {
+      "program": "((0|0)|1)\u003e.",
+      "targets": [
+        1
+      ],
+      "group": "development"
+    },
+    {
+      "program": "((1|0)|1)\u003e.",
+      "targets": [
+        1
+      ],
+      "group": "development"
+    },
+    {
+      "program": "((0|1)|1)\u003e.",
+      "targets": [
+        1
+      ],
+      "group": "development"
+    },
+    {
+      "program": "((1|1)|1)\u003e.",
+      "targets": [
+        1
+      ],
+      "group": "development"
+    },
+    {
+      "program": "(0|(0|0))\u003e.",
+      "targets": [
+        0
+      ],
+      "group": "development"
+    },
+    {
+      "program": "(1|(0|0))\u003e.",
+      "targets": [
+        1
+      ],
+      "group": "development"
+    },
+    {
+      "program": "(0|(1|0))\u003e.",
+      "targets": [
+        1
+      ],
+      "group": "development"
+    },
+    {
+      "program": "(1|(1|0))\u003e.",
+      "targets": [
+        1
+      ],
+      "group": "development"
+    },
+    {
+      "program": "(0|(0|1))\u003e.",
+      "targets": [
+        1
+      ],
+      "group": "development"
+    },
+    {
+      "program": "(1|(0|1))\u003e.",
+      "targets": [
+        1
+      ],
+      "group": "development"
+    },
+    {
+      "program": "(0|(1|1))\u003e.",
+      "targets": [
+        1
+      ],
+      "group": "development"
+    },
+    {
+      "program": "(1|(1|1))\u003e.",
+      "targets": [
+        1
+      ],
+      "group": "development"
+    },
+    {
+      "program": "((0\u00260)|0)\u003e.",
+      "targets": [
+        0
+      ],
+      "group": "development"
+    },
+    {
+      "program": "((1\u00260)|0)\u003e.",
+      "targets": [
+        0
+      ],
+      "group": "development"
+    },
+    {
+      "program": "((0\u00261)|0)\u003e.",
+      "targets": [
+        0
+      ],
+      "group": "development"
+    },
+    {
+      "program": "((1\u00261)|0)\u003e.",
+      "targets": [
+        1
+      ],
+      "group": "development"
+    },
+    {
+      "program": "((0\u00260)|1)\u003e.",
+      "targets": [
+        1
+      ],
+      "group": "development"
+    },
+    {
+      "program": "((1\u00260)|1)\u003e.",
+      "targets": [
+        1
+      ],
+      "group": "development"
+    },
+    {
+      "program": "((0\u00261)|1)\u003e.",
+      "targets": [
+        1
+      ],
+      "group": "development"
+    },
+    {
+      "program": "((1\u00261)|1)\u003e.",
+      "targets": [
+        1
+      ],
+      "group": "development"
+    },
+    {
+      "program": "(0\u0026(0|0))\u003e.",
+      "targets": [
+        0
+      ],
+      "group": "development"
+    },
+    {
+      "program": "(1\u0026(0|0))\u003e.",
+      "targets": [
+        0
+      ],
+      "group": "development"
+    },
+    {
+      "program": "(0\u0026(1|0))\u003e.",
+      "targets": [
+        0
+      ],
+      "group": "development"
+    },
+    {
+      "program": "(1\u0026(1|0))\u003e.",
+      "targets": [
+        1
+      ],
+      "group": "development"
+    },
+    {
+      "program": "(0\u0026(0|1))\u003e.",
+      "targets": [
+        0
+      ],
+      "group": "development"
+    },
+    {
+      "program": "(1\u0026(0|1))\u003e.",
+      "targets": [
+        1
+      ],
+      "group": "development"
+    },
+    {
+      "program": "(0\u0026(1|1))\u003e.",
+      "targets": [
+        0
+      ],
+      "group": "development"
+    },
+    {
+      "program": "(1\u0026(1|1))\u003e.",
+      "targets": [
+        1
+      ],
+      "group": "development"
+    },
+    {
+      "program": "(!(0\u00260))\u003e.",
+      "targets": [
+        1
+      ],
+      "group": "withheld_composition"
+    },
+    {
+      "program": "(!(1\u00260))\u003e.",
+      "targets": [
+        1
+      ],
+      "group": "withheld_composition"
+    },
+    {
+      "program": "(!(0\u00261))\u003e.",
+      "targets": [
+        1
+      ],
+      "group": "withheld_composition"
+    },
+    {
+      "program": "(!(1\u00261))\u003e.",
+      "targets": [
+        0
+      ],
+      "group": "withheld_composition"
+    },
+    {
+      "program": "(!(0|0))\u003e.",
+      "targets": [
+        1
+      ],
+      "group": "withheld_composition"
+    },
+    {
+      "program": "(!(1|0))\u003e.",
+      "targets": [
+        0
+      ],
+      "group": "withheld_composition"
+    },
+    {
+      "program": "(!(0|1))\u003e.",
+      "targets": [
+        0
+      ],
+      "group": "withheld_composition"
+    },
+    {
+      "program": "(!(1|1))\u003e.",
+      "targets": [
+        0
+      ],
+      "group": "withheld_composition"
+    },
+    {
+      "program": "((0|0)\u00260)\u003e.",
+      "targets": [
+        0
+      ],
+      "group": "withheld_composition"
+    },
+    {
+      "program": "((1|0)\u00260)\u003e.",
+      "targets": [
+        0
+      ],
+      "group": "withheld_composition"
+    },
+    {
+      "program": "((0|1)\u00260)\u003e.",
+      "targets": [
+        0
+      ],
+      "group": "withheld_composition"
+    },
+    {
+      "program": "((1|1)\u00260)\u003e.",
+      "targets": [
+        0
+      ],
+      "group": "withheld_composition"
+    },
+    {
+      "program": "((0|0)\u00261)\u003e.",
+      "targets": [
+        0
+      ],
+      "group": "withheld_composition"
+    },
+    {
+      "program": "((1|0)\u00261)\u003e.",
+      "targets": [
+        1
+      ],
+      "group": "withheld_composition"
+    },
+    {
+      "program": "((0|1)\u00261)\u003e.",
+      "targets": [
+        1
+      ],
+      "group": "withheld_composition"
+    },
+    {
+      "program": "((1|1)\u00261)\u003e.",
+      "targets": [
+        1
+      ],
+      "group": "withheld_composition"
+    },
+    {
+      "program": "(0|(0\u00260))\u003e.",
+      "targets": [
+        0
+      ],
+      "group": "withheld_composition"
+    },
+    {
+      "program": "(1|(0\u00260))\u003e.",
+      "targets": [
+        1
+      ],
+      "group": "withheld_composition"
+    },
+    {
+      "program": "(0|(1\u00260))\u003e.",
+      "targets": [
+        0
+      ],
+      "group": "withheld_composition"
+    },
+    {
+      "program": "(1|(1\u00260))\u003e.",
+      "targets": [
+        1
+      ],
+      "group": "withheld_composition"
+    },
+    {
+      "program": "(0|(0\u00261))\u003e.",
+      "targets": [
+        0
+      ],
+      "group": "withheld_composition"
+    },
+    {
+      "program": "(1|(0\u00261))\u003e.",
+      "targets": [
+        1
+      ],
+      "group": "withheld_composition"
+    },
+    {
+      "program": "(0|(1\u00261))\u003e.",
+      "targets": [
+        1
+      ],
+      "group": "withheld_composition"
+    },
+    {
+      "program": "(1|(1\u00261))\u003e.",
+      "targets": [
+        1
+      ],
+      "group": "withheld_composition"
+    },
+    {
+      "program": "(!(!(!0)))\u003e.",
+      "targets": [
+        1
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "(!(!(!1)))\u003e.",
+      "targets": [
+        0
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "(0\u0026(!(0|0)))\u003e.",
+      "targets": [
+        0
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "(1\u0026(!(0|0)))\u003e.",
+      "targets": [
+        1
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "(0\u0026(!(1|0)))\u003e.",
+      "targets": [
+        0
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "(1\u0026(!(1|0)))\u003e.",
+      "targets": [
+        0
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "(0\u0026(!(0|1)))\u003e.",
+      "targets": [
+        0
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "(1\u0026(!(0|1)))\u003e.",
+      "targets": [
+        0
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "(0\u0026(!(1|1)))\u003e.",
+      "targets": [
+        0
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "(1\u0026(!(1|1)))\u003e.",
+      "targets": [
+        0
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "((0\u00260)|((!0)\u00260))\u003e.",
+      "targets": [
+        0
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "((1\u00260)|((!0)\u00260))\u003e.",
+      "targets": [
+        0
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "((0\u00261)|((!0)\u00260))\u003e.",
+      "targets": [
+        0
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "((1\u00261)|((!0)\u00260))\u003e.",
+      "targets": [
+        1
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "((0\u00260)|((!1)\u00260))\u003e.",
+      "targets": [
+        0
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "((1\u00260)|((!1)\u00260))\u003e.",
+      "targets": [
+        0
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "((0\u00261)|((!1)\u00260))\u003e.",
+      "targets": [
+        0
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "((1\u00261)|((!1)\u00260))\u003e.",
+      "targets": [
+        1
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "((0\u00260)|((!0)\u00261))\u003e.",
+      "targets": [
+        1
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "((1\u00260)|((!0)\u00261))\u003e.",
+      "targets": [
+        1
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "((0\u00261)|((!0)\u00261))\u003e.",
+      "targets": [
+        1
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "((1\u00261)|((!0)\u00261))\u003e.",
+      "targets": [
+        1
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "((0\u00260)|((!1)\u00261))\u003e.",
+      "targets": [
+        0
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "((1\u00260)|((!1)\u00261))\u003e.",
+      "targets": [
+        0
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "((0\u00261)|((!1)\u00261))\u003e.",
+      "targets": [
+        0
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "((1\u00261)|((!1)\u00261))\u003e.",
+      "targets": [
+        1
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "((0\u0026(0|0))\u0026(!0))\u003e.",
+      "targets": [
+        0
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "((1\u0026(0|0))\u0026(!0))\u003e.",
+      "targets": [
+        0
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "((0\u0026(1|0))\u0026(!0))\u003e.",
+      "targets": [
+        0
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "((1\u0026(1|0))\u0026(!0))\u003e.",
+      "targets": [
+        1
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "((0\u0026(0|1))\u0026(!0))\u003e.",
+      "targets": [
+        0
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "((1\u0026(0|1))\u0026(!0))\u003e.",
+      "targets": [
+        1
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "((0\u0026(1|1))\u0026(!0))\u003e.",
+      "targets": [
+        0
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "((1\u0026(1|1))\u0026(!0))\u003e.",
+      "targets": [
+        1
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "((0\u0026(0|0))\u0026(!1))\u003e.",
+      "targets": [
+        0
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "((1\u0026(0|0))\u0026(!1))\u003e.",
+      "targets": [
+        0
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "((0\u0026(1|0))\u0026(!1))\u003e.",
+      "targets": [
+        0
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "((1\u0026(1|0))\u0026(!1))\u003e.",
+      "targets": [
+        0
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "((0\u0026(0|1))\u0026(!1))\u003e.",
+      "targets": [
+        0
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "((1\u0026(0|1))\u0026(!1))\u003e.",
+      "targets": [
+        0
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "((0\u0026(1|1))\u0026(!1))\u003e.",
+      "targets": [
+        0
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "((1\u0026(1|1))\u0026(!1))\u003e.",
+      "targets": [
+        0
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "(!((0\u00260)|(0\u00260)))\u003e.",
+      "targets": [
+        1
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "(!((1\u00260)|(0\u00260)))\u003e.",
+      "targets": [
+        1
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "(!((0\u00261)|(0\u00260)))\u003e.",
+      "targets": [
+        1
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "(!((1\u00261)|(0\u00260)))\u003e.",
+      "targets": [
+        0
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "(!((0\u00260)|(1\u00260)))\u003e.",
+      "targets": [
+        1
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "(!((1\u00260)|(1\u00260)))\u003e.",
+      "targets": [
+        1
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "(!((0\u00261)|(1\u00260)))\u003e.",
+      "targets": [
+        1
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "(!((1\u00261)|(1\u00260)))\u003e.",
+      "targets": [
+        0
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "(!((0\u00260)|(0\u00261)))\u003e.",
+      "targets": [
+        1
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "(!((1\u00260)|(0\u00261)))\u003e.",
+      "targets": [
+        1
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "(!((0\u00261)|(0\u00261)))\u003e.",
+      "targets": [
+        1
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "(!((1\u00261)|(0\u00261)))\u003e.",
+      "targets": [
+        0
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "(!((0\u00260)|(1\u00261)))\u003e.",
+      "targets": [
+        0
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "(!((1\u00260)|(1\u00261)))\u003e.",
+      "targets": [
+        0
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "(!((0\u00261)|(1\u00261)))\u003e.",
+      "targets": [
+        0
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "(!((1\u00261)|(1\u00261)))\u003e.",
+      "targets": [
+        0
+      ],
+      "group": "deeper_nesting"
+    },
+    {
+      "program": "(0\u00260)\u003e(0|0)\u003e.",
+      "targets": [
+        0,
+        0
+      ],
+      "group": "multiple_outputs"
+    },
+    {
+      "program": "(1\u00260)\u003e(0|0)\u003e.",
+      "targets": [
+        0,
+        0
+      ],
+      "group": "multiple_outputs"
+    },
+    {
+      "program": "(0\u00261)\u003e(0|0)\u003e.",
+      "targets": [
+        0,
+        0
+      ],
+      "group": "multiple_outputs"
+    },
+    {
+      "program": "(1\u00261)\u003e(0|0)\u003e.",
+      "targets": [
+        1,
+        0
+      ],
+      "group": "multiple_outputs"
+    },
+    {
+      "program": "(0\u00260)\u003e(1|0)\u003e.",
+      "targets": [
+        0,
+        1
+      ],
+      "group": "multiple_outputs"
+    },
+    {
+      "program": "(1\u00260)\u003e(1|0)\u003e.",
+      "targets": [
+        0,
+        1
+      ],
+      "group": "multiple_outputs"
+    },
+    {
+      "program": "(0\u00261)\u003e(1|0)\u003e.",
+      "targets": [
+        0,
+        1
+      ],
+      "group": "multiple_outputs"
+    },
+    {
+      "program": "(1\u00261)\u003e(1|0)\u003e.",
+      "targets": [
+        1,
+        1
+      ],
+      "group": "multiple_outputs"
+    },
+    {
+      "program": "(0\u00260)\u003e(0|1)\u003e.",
+      "targets": [
+        0,
+        1
+      ],
+      "group": "multiple_outputs"
+    },
+    {
+      "program": "(1\u00260)\u003e(0|1)\u003e.",
+      "targets": [
+        0,
+        1
+      ],
+      "group": "multiple_outputs"
+    },
+    {
+      "program": "(0\u00261)\u003e(0|1)\u003e.",
+      "targets": [
+        0,
+        1
+      ],
+      "group": "multiple_outputs"
+    },
+    {
+      "program": "(1\u00261)\u003e(0|1)\u003e.",
+      "targets": [
+        1,
+        1
+      ],
+      "group": "multiple_outputs"
+    },
+    {
+      "program": "(0\u00260)\u003e(1|1)\u003e.",
+      "targets": [
+        0,
+        1
+      ],
+      "group": "multiple_outputs"
+    },
+    {
+      "program": "(1\u00260)\u003e(1|1)\u003e.",
+      "targets": [
+        0,
+        1
+      ],
+      "group": "multiple_outputs"
+    },
+    {
+      "program": "(0\u00261)\u003e(1|1)\u003e.",
+      "targets": [
+        0,
+        1
+      ],
+      "group": "multiple_outputs"
+    },
+    {
+      "program": "(1\u00261)\u003e(1|1)\u003e.",
+      "targets": [
+        1,
+        1
+      ],
+      "group": "multiple_outputs"
+    },
+    {
+      "program": "(!0)\u003e(1\u00260)\u003e(0|1)\u003e(!1)\u003e(0\u00260)\u003e(1|0)\u003e(!0)\u003e(1\u00261)\u003e.",
+      "targets": [
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "group": "eight_outputs"
+    },
+    {
+      "program": "(!1)\u003e(0\u00261)\u003e(1|1)\u003e(!0)\u003e(1\u00260)\u003e(0|1)\u003e(!1)\u003e(0\u00260)\u003e.",
+      "targets": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "group": "eight_outputs"
+    },
+    {
+      "program": "(!0)\u003e(1\u00261)\u003e(0|0)\u003e(!1)\u003e(0\u00261)\u003e(1|1)\u003e(!0)\u003e(1\u00260)\u003e.",
+      "targets": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "group": "eight_outputs"
+    },
+    {
+      "program": "(!1)\u003e(0\u00260)\u003e(1|0)\u003e(!0)\u003e(1\u00261)\u003e(0|0)\u003e(!1)\u003e(0\u00261)\u003e.",
+      "targets": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "group": "eight_outputs"
+    },
+    {
+      "program": "(!0)\u003e(1\u00260)\u003e(0|1)\u003e(!1)\u003e(0\u00260)\u003e(1|0)\u003e(!0)\u003e(1\u00261)\u003e.",
+      "targets": [
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "group": "eight_outputs"
+    },
+    {
+      "program": "(!1)\u003e(0\u00261)\u003e(1|1)\u003e(!0)\u003e(1\u00260)\u003e(0|1)\u003e(!1)\u003e(0\u00260)\u003e.",
+      "targets": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "group": "eight_outputs"
+    },
+    {
+      "program": "(!0)\u003e(1\u00261)\u003e(0|0)\u003e(!1)\u003e(0\u00261)\u003e(1|1)\u003e(!0)\u003e(1\u00260)\u003e.",
+      "targets": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "group": "eight_outputs"
+    },
+    {
+      "program": "(!1)\u003e(0\u00260)\u003e(1|0)\u003e(!0)\u003e(1\u00261)\u003e(0|0)\u003e(!1)\u003e(0\u00261)\u003e.",
+      "targets": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "group": "eight_outputs"
+    },
+    {
+      "program": "(!0)\u003e(1\u00260)\u003e(0|1)\u003e(!1)\u003e(0\u00260)\u003e(1|0)\u003e(!0)\u003e(1\u00261)\u003e.",
+      "targets": [
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "group": "eight_outputs"
+    },
+    {
+      "program": "(!1)\u003e(0\u00261)\u003e(1|1)\u003e(!0)\u003e(1\u00260)\u003e(0|1)\u003e(!1)\u003e(0\u00260)\u003e.",
+      "targets": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "group": "eight_outputs"
+    },
+    {
+      "program": "(!0)\u003e(1\u00261)\u003e(0|0)\u003e(!1)\u003e(0\u00261)\u003e(1|1)\u003e(!0)\u003e(1\u00260)\u003e.",
+      "targets": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "group": "eight_outputs"
+    },
+    {
+      "program": "(!1)\u003e(0\u00260)\u003e(1|0)\u003e(!0)\u003e(1\u00261)\u003e(0|0)\u003e(!1)\u003e(0\u00261)\u003e.",
+      "targets": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "group": "eight_outputs"
+    },
+    {
+      "program": "(!0)\u003e(1\u00260)\u003e(0|1)\u003e(!1)\u003e(0\u00260)\u003e(1|0)\u003e(!0)\u003e(1\u00261)\u003e.",
+      "targets": [
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "group": "eight_outputs"
+    },
+    {
+      "program": "(!1)\u003e(0\u00261)\u003e(1|1)\u003e(!0)\u003e(1\u00260)\u003e(0|1)\u003e(!1)\u003e(0\u00260)\u003e.",
+      "targets": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "group": "eight_outputs"
+    },
+    {
+      "program": "(!0)\u003e(1\u00261)\u003e(0|0)\u003e(!1)\u003e(0\u00261)\u003e(1|1)\u003e(!0)\u003e(1\u00260)\u003e.",
+      "targets": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "group": "eight_outputs"
+    },
+    {
+      "program": "(!1)\u003e(0\u00260)\u003e(1|0)\u003e(!0)\u003e(1\u00261)\u003e(0|0)\u003e(!1)\u003e(0\u00261)\u003e.",
+      "targets": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "group": "eight_outputs"
+    },
+    {
+      "program": "(!0)\u003e(1\u00260)\u003e(0|1)\u003e(!1)\u003e(0\u00260)\u003e(1|0)\u003e(!0)\u003e(1\u00261)\u003e.",
+      "targets": [
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "group": "eight_outputs"
+    },
+    {
+      "program": "(!1)\u003e(0\u00261)\u003e(1|1)\u003e(!0)\u003e(1\u00260)\u003e(0|1)\u003e(!1)\u003e(0\u00260)\u003e.",
+      "targets": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "group": "eight_outputs"
+    },
+    {
+      "program": "(!0)\u003e(1\u00261)\u003e(0|0)\u003e(!1)\u003e(0\u00261)\u003e(1|1)\u003e(!0)\u003e(1\u00260)\u003e.",
+      "targets": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "group": "eight_outputs"
+    },
+    {
+      "program": "(!1)\u003e(0\u00260)\u003e(1|0)\u003e(!0)\u003e(1\u00261)\u003e(0|0)\u003e(!1)\u003e(0\u00261)\u003e.",
+      "targets": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "group": "eight_outputs"
+    },
+    {
+      "program": "(!0)\u003e(1\u00260)\u003e(0|1)\u003e(!1)\u003e(0\u00260)\u003e(1|0)\u003e(!0)\u003e(1\u00261)\u003e.",
+      "targets": [
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "group": "eight_outputs"
+    },
+    {
+      "program": "(!1)\u003e(0\u00261)\u003e(1|1)\u003e(!0)\u003e(1\u00260)\u003e(0|1)\u003e(!1)\u003e(0\u00260)\u003e.",
+      "targets": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "group": "eight_outputs"
+    },
+    {
+      "program": "(!0)\u003e(1\u00261)\u003e(0|0)\u003e(!1)\u003e(0\u00261)\u003e(1|1)\u003e(!0)\u003e(1\u00260)\u003e.",
+      "targets": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "group": "eight_outputs"
+    },
+    {
+      "program": "(!1)\u003e(0\u00260)\u003e(1|0)\u003e(!0)\u003e(1\u00261)\u003e(0|0)\u003e(!1)\u003e(0\u00261)\u003e.",
+      "targets": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "group": "eight_outputs"
+    },
+    {
+      "program": "(!0)\u003e(1\u00260)\u003e(0|1)\u003e(!1)\u003e(0\u00260)\u003e(1|0)\u003e(!0)\u003e(1\u00261)\u003e.",
+      "targets": [
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "group": "eight_outputs"
+    },
+    {
+      "program": "(!1)\u003e(0\u00261)\u003e(1|1)\u003e(!0)\u003e(1\u00260)\u003e(0|1)\u003e(!1)\u003e(0\u00260)\u003e.",
+      "targets": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "group": "eight_outputs"
+    },
+    {
+      "program": "(!0)\u003e(1\u00261)\u003e(0|0)\u003e(!1)\u003e(0\u00261)\u003e(1|1)\u003e(!0)\u003e(1\u00260)\u003e.",
+      "targets": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "group": "eight_outputs"
+    },
+    {
+      "program": "(!1)\u003e(0\u00260)\u003e(1|0)\u003e(!0)\u003e(1\u00261)\u003e(0|0)\u003e(!1)\u003e(0\u00261)\u003e.",
+      "targets": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "group": "eight_outputs"
+    },
+    {
+      "program": "(!0)\u003e(1\u00260)\u003e(0|1)\u003e(!1)\u003e(0\u00260)\u003e(1|0)\u003e(!0)\u003e(1\u00261)\u003e.",
+      "targets": [
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "group": "eight_outputs"
+    },
+    {
+      "program": "(!1)\u003e(0\u00261)\u003e(1|1)\u003e(!0)\u003e(1\u00260)\u003e(0|1)\u003e(!1)\u003e(0\u00260)\u003e.",
+      "targets": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "group": "eight_outputs"
+    },
+    {
+      "program": "(!0)\u003e(1\u00261)\u003e(0|0)\u003e(!1)\u003e(0\u00261)\u003e(1|1)\u003e(!0)\u003e(1\u00260)\u003e.",
+      "targets": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "group": "eight_outputs"
+    },
+    {
+      "program": "(!1)\u003e(0\u00260)\u003e(1|0)\u003e(!0)\u003e(1\u00261)\u003e(0|0)\u003e(!1)\u003e(0\u00261)\u003e.",
+      "targets": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "group": "eight_outputs"
+    }
+  ],
+  "sha256": "3ec9ea1465b5b93e0cb7838ac7fa2abb6ae0e54909252dd27450539fd841fde4"
+}

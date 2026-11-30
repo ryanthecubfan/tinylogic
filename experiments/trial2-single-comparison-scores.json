@@ -1,0 +1,224 @@
+{
+  "checkpoint": "runs/trial-20260905-195850.170727000/step-000500000-1788638487679797000.json",
+  "checkpoint_sha256": "072fb73e17d94fb9bf13a4e6455c874002f6fb5535e365ae3932f3ee31ef08a2",
+  "frozen_single_evaluation_hash": "d94dd9062dd9fc64daa5e49dba3e71a51549c50fb352c96fc83b05994dff71e7",
+  "mode": "curriculum",
+  "note": "Fixed final checkpoint; original dialect terminator preserved. Legacy structural groups are exploratory; fresh_composition was frozen before trial 3.",
+  "scores": [
+    {
+      "group": "development",
+      "count": 78,
+      "bits": 78,
+      "correct": 78,
+      "correct_bits": 78,
+      "loss": 2.532707470146651e-7,
+      "exact_accuracy": 1,
+      "bit_accuracy": 1,
+      "all_zero_exact_accuracy": 0.5,
+      "failures": []
+    },
+    {
+      "group": "withheld_composition",
+      "count": 24,
+      "bits": 24,
+      "correct": 14,
+      "correct_bits": 14,
+      "loss": 6.1020130894448705,
+      "exact_accuracy": 0.5833333333333334,
+      "bit_accuracy": 0.5833333333333334,
+      "all_zero_exact_accuracy": 0.5,
+      "failures": [
+        {
+          "program": "(!(0\u00260))\u003e.",
+          "target": [
+            1
+          ],
+          "prediction": [
+            0
+          ]
+        },
+        {
+          "program": "(!(0\u00261))\u003e.",
+          "target": [
+            1
+          ],
+          "prediction": [
+            0
+          ]
+        },
+        {
+          "program": "(!(1\u00261))\u003e.",
+          "target": [
+            0
+          ],
+          "prediction": [
+            1
+          ]
+        },
+        {
+          "program": "(!(0|0))\u003e.",
+          "target": [
+            1
+          ],
+          "prediction": [
+            0
+          ]
+        },
+        {
+          "program": "(!(1|0))\u003e.",
+          "target": [
+            0
+          ],
+          "prediction": [
+            1
+          ]
+        },
+        {
+          "program": "(!(0|1))\u003e.",
+          "target": [
+            0
+          ],
+          "prediction": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "group": "deeper_nesting",
+      "count": 58,
+      "bits": 58,
+      "correct": 25,
+      "correct_bits": 25,
+      "loss": 9.940764985564122,
+      "exact_accuracy": 0.43103448275862066,
+      "bit_accuracy": 0.43103448275862066,
+      "all_zero_exact_accuracy": 0.6379310344827587,
+      "failures": [
+        {
+          "program": "(!(!(!1)))\u003e.",
+          "target": [
+            0
+          ],
+          "prediction": [
+            1
+          ]
+        },
+        {
+          "program": "(1\u0026(!(0|0)))\u003e.",
+          "target": [
+            1
+          ],
+          "prediction": [
+            0
+          ]
+        },
+        {
+          "program": "(1\u0026(!(1|0)))\u003e.",
+          "target": [
+            0
+          ],
+          "prediction": [
+            1
+          ]
+        },
+        {
+          "program": "(1\u0026(!(0|1)))\u003e.",
+          "target": [
+            0
+          ],
+          "prediction": [
+            1
+          ]
+        },
+        {
+          "program": "(1\u0026(!(1|1)))\u003e.",
+          "target": [
+            0
+          ],
+          "prediction": [
+            1
+          ]
+        },
+        {
+          "program": "((0\u00260)|((!0)\u00260))\u003e.",
+          "target": [
+            0
+          ],
+          "prediction": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "group": "fresh_composition",
+      "count": 96,
+      "bits": 96,
+      "correct": 75,
+      "correct_bits": 75,
+      "loss": 3.0647944202613253,
+      "exact_accuracy": 0.78125,
+      "bit_accuracy": 0.78125,
+      "all_zero_exact_accuracy": 0.4583333333333333,
+      "failures": [
+        {
+          "program": "((0\u00260)|(1\u00260))\u003e.",
+          "target": [
+            0
+          ],
+          "prediction": [
+            1
+          ]
+        },
+        {
+          "program": "((1\u00260)|(1\u00260))\u003e.",
+          "target": [
+            0
+          ],
+          "prediction": [
+            1
+          ]
+        },
+        {
+          "program": "((0\u00261)|(1\u00260))\u003e.",
+          "target": [
+            0
+          ],
+          "prediction": [
+            1
+          ]
+        },
+        {
+          "program": "((0\u00261)|(0\u00261))\u003e.",
+          "target": [
+            0
+          ],
+          "prediction": [
+            1
+          ]
+        },
+        {
+          "program": "((0|1)\u0026(0|0))\u003e.",
+          "target": [
+            0
+          ],
+          "prediction": [
+            1
+          ]
+        },
+        {
+          "program": "(!((!0)\u00260))\u003e.",
+          "target": [
+            1
+          ],
+          "prediction": [
+            0
+          ]
+        }
+      ]
+    }
+  ],
+  "step": 500000,
+  "trial_id": "trial-20260905-195850.170727000"
+}

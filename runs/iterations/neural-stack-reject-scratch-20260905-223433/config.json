@@ -1,0 +1,13 @@
+{
+  "architecture": "neural-stack-reject-v1",
+  "batch": 64,
+  "evaluation_sha256": "d6300d760e654fa0caba34efdf1631dbbe70e5788c93f1704538143896896f09",
+  "limit_seconds": 180,
+  "limit_updates": 20000,
+  "mode": "scratch",
+  "optimizer": "fresh Adam .001",
+  "parameters": 3662,
+  "parent_checkpoint_sha256": "7b1e697def5e36afc5a2a536f517e0f0a479bbccef60e49d903c95f86030e378",
+  "protocol": "runs/iterations/rejection-protocol-20260905-223433",
+  "seed": 1
+}

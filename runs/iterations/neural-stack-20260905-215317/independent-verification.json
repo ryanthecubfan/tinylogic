@@ -1,0 +1,41 @@
+{
+  "note": "Independent iterative and recursive oracles agree; exhaustive valid expressions up to four operators plus six 4094-character boundary expressions. No training or model selection.",
+  "results": [
+    {
+      "checkpoint_sha256": "7b1e697def5e36afc5a2a536f517e0f0a479bbccef60e49d903c95f86030e378",
+      "correct": 13808,
+      "count": 13808,
+      "exhaustive_up_to_4_ops": 13802,
+      "failures": [],
+      "fresh_labels_crosschecked": 11744,
+      "local_errors": 0,
+      "minimum_local_margin": 0.06955853570827086,
+      "near_input_limit": 6,
+      "seed": 1
+    },
+    {
+      "checkpoint_sha256": "b748c06eaad0eda7f2719558d508de2858a10d06e43afc1d0dc0f892b982ac92",
+      "correct": 13808,
+      "count": 13808,
+      "exhaustive_up_to_4_ops": 13802,
+      "failures": [],
+      "fresh_labels_crosschecked": 11744,
+      "local_errors": 0,
+      "minimum_local_margin": 0.07798364099197846,
+      "near_input_limit": 6,
+      "seed": 2
+    },
+    {
+      "checkpoint_sha256": "28744a4aa12bcec0db2ff710ee0945f817479fea5f63b667f6b1bc19d0383f2d",
+      "correct": 13808,
+      "count": 13808,
+      "exhaustive_up_to_4_ops": 13802,
+      "failures": [],
+      "fresh_labels_crosschecked": 11744,
+      "local_errors": 0,
+      "minimum_local_margin": 0.26633704960388094,
+      "near_input_limit": 6,
+      "seed": 3
+    }
+  ]
+}

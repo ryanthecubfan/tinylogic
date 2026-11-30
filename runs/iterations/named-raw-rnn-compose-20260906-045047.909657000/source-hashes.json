@@ -1,0 +1,8 @@
+{
+  "experiments/named-raw-rnn-plan.md": "0d5674a311f20e0c5b6866e5e3fce17563fbc1032ad8985133871f60a763685a",
+  "named_final_experiment_test.go": "27da7773c0b8ae1f4a8259079505ec2ce201df56e5c3db25ed7d85d38cc4fb1c",
+  "named_rnn.go": "8c476e1f24a24af2c878e3f9c254ad03095e9d8e55a353631501476760f32405",
+  "named_rnn_composition_test.go": "3dfa086099b82811fb42e597a327541d27af34f1ee776df828efa60a8ff2063c",
+  "named_rnn_experiment_test.go": "5aa72e40e716df7bafc87327efc4ef39477079f1b2a4fdef1615a53fb4261d49",
+  "optimizer.go": "05e5de0f9f2c9e4fa3f20eb357469ee28b6e8a08fc90e6f7f5048e21df7e72be"
+}

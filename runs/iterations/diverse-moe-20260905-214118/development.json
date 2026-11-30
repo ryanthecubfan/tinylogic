@@ -1,0 +1,3792 @@
+{
+  "protocol": "diverse-development-v1",
+  "training_shapes": [
+    "((!?)\u0026(?\u0026?))",
+    "((?|?)|((?\u0026?)\u0026?))",
+    "(!(!((!(?|?))\u0026?)))",
+    "(!((?\u0026?)|(!(?|?))))",
+    "(!((?\u0026?)|(?|?)))",
+    "((!?)\u0026(?|?))",
+    "(!(!(((!(?\u0026?))|?)\u0026?)))",
+    "(!(?|((!(?\u0026?))|(!?))))",
+    "(!((!?)|?))",
+    "(((?\u0026?)|((!?)|?))|?)",
+    "(?|(?|(?\u0026?)))",
+    "((?\u0026?)|(!?))",
+    "(!((!(?|?))\u0026(?|?)))",
+    "(?\u0026(!((?|?)\u0026?)))",
+    "(!(((!?)\u0026?)|(?\u0026?)))",
+    "((!?)|(?\u0026?))",
+    "(!((!(?\u0026?))|(?\u0026?)))",
+    "(((!?)|(?\u0026?))\u0026(?\u0026?))",
+    "((?|(?\u0026?))\u0026(?|(?\u0026?)))",
+    "((?\u0026(?|(?\u0026?)))|?)",
+    "(((!?)|?)|((!?)\u0026?))",
+    "((!(!?))\u0026(!?))",
+    "((!(?|?))\u0026((?\u0026?)|?))",
+    "(!((?|?)|?))",
+    "(?|(!(!(?\u0026(?\u0026?)))))",
+    "(?|(!(?\u0026?)))",
+    "(!(!(?|?)))",
+    "(!(!(!(!(?\u0026?)))))",
+    "(((!?)|?)\u0026(!((!?)|?)))",
+    "(!(((?\u0026?)\u0026?)|(!?)))",
+    "(!((!(?\u0026(?|?)))\u0026?))",
+    "((?|?)|((!?)|?))"
+  ],
+  "examples": [
+    {
+      "program": "((!0)\u0026(0\u00260)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((!1)\u0026(0\u00260)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((!0)\u0026(1\u00260)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((!1)\u0026(1\u00260)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((!0)\u0026(0\u00261)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((!1)\u0026(0\u00261)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((!0)\u0026(1\u00261)).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((!1)\u0026(1\u00261)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((0|0)|((0\u00260)\u00260)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((1|0)|((0\u00260)\u00260)).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((0|1)|((0\u00260)\u00260)).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((1|1)|((0\u00260)\u00260)).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((0|0)|((1\u00260)\u00260)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((1|0)|((1\u00260)\u00260)).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((0|1)|((1\u00260)\u00260)).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((1|1)|((1\u00260)\u00260)).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((0|0)|((0\u00261)\u00260)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((1|0)|((0\u00261)\u00260)).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((0|1)|((0\u00261)\u00260)).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((1|1)|((0\u00261)\u00260)).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((0|0)|((1\u00261)\u00260)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((1|0)|((1\u00261)\u00260)).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((0|1)|((1\u00261)\u00260)).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((1|1)|((1\u00261)\u00260)).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((0|0)|((0\u00260)\u00261)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((1|0)|((0\u00260)\u00261)).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((0|1)|((0\u00260)\u00261)).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((1|1)|((0\u00260)\u00261)).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((0|0)|((1\u00260)\u00261)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((1|0)|((1\u00260)\u00261)).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((0|1)|((1\u00260)\u00261)).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((1|1)|((1\u00260)\u00261)).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((0|0)|((0\u00261)\u00261)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((1|0)|((0\u00261)\u00261)).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((0|1)|((0\u00261)\u00261)).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((1|1)|((0\u00261)\u00261)).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((0|0)|((1\u00261)\u00261)).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((1|0)|((1\u00261)\u00261)).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((0|1)|((1\u00261)\u00261)).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((1|1)|((1\u00261)\u00261)).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!(!((!(0|0))\u00260))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!(!((!(1|0))\u00260))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!(!((!(0|1))\u00260))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!(!((!(1|1))\u00260))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!(!((!(0|0))\u00261))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!(!((!(1|0))\u00261))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!(!((!(0|1))\u00261))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!(!((!(1|1))\u00261))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!((0\u00260)|(!(0|0)))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!((1\u00260)|(!(0|0)))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!((0\u00261)|(!(0|0)))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!((1\u00261)|(!(0|0)))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!((0\u00260)|(!(1|0)))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!((1\u00260)|(!(1|0)))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!((0\u00261)|(!(1|0)))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!((1\u00261)|(!(1|0)))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!((0\u00260)|(!(0|1)))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!((1\u00260)|(!(0|1)))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!((0\u00261)|(!(0|1)))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!((1\u00261)|(!(0|1)))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!((0\u00260)|(!(1|1)))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!((1\u00260)|(!(1|1)))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!((0\u00261)|(!(1|1)))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!((1\u00261)|(!(1|1)))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!((0\u00260)|(0|0))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!((1\u00260)|(0|0))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!((0\u00261)|(0|0))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!((1\u00261)|(0|0))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!((0\u00260)|(1|0))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!((1\u00260)|(1|0))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!((0\u00261)|(1|0))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!((1\u00261)|(1|0))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!((0\u00260)|(0|1))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!((1\u00260)|(0|1))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!((0\u00261)|(0|1))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!((1\u00261)|(0|1))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!((0\u00260)|(1|1))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!((1\u00260)|(1|1))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!((0\u00261)|(1|1))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!((1\u00261)|(1|1))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((!0)\u0026(0|0)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((!1)\u0026(0|0)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((!0)\u0026(1|0)).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((!1)\u0026(1|0)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((!0)\u0026(0|1)).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((!1)\u0026(0|1)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((!0)\u0026(1|1)).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((!1)\u0026(1|1)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!(!(((!(0\u00260))|0)\u00260))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!(!(((!(1\u00260))|0)\u00260))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!(!(((!(0\u00261))|0)\u00260))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!(!(((!(1\u00261))|0)\u00260))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!(!(((!(0\u00260))|1)\u00260))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!(!(((!(1\u00260))|1)\u00260))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!(!(((!(0\u00261))|1)\u00260))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!(!(((!(1\u00261))|1)\u00260))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!(!(((!(0\u00260))|0)\u00261))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!(!(((!(1\u00260))|0)\u00261))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!(!(((!(0\u00261))|0)\u00261))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!(!(((!(1\u00261))|0)\u00261))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!(!(((!(0\u00260))|1)\u00261))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!(!(((!(1\u00260))|1)\u00261))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!(!(((!(0\u00261))|1)\u00261))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!(!(((!(1\u00261))|1)\u00261))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!(0|((!(0\u00260))|(!0)))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!(1|((!(0\u00260))|(!0)))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!(0|((!(1\u00260))|(!0)))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!(1|((!(1\u00260))|(!0)))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!(0|((!(0\u00261))|(!0)))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!(1|((!(0\u00261))|(!0)))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!(0|((!(1\u00261))|(!0)))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!(1|((!(1\u00261))|(!0)))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!(0|((!(0\u00260))|(!1)))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!(1|((!(0\u00260))|(!1)))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!(0|((!(1\u00260))|(!1)))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!(1|((!(1\u00260))|(!1)))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!(0|((!(0\u00261))|(!1)))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!(1|((!(0\u00261))|(!1)))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!(0|((!(1\u00261))|(!1)))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!(1|((!(1\u00261))|(!1)))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!((!0)|0)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!((!1)|0)).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!((!0)|1)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!((!1)|1)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(((0\u00260)|((!0)|0))|0).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(((1\u00260)|((!0)|0))|0).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(((0\u00261)|((!0)|0))|0).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(((1\u00261)|((!0)|0))|0).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(((0\u00260)|((!1)|0))|0).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(((1\u00260)|((!1)|0))|0).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(((0\u00261)|((!1)|0))|0).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(((1\u00261)|((!1)|0))|0).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(((0\u00260)|((!0)|1))|0).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(((1\u00260)|((!0)|1))|0).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(((0\u00261)|((!0)|1))|0).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(((1\u00261)|((!0)|1))|0).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(((0\u00260)|((!1)|1))|0).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(((1\u00260)|((!1)|1))|0).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(((0\u00261)|((!1)|1))|0).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(((1\u00261)|((!1)|1))|0).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(((0\u00260)|((!0)|0))|1).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(((1\u00260)|((!0)|0))|1).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(((0\u00261)|((!0)|0))|1).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(((1\u00261)|((!0)|0))|1).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(((0\u00260)|((!1)|0))|1).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(((1\u00260)|((!1)|0))|1).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(((0\u00261)|((!1)|0))|1).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(((1\u00261)|((!1)|0))|1).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(((0\u00260)|((!0)|1))|1).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(((1\u00260)|((!0)|1))|1).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(((0\u00261)|((!0)|1))|1).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(((1\u00261)|((!0)|1))|1).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(((0\u00260)|((!1)|1))|1).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(((1\u00260)|((!1)|1))|1).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(((0\u00261)|((!1)|1))|1).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(((1\u00261)|((!1)|1))|1).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(0|(0|(0\u00260))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(1|(0|(0\u00260))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(0|(1|(0\u00260))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(1|(1|(0\u00260))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(0|(0|(1\u00260))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(1|(0|(1\u00260))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(0|(1|(1\u00260))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(1|(1|(1\u00260))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(0|(0|(0\u00261))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(1|(0|(0\u00261))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(0|(1|(0\u00261))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(1|(1|(0\u00261))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(0|(0|(1\u00261))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(1|(0|(1\u00261))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(0|(1|(1\u00261))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(1|(1|(1\u00261))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((0\u00260)|(!0)).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((1\u00260)|(!0)).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((0\u00261)|(!0)).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((1\u00261)|(!0)).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((0\u00260)|(!1)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((1\u00260)|(!1)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((0\u00261)|(!1)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((1\u00261)|(!1)).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!((!(0|0))\u0026(0|0))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!((!(1|0))\u0026(0|0))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!((!(0|1))\u0026(0|0))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!((!(1|1))\u0026(0|0))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!((!(0|0))\u0026(1|0))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!((!(1|0))\u0026(1|0))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!((!(0|1))\u0026(1|0))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!((!(1|1))\u0026(1|0))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!((!(0|0))\u0026(0|1))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!((!(1|0))\u0026(0|1))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!((!(0|1))\u0026(0|1))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!((!(1|1))\u0026(0|1))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!((!(0|0))\u0026(1|1))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!((!(1|0))\u0026(1|1))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!((!(0|1))\u0026(1|1))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!((!(1|1))\u0026(1|1))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(0\u0026(!((0|0)\u00260))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(1\u0026(!((0|0)\u00260))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(0\u0026(!((1|0)\u00260))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(1\u0026(!((1|0)\u00260))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(0\u0026(!((0|1)\u00260))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(1\u0026(!((0|1)\u00260))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(0\u0026(!((1|1)\u00260))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(1\u0026(!((1|1)\u00260))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(0\u0026(!((0|0)\u00261))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(1\u0026(!((0|0)\u00261))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(0\u0026(!((1|0)\u00261))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(1\u0026(!((1|0)\u00261))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(0\u0026(!((0|1)\u00261))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(1\u0026(!((0|1)\u00261))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(0\u0026(!((1|1)\u00261))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(1\u0026(!((1|1)\u00261))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!(((!0)\u00260)|(0\u00260))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!(((!1)\u00260)|(0\u00260))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!(((!0)\u00261)|(0\u00260))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!(((!1)\u00261)|(0\u00260))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!(((!0)\u00260)|(1\u00260))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!(((!1)\u00260)|(1\u00260))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!(((!0)\u00261)|(1\u00260))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!(((!1)\u00261)|(1\u00260))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!(((!0)\u00260)|(0\u00261))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!(((!1)\u00260)|(0\u00261))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!(((!0)\u00261)|(0\u00261))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!(((!1)\u00261)|(0\u00261))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!(((!0)\u00260)|(1\u00261))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!(((!1)\u00260)|(1\u00261))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!(((!0)\u00261)|(1\u00261))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!(((!1)\u00261)|(1\u00261))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((!0)|(0\u00260)).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((!1)|(0\u00260)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((!0)|(1\u00260)).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((!1)|(1\u00260)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((!0)|(0\u00261)).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((!1)|(0\u00261)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((!0)|(1\u00261)).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((!1)|(1\u00261)).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!((!(0\u00260))|(0\u00260))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!((!(1\u00260))|(0\u00260))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!((!(0\u00261))|(0\u00260))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!((!(1\u00261))|(0\u00260))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!((!(0\u00260))|(1\u00260))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!((!(1\u00260))|(1\u00260))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!((!(0\u00261))|(1\u00260))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!((!(1\u00261))|(1\u00260))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!((!(0\u00260))|(0\u00261))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!((!(1\u00260))|(0\u00261))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!((!(0\u00261))|(0\u00261))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!((!(1\u00261))|(0\u00261))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!((!(0\u00260))|(1\u00261))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!((!(1\u00260))|(1\u00261))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!((!(0\u00261))|(1\u00261))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!((!(1\u00261))|(1\u00261))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(((!0)|(0\u00260))\u0026(0\u00260)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(((!1)|(0\u00260))\u0026(0\u00260)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(((!0)|(1\u00260))\u0026(0\u00260)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(((!1)|(1\u00260))\u0026(0\u00260)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(((!0)|(0\u00261))\u0026(0\u00260)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(((!1)|(0\u00261))\u0026(0\u00260)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(((!0)|(1\u00261))\u0026(0\u00260)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(((!1)|(1\u00261))\u0026(0\u00260)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(((!0)|(0\u00260))\u0026(1\u00260)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(((!1)|(0\u00260))\u0026(1\u00260)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(((!0)|(1\u00260))\u0026(1\u00260)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(((!1)|(1\u00260))\u0026(1\u00260)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(((!0)|(0\u00261))\u0026(1\u00260)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(((!1)|(0\u00261))\u0026(1\u00260)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(((!0)|(1\u00261))\u0026(1\u00260)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(((!1)|(1\u00261))\u0026(1\u00260)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(((!0)|(0\u00260))\u0026(0\u00261)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(((!1)|(0\u00260))\u0026(0\u00261)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(((!0)|(1\u00260))\u0026(0\u00261)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(((!1)|(1\u00260))\u0026(0\u00261)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(((!0)|(0\u00261))\u0026(0\u00261)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(((!1)|(0\u00261))\u0026(0\u00261)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(((!0)|(1\u00261))\u0026(0\u00261)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(((!1)|(1\u00261))\u0026(0\u00261)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(((!0)|(0\u00260))\u0026(1\u00261)).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(((!1)|(0\u00260))\u0026(1\u00261)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(((!0)|(1\u00260))\u0026(1\u00261)).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(((!1)|(1\u00260))\u0026(1\u00261)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(((!0)|(0\u00261))\u0026(1\u00261)).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(((!1)|(0\u00261))\u0026(1\u00261)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(((!0)|(1\u00261))\u0026(1\u00261)).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(((!1)|(1\u00261))\u0026(1\u00261)).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((0|(0\u00260))\u0026(0|(0\u00260))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((1|(0\u00260))\u0026(0|(0\u00260))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((0|(1\u00260))\u0026(0|(0\u00260))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((1|(1\u00260))\u0026(0|(0\u00260))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((0|(0\u00261))\u0026(0|(0\u00260))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((1|(0\u00261))\u0026(0|(0\u00260))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((0|(1\u00261))\u0026(0|(0\u00260))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((1|(1\u00261))\u0026(0|(0\u00260))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((0|(0\u00260))\u0026(1|(0\u00260))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((1|(0\u00260))\u0026(1|(0\u00260))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((0|(1\u00260))\u0026(1|(0\u00260))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((1|(1\u00260))\u0026(1|(0\u00260))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((0|(0\u00261))\u0026(1|(0\u00260))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((1|(0\u00261))\u0026(1|(0\u00260))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((0|(1\u00261))\u0026(1|(0\u00260))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((1|(1\u00261))\u0026(1|(0\u00260))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((0|(0\u00260))\u0026(0|(1\u00260))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((1|(0\u00260))\u0026(0|(1\u00260))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((0|(1\u00260))\u0026(0|(1\u00260))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((1|(1\u00260))\u0026(0|(1\u00260))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((0|(0\u00261))\u0026(0|(1\u00260))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((1|(0\u00261))\u0026(0|(1\u00260))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((0|(1\u00261))\u0026(0|(1\u00260))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((1|(1\u00261))\u0026(0|(1\u00260))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((0|(0\u00260))\u0026(1|(1\u00260))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((1|(0\u00260))\u0026(1|(1\u00260))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((0|(1\u00260))\u0026(1|(1\u00260))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((1|(1\u00260))\u0026(1|(1\u00260))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((0|(0\u00261))\u0026(1|(1\u00260))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((1|(0\u00261))\u0026(1|(1\u00260))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((0|(1\u00261))\u0026(1|(1\u00260))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((1|(1\u00261))\u0026(1|(1\u00260))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((0|(0\u00260))\u0026(0|(0\u00261))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((1|(0\u00260))\u0026(0|(0\u00261))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((0|(1\u00260))\u0026(0|(0\u00261))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((1|(1\u00260))\u0026(0|(0\u00261))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((0|(0\u00261))\u0026(0|(0\u00261))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((1|(0\u00261))\u0026(0|(0\u00261))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((0|(1\u00261))\u0026(0|(0\u00261))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((1|(1\u00261))\u0026(0|(0\u00261))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((0|(0\u00260))\u0026(1|(0\u00261))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((1|(0\u00260))\u0026(1|(0\u00261))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((0|(1\u00260))\u0026(1|(0\u00261))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((1|(1\u00260))\u0026(1|(0\u00261))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((0|(0\u00261))\u0026(1|(0\u00261))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((1|(0\u00261))\u0026(1|(0\u00261))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((0|(1\u00261))\u0026(1|(0\u00261))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((1|(1\u00261))\u0026(1|(0\u00261))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((0|(0\u00260))\u0026(0|(1\u00261))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((1|(0\u00260))\u0026(0|(1\u00261))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((0|(1\u00260))\u0026(0|(1\u00261))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((1|(1\u00260))\u0026(0|(1\u00261))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((0|(0\u00261))\u0026(0|(1\u00261))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((1|(0\u00261))\u0026(0|(1\u00261))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((0|(1\u00261))\u0026(0|(1\u00261))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((1|(1\u00261))\u0026(0|(1\u00261))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((0|(0\u00260))\u0026(1|(1\u00261))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((1|(0\u00260))\u0026(1|(1\u00261))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((0|(1\u00260))\u0026(1|(1\u00261))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((1|(1\u00260))\u0026(1|(1\u00261))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((0|(0\u00261))\u0026(1|(1\u00261))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((1|(0\u00261))\u0026(1|(1\u00261))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((0|(1\u00261))\u0026(1|(1\u00261))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((1|(1\u00261))\u0026(1|(1\u00261))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((0\u0026(0|(0\u00260)))|0).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((1\u0026(0|(0\u00260)))|0).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((0\u0026(1|(0\u00260)))|0).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((1\u0026(1|(0\u00260)))|0).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((0\u0026(0|(1\u00260)))|0).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((1\u0026(0|(1\u00260)))|0).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((0\u0026(1|(1\u00260)))|0).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((1\u0026(1|(1\u00260)))|0).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((0\u0026(0|(0\u00261)))|0).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((1\u0026(0|(0\u00261)))|0).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((0\u0026(1|(0\u00261)))|0).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((1\u0026(1|(0\u00261)))|0).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((0\u0026(0|(1\u00261)))|0).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((1\u0026(0|(1\u00261)))|0).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((0\u0026(1|(1\u00261)))|0).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((1\u0026(1|(1\u00261)))|0).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((0\u0026(0|(0\u00260)))|1).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((1\u0026(0|(0\u00260)))|1).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((0\u0026(1|(0\u00260)))|1).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((1\u0026(1|(0\u00260)))|1).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((0\u0026(0|(1\u00260)))|1).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((1\u0026(0|(1\u00260)))|1).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((0\u0026(1|(1\u00260)))|1).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((1\u0026(1|(1\u00260)))|1).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((0\u0026(0|(0\u00261)))|1).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((1\u0026(0|(0\u00261)))|1).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((0\u0026(1|(0\u00261)))|1).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((1\u0026(1|(0\u00261)))|1).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((0\u0026(0|(1\u00261)))|1).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((1\u0026(0|(1\u00261)))|1).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((0\u0026(1|(1\u00261)))|1).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((1\u0026(1|(1\u00261)))|1).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(((!0)|0)|((!0)\u00260)).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(((!1)|0)|((!0)\u00260)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(((!0)|1)|((!0)\u00260)).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(((!1)|1)|((!0)\u00260)).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(((!0)|0)|((!1)\u00260)).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(((!1)|0)|((!1)\u00260)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(((!0)|1)|((!1)\u00260)).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(((!1)|1)|((!1)\u00260)).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(((!0)|0)|((!0)\u00261)).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(((!1)|0)|((!0)\u00261)).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(((!0)|1)|((!0)\u00261)).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(((!1)|1)|((!0)\u00261)).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(((!0)|0)|((!1)\u00261)).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(((!1)|0)|((!1)\u00261)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(((!0)|1)|((!1)\u00261)).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(((!1)|1)|((!1)\u00261)).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((!(!0))\u0026(!0)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((!(!1))\u0026(!0)).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((!(!0))\u0026(!1)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((!(!1))\u0026(!1)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((!(0|0))\u0026((0\u00260)|0)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((!(1|0))\u0026((0\u00260)|0)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((!(0|1))\u0026((0\u00260)|0)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((!(1|1))\u0026((0\u00260)|0)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((!(0|0))\u0026((1\u00260)|0)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((!(1|0))\u0026((1\u00260)|0)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((!(0|1))\u0026((1\u00260)|0)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((!(1|1))\u0026((1\u00260)|0)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((!(0|0))\u0026((0\u00261)|0)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((!(1|0))\u0026((0\u00261)|0)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((!(0|1))\u0026((0\u00261)|0)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((!(1|1))\u0026((0\u00261)|0)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((!(0|0))\u0026((1\u00261)|0)).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((!(1|0))\u0026((1\u00261)|0)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((!(0|1))\u0026((1\u00261)|0)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((!(1|1))\u0026((1\u00261)|0)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((!(0|0))\u0026((0\u00260)|1)).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((!(1|0))\u0026((0\u00260)|1)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((!(0|1))\u0026((0\u00260)|1)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((!(1|1))\u0026((0\u00260)|1)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((!(0|0))\u0026((1\u00260)|1)).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((!(1|0))\u0026((1\u00260)|1)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((!(0|1))\u0026((1\u00260)|1)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((!(1|1))\u0026((1\u00260)|1)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((!(0|0))\u0026((0\u00261)|1)).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((!(1|0))\u0026((0\u00261)|1)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((!(0|1))\u0026((0\u00261)|1)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((!(1|1))\u0026((0\u00261)|1)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((!(0|0))\u0026((1\u00261)|1)).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((!(1|0))\u0026((1\u00261)|1)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((!(0|1))\u0026((1\u00261)|1)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((!(1|1))\u0026((1\u00261)|1)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!((0|0)|0)).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!((1|0)|0)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!((0|1)|0)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!((1|1)|0)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!((0|0)|1)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!((1|0)|1)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!((0|1)|1)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!((1|1)|1)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(0|(!(!(0\u0026(0\u00260))))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(1|(!(!(0\u0026(0\u00260))))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(0|(!(!(1\u0026(0\u00260))))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(1|(!(!(1\u0026(0\u00260))))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(0|(!(!(0\u0026(1\u00260))))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(1|(!(!(0\u0026(1\u00260))))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(0|(!(!(1\u0026(1\u00260))))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(1|(!(!(1\u0026(1\u00260))))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(0|(!(!(0\u0026(0\u00261))))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(1|(!(!(0\u0026(0\u00261))))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(0|(!(!(1\u0026(0\u00261))))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(1|(!(!(1\u0026(0\u00261))))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(0|(!(!(0\u0026(1\u00261))))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(1|(!(!(0\u0026(1\u00261))))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(0|(!(!(1\u0026(1\u00261))))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(1|(!(!(1\u0026(1\u00261))))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(0|(!(0\u00260))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(1|(!(0\u00260))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(0|(!(1\u00260))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(1|(!(1\u00260))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(0|(!(0\u00261))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(1|(!(0\u00261))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(0|(!(1\u00261))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(1|(!(1\u00261))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!(!(0|0))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!(!(1|0))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!(!(0|1))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!(!(1|1))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!(!(!(!(0\u00260))))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!(!(!(!(1\u00260))))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!(!(!(!(0\u00261))))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!(!(!(!(1\u00261))))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(((!0)|0)\u0026(!((!0)|0))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(((!1)|0)\u0026(!((!0)|0))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(((!0)|1)\u0026(!((!0)|0))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(((!1)|1)\u0026(!((!0)|0))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(((!0)|0)\u0026(!((!1)|0))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(((!1)|0)\u0026(!((!1)|0))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(((!0)|1)\u0026(!((!1)|0))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(((!1)|1)\u0026(!((!1)|0))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(((!0)|0)\u0026(!((!0)|1))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(((!1)|0)\u0026(!((!0)|1))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(((!0)|1)\u0026(!((!0)|1))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(((!1)|1)\u0026(!((!0)|1))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(((!0)|0)\u0026(!((!1)|1))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(((!1)|0)\u0026(!((!1)|1))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(((!0)|1)\u0026(!((!1)|1))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(((!1)|1)\u0026(!((!1)|1))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!(((0\u00260)\u00260)|(!0))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!(((1\u00260)\u00260)|(!0))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!(((0\u00261)\u00260)|(!0))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!(((1\u00261)\u00260)|(!0))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!(((0\u00260)\u00261)|(!0))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!(((1\u00260)\u00261)|(!0))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!(((0\u00261)\u00261)|(!0))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!(((1\u00261)\u00261)|(!0))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!(((0\u00260)\u00260)|(!1))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!(((1\u00260)\u00260)|(!1))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!(((0\u00261)\u00260)|(!1))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!(((1\u00261)\u00260)|(!1))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!(((0\u00260)\u00261)|(!1))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!(((1\u00260)\u00261)|(!1))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!(((0\u00261)\u00261)|(!1))).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!(((1\u00261)\u00261)|(!1))).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!((!(0\u0026(0|0)))\u00260)).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!((!(1\u0026(0|0)))\u00260)).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!((!(0\u0026(1|0)))\u00260)).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!((!(1\u0026(1|0)))\u00260)).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!((!(0\u0026(0|1)))\u00260)).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!((!(1\u0026(0|1)))\u00260)).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!((!(0\u0026(1|1)))\u00260)).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!((!(1\u0026(1|1)))\u00260)).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!((!(0\u0026(0|0)))\u00261)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!((!(1\u0026(0|0)))\u00261)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!((!(0\u0026(1|0)))\u00261)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!((!(1\u0026(1|0)))\u00261)).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!((!(0\u0026(0|1)))\u00261)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!((!(1\u0026(0|1)))\u00261)).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!((!(0\u0026(1|1)))\u00261)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "(!((!(1\u0026(1|1)))\u00261)).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((0|0)|((!0)|0)).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((1|0)|((!0)|0)).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((0|1)|((!0)|0)).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((1|1)|((!0)|0)).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((0|0)|((!1)|0)).",
+      "targets": [
+        0
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((1|0)|((!1)|0)).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((0|1)|((!1)|0)).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((1|1)|((!1)|0)).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((0|0)|((!0)|1)).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((1|0)|((!0)|1)).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((0|1)|((!0)|1)).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((1|1)|((!0)|1)).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((0|0)|((!1)|1)).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((1|0)|((!1)|1)).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((0|1)|((!1)|1)).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    },
+    {
+      "program": "((1|1)|((!1)|1)).",
+      "targets": [
+        1
+      ],
+      "group": "diverse-development-v1"
+    }
+  ],
+  "sha256": "6b75e1e12a5e99e41c029f8843696e9fb619a9075c26c67aec665fbdfd585f8e"
+}

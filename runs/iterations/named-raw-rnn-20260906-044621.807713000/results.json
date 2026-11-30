@@ -1,0 +1,1048 @@
+{
+  "1": {
+    "composition": {
+      "all": {
+        "count": 19456,
+        "correct": 10427,
+        "runtime_errors": 0,
+        "mean_loss": 6.566534306487786,
+        "failures": [
+          {
+            "program": "(!(!A)).",
+            "register": "00000010",
+            "target": 0,
+            "valid": true,
+            "group": "two-gate"
+          },
+          {
+            "program": "(!(!A)).",
+            "register": "00000110",
+            "target": 0,
+            "valid": true,
+            "group": "two-gate"
+          },
+          {
+            "program": "(!(!A)).",
+            "register": "00000111",
+            "target": 0,
+            "valid": true,
+            "group": "two-gate"
+          },
+          {
+            "program": "(!(!A)).",
+            "register": "00010101",
+            "target": 0,
+            "valid": true,
+            "group": "two-gate"
+          },
+          {
+            "program": "(!(!A)).",
+            "register": "00010111",
+            "target": 0,
+            "valid": true,
+            "group": "two-gate"
+          },
+          {
+            "program": "(!(!A)).",
+            "register": "00100010",
+            "target": 0,
+            "valid": true,
+            "group": "two-gate"
+          },
+          {
+            "program": "(!(!A)).",
+            "register": "00100011",
+            "target": 0,
+            "valid": true,
+            "group": "two-gate"
+          },
+          {
+            "program": "(!(!A)).",
+            "register": "00100111",
+            "target": 0,
+            "valid": true,
+            "group": "two-gate"
+          },
+          {
+            "program": "(!(!A)).",
+            "register": "00101011",
+            "target": 0,
+            "valid": true,
+            "group": "two-gate"
+          },
+          {
+            "program": "(!(!A)).",
+            "register": "00101111",
+            "target": 0,
+            "valid": true,
+            "group": "two-gate"
+          },
+          {
+            "program": "(!(!A)).",
+            "register": "00110111",
+            "target": 0,
+            "valid": true,
+            "group": "two-gate"
+          },
+          {
+            "program": "(!(!A)).",
+            "register": "00111011",
+            "target": 0,
+            "valid": true,
+            "group": "two-gate"
+          },
+          {
+            "program": "(!(!A)).",
+            "register": "00111110",
+            "target": 0,
+            "valid": true,
+            "group": "two-gate"
+          },
+          {
+            "program": "(!(!A)).",
+            "register": "00111111",
+            "target": 0,
+            "valid": true,
+            "group": "two-gate"
+          },
+          {
+            "program": "(!(!A)).",
+            "register": "01000111",
+            "target": 0,
+            "valid": true,
+            "group": "two-gate"
+          },
+          {
+            "program": "(!(!A)).",
+            "register": "01001011",
+            "target": 0,
+            "valid": true,
+            "group": "two-gate"
+          },
+          {
+            "program": "(!(!A)).",
+            "register": "01001101",
+            "target": 0,
+            "valid": true,
+            "group": "two-gate"
+          },
+          {
+            "program": "(!(!A)).",
+            "register": "01001110",
+            "target": 0,
+            "valid": true,
+            "group": "two-gate"
+          },
+          {
+            "program": "(!(!A)).",
+            "register": "01001111",
+            "target": 0,
+            "valid": true,
+            "group": "two-gate"
+          },
+          {
+            "program": "(!(!A)).",
+            "register": "01011011",
+            "target": 0,
+            "valid": true,
+            "group": "two-gate"
+          }
+        ]
+      },
+      "two-gate": {
+        "count": 12288,
+        "correct": 6579,
+        "runtime_errors": 0,
+        "mean_loss": 6.516636968628762,
+        "failures": [
+          {
+            "program": "(!(!A)).",
+            "register": "00000010",
+            "target": 0,
+            "valid": true,
+            "group": "two-gate"
+          },
+          {
+            "program": "(!(!A)).",
+            "register": "00000110",
+            "target": 0,
+            "valid": true,
+            "group": "two-gate"
+          },
+          {
+            "program": "(!(!A)).",
+            "register": "00000111",
+            "target": 0,
+            "valid": true,
+            "group": "two-gate"
+          },
+          {
+            "program": "(!(!A)).",
+            "register": "00010101",
+            "target": 0,
+            "valid": true,
+            "group": "two-gate"
+          },
+          {
+            "program": "(!(!A)).",
+            "register": "00010111",
+            "target": 0,
+            "valid": true,
+            "group": "two-gate"
+          },
+          {
+            "program": "(!(!A)).",
+            "register": "00100010",
+            "target": 0,
+            "valid": true,
+            "group": "two-gate"
+          },
+          {
+            "program": "(!(!A)).",
+            "register": "00100011",
+            "target": 0,
+            "valid": true,
+            "group": "two-gate"
+          },
+          {
+            "program": "(!(!A)).",
+            "register": "00100111",
+            "target": 0,
+            "valid": true,
+            "group": "two-gate"
+          },
+          {
+            "program": "(!(!A)).",
+            "register": "00101011",
+            "target": 0,
+            "valid": true,
+            "group": "two-gate"
+          },
+          {
+            "program": "(!(!A)).",
+            "register": "00101111",
+            "target": 0,
+            "valid": true,
+            "group": "two-gate"
+          },
+          {
+            "program": "(!(!A)).",
+            "register": "00110111",
+            "target": 0,
+            "valid": true,
+            "group": "two-gate"
+          },
+          {
+            "program": "(!(!A)).",
+            "register": "00111011",
+            "target": 0,
+            "valid": true,
+            "group": "two-gate"
+          },
+          {
+            "program": "(!(!A)).",
+            "register": "00111110",
+            "target": 0,
+            "valid": true,
+            "group": "two-gate"
+          },
+          {
+            "program": "(!(!A)).",
+            "register": "00111111",
+            "target": 0,
+            "valid": true,
+            "group": "two-gate"
+          },
+          {
+            "program": "(!(!A)).",
+            "register": "01000111",
+            "target": 0,
+            "valid": true,
+            "group": "two-gate"
+          },
+          {
+            "program": "(!(!A)).",
+            "register": "01001011",
+            "target": 0,
+            "valid": true,
+            "group": "two-gate"
+          },
+          {
+            "program": "(!(!A)).",
+            "register": "01001101",
+            "target": 0,
+            "valid": true,
+            "group": "two-gate"
+          },
+          {
+            "program": "(!(!A)).",
+            "register": "01001110",
+            "target": 0,
+            "valid": true,
+            "group": "two-gate"
+          },
+          {
+            "program": "(!(!A)).",
+            "register": "01001111",
+            "target": 0,
+            "valid": true,
+            "group": "two-gate"
+          },
+          {
+            "program": "(!(!A)).",
+            "register": "01011011",
+            "target": 0,
+            "valid": true,
+            "group": "two-gate"
+          }
+        ]
+      },
+      "xor": {
+        "count": 7168,
+        "correct": 3848,
+        "runtime_errors": 0,
+        "mean_loss": 6.652072599960399,
+        "failures": [
+          {
+            "program": "((A|B)\u0026(!(A\u0026B))).",
+            "register": "00000011",
+            "target": 0,
+            "valid": true,
+            "group": "xor"
+          },
+          {
+            "program": "((A|B)\u0026(!(A\u0026B))).",
+            "register": "00000111",
+            "target": 0,
+            "valid": true,
+            "group": "xor"
+          },
+          {
+            "program": "((A|B)\u0026(!(A\u0026B))).",
+            "register": "00001100",
+            "target": 0,
+            "valid": true,
+            "group": "xor"
+          },
+          {
+            "program": "((A|B)\u0026(!(A\u0026B))).",
+            "register": "00001101",
+            "target": 0,
+            "valid": true,
+            "group": "xor"
+          },
+          {
+            "program": "((A|B)\u0026(!(A\u0026B))).",
+            "register": "00001110",
+            "target": 0,
+            "valid": true,
+            "group": "xor"
+          },
+          {
+            "program": "((A|B)\u0026(!(A\u0026B))).",
+            "register": "00001111",
+            "target": 0,
+            "valid": true,
+            "group": "xor"
+          },
+          {
+            "program": "((A|B)\u0026(!(A\u0026B))).",
+            "register": "00010001",
+            "target": 0,
+            "valid": true,
+            "group": "xor"
+          },
+          {
+            "program": "((A|B)\u0026(!(A\u0026B))).",
+            "register": "00010011",
+            "target": 0,
+            "valid": true,
+            "group": "xor"
+          },
+          {
+            "program": "((A|B)\u0026(!(A\u0026B))).",
+            "register": "00010100",
+            "target": 0,
+            "valid": true,
+            "group": "xor"
+          },
+          {
+            "program": "((A|B)\u0026(!(A\u0026B))).",
+            "register": "00010101",
+            "target": 0,
+            "valid": true,
+            "group": "xor"
+          },
+          {
+            "program": "((A|B)\u0026(!(A\u0026B))).",
+            "register": "00011001",
+            "target": 0,
+            "valid": true,
+            "group": "xor"
+          },
+          {
+            "program": "((A|B)\u0026(!(A\u0026B))).",
+            "register": "00011010",
+            "target": 0,
+            "valid": true,
+            "group": "xor"
+          },
+          {
+            "program": "((A|B)\u0026(!(A\u0026B))).",
+            "register": "00011101",
+            "target": 0,
+            "valid": true,
+            "group": "xor"
+          },
+          {
+            "program": "((A|B)\u0026(!(A\u0026B))).",
+            "register": "00011110",
+            "target": 0,
+            "valid": true,
+            "group": "xor"
+          },
+          {
+            "program": "((A|B)\u0026(!(A\u0026B))).",
+            "register": "00011111",
+            "target": 0,
+            "valid": true,
+            "group": "xor"
+          },
+          {
+            "program": "((A|B)\u0026(!(A\u0026B))).",
+            "register": "00100010",
+            "target": 0,
+            "valid": true,
+            "group": "xor"
+          },
+          {
+            "program": "((A|B)\u0026(!(A\u0026B))).",
+            "register": "00100011",
+            "target": 0,
+            "valid": true,
+            "group": "xor"
+          },
+          {
+            "program": "((A|B)\u0026(!(A\u0026B))).",
+            "register": "00101000",
+            "target": 0,
+            "valid": true,
+            "group": "xor"
+          },
+          {
+            "program": "((A|B)\u0026(!(A\u0026B))).",
+            "register": "00101001",
+            "target": 0,
+            "valid": true,
+            "group": "xor"
+          },
+          {
+            "program": "((A|B)\u0026(!(A\u0026B))).",
+            "register": "00101010",
+            "target": 0,
+            "valid": true,
+            "group": "xor"
+          }
+        ]
+      }
+    },
+    "selected_sha256": "faf66844d380f7a856c65e1a54ed19e2467d55be6110c878e2db2cbc2ba50417",
+    "training": {
+      "all": {
+        "count": 6144,
+        "correct": 6144,
+        "runtime_errors": 0,
+        "mean_loss": 0.000019653071579830035,
+        "failures": []
+      },
+      "and": {
+        "count": 2048,
+        "correct": 2048,
+        "runtime_errors": 0,
+        "mean_loss": 0.000004864156716573377,
+        "failures": []
+      },
+      "lookup": {
+        "count": 1024,
+        "correct": 1024,
+        "runtime_errors": 0,
+        "mean_loss": 0.000049931207111225136,
+        "failures": []
+      },
+      "not": {
+        "count": 1024,
+        "correct": 1024,
+        "runtime_errors": 0,
+        "mean_loss": 0.000005926016411184854,
+        "failures": []
+      },
+      "or": {
+        "count": 2048,
+        "correct": 2048,
+        "runtime_errors": 0,
+        "mean_loss": 0.000026166446261711713,
+        "failures": []
+      }
+    },
+    "validation": {
+      "all": {
+        "count": 6144,
+        "correct": 6144,
+        "runtime_errors": 0,
+        "mean_loss": 0.000031805672069848725,
+        "failures": []
+      },
+      "and": {
+        "count": 2048,
+        "correct": 2048,
+        "runtime_errors": 0,
+        "mean_loss": 0.000021265978938885057,
+        "failures": []
+      },
+      "lookup": {
+        "count": 1024,
+        "correct": 1024,
+        "runtime_errors": 0,
+        "mean_loss": 0.00005359805539168818,
+        "failures": []
+      },
+      "not": {
+        "count": 1024,
+        "correct": 1024,
+        "runtime_errors": 0,
+        "mean_loss": 0.000017951765499488347,
+        "failures": []
+      },
+      "or": {
+        "count": 2048,
+        "correct": 2048,
+        "runtime_errors": 0,
+        "mean_loss": 0.00003837612682507266,
+        "failures": []
+      }
+    }
+  },
+  "2": {
+    "composition": {
+      "all": {
+        "count": 19456,
+        "correct": 9694,
+        "runtime_errors": 0,
+        "mean_loss": 6.039895449322949,
+        "failures": [
+          {
+            "program": "(!(!A)).",
+            "register": "00000000",
+            "target": 0,
+            "valid": true,
+            "group": "two-gate"
+          },
+          {
+            "program": "(!(!A)).",
+            "register": "00000001",
+            "target": 0,
+            "valid": true,
+            "group": "two-gate"
+          },
+          {
+            "program": "(!(!A)).",
+            "register": "00000010",
+            "target": 0,
+            "valid": true,
+            "group": "two-gate"
+          },
+          {
+            "program": "(!(!A)).",
+            "register": "00000011",
+            "target": 0,
+            "valid": true,
+            "group": "two-gate"
+          },
+          {
+            "program": "(!(!A)).",
+            "register": "00000100",
+            "target": 0,
+            "valid": true,
+            "group": "two-gate"
+          },
+          {
+            "program": "(!(!A)).",
+            "register": "00000101",
+            "target": 0,
+            "valid": true,
+            "group": "two-gate"
+          },
+          {
+            "program": "(!(!A)).",
+            "register": "00000110",
+            "target": 0,
+            "valid": true,
+            "group": "two-gate"
+          },
+          {
+            "program": "(!(!A)).",
+            "register": "00000111",
+            "target": 0,
+            "valid": true,
+            "group": "two-gate"
+          },
+          {
+            "program": "(!(!A)).",
+            "register": "00001000",
+            "target": 0,
+            "valid": true,
+            "group": "two-gate"
+          },
+          {
+            "program": "(!(!A)).",
+            "register": "00001001",
+            "target": 0,
+            "valid": true,
+            "group": "two-gate"
+          },
+          {
+            "program": "(!(!A)).",
+            "register": "00001010",
+            "target": 0,
+            "valid": true,
+            "group": "two-gate"
+          },
+          {
+            "program": "(!(!A)).",
+            "register": "00001100",
+            "target": 0,
+            "valid": true,
+            "group": "two-gate"
+          },
+          {
+            "program": "(!(!A)).",
+            "register": "00001101",
+            "target": 0,
+            "valid": true,
+            "group": "two-gate"
+          },
+          {
+            "program": "(!(!A)).",
+            "register": "00001110",
+            "target": 0,
+            "valid": true,
+            "group": "two-gate"
+          },
+          {
+            "program": "(!(!A)).",
+            "register": "00001111",
+            "target": 0,
+            "valid": true,
+            "group": "two-gate"
+          },
+          {
+            "program": "(!(!A)).",
+            "register": "00010000",
+            "target": 0,
+            "valid": true,
+            "group": "two-gate"
+          },
+          {
+            "program": "(!(!A)).",
+            "register": "00010001",
+            "target": 0,
+            "valid": true,
+            "group": "two-gate"
+          },
+          {
+            "program": "(!(!A)).",
+            "register": "00010010",
+            "target": 0,
+            "valid": true,
+            "group": "two-gate"
+          },
+          {
+            "program": "(!(!A)).",
+            "register": "00010011",
+            "target": 0,
+            "valid": true,
+            "group": "two-gate"
+          },
+          {
+            "program": "(!(!A)).",
+            "register": "00010100",
+            "target": 0,
+            "valid": true,
+            "group": "two-gate"
+          }
+        ]
+      },
+      "two-gate": {
+        "count": 12288,
+        "correct": 6183,
+        "runtime_errors": 0,
+        "mean_loss": 6.295592433144221,
+        "failures": [
+          {
+            "program": "(!(!A)).",
+            "register": "00000000",
+            "target": 0,
+            "valid": true,
+            "group": "two-gate"
+          },
+          {
+            "program": "(!(!A)).",
+            "register": "00000001",
+            "target": 0,
+            "valid": true,
+            "group": "two-gate"
+          },
+          {
+            "program": "(!(!A)).",
+            "register": "00000010",
+            "target": 0,
+            "valid": true,
+            "group": "two-gate"
+          },
+          {
+            "program": "(!(!A)).",
+            "register": "00000011",
+            "target": 0,
+            "valid": true,
+            "group": "two-gate"
+          },
+          {
+            "program": "(!(!A)).",
+            "register": "00000100",
+            "target": 0,
+            "valid": true,
+            "group": "two-gate"
+          },
+          {
+            "program": "(!(!A)).",
+            "register": "00000101",
+            "target": 0,
+            "valid": true,
+            "group": "two-gate"
+          },
+          {
+            "program": "(!(!A)).",
+            "register": "00000110",
+            "target": 0,
+            "valid": true,
+            "group": "two-gate"
+          },
+          {
+            "program": "(!(!A)).",
+            "register": "00000111",
+            "target": 0,
+            "valid": true,
+            "group": "two-gate"
+          },
+          {
+            "program": "(!(!A)).",
+            "register": "00001000",
+            "target": 0,
+            "valid": true,
+            "group": "two-gate"
+          },
+          {
+            "program": "(!(!A)).",
+            "register": "00001001",
+            "target": 0,
+            "valid": true,
+            "group": "two-gate"
+          },
+          {
+            "program": "(!(!A)).",
+            "register": "00001010",
+            "target": 0,
+            "valid": true,
+            "group": "two-gate"
+          },
+          {
+            "program": "(!(!A)).",
+            "register": "00001100",
+            "target": 0,
+            "valid": true,
+            "group": "two-gate"
+          },
+          {
+            "program": "(!(!A)).",
+            "register": "00001101",
+            "target": 0,
+            "valid": true,
+            "group": "two-gate"
+          },
+          {
+            "program": "(!(!A)).",
+            "register": "00001110",
+            "target": 0,
+            "valid": true,
+            "group": "two-gate"
+          },
+          {
+            "program": "(!(!A)).",
+            "register": "00001111",
+            "target": 0,
+            "valid": true,
+            "group": "two-gate"
+          },
+          {
+            "program": "(!(!A)).",
+            "register": "00010000",
+            "target": 0,
+            "valid": true,
+            "group": "two-gate"
+          },
+          {
+            "program": "(!(!A)).",
+            "register": "00010001",
+            "target": 0,
+            "valid": true,
+            "group": "two-gate"
+          },
+          {
+            "program": "(!(!A)).",
+            "register": "00010010",
+            "target": 0,
+            "valid": true,
+            "group": "two-gate"
+          },
+          {
+            "program": "(!(!A)).",
+            "register": "00010011",
+            "target": 0,
+            "valid": true,
+            "group": "two-gate"
+          },
+          {
+            "program": "(!(!A)).",
+            "register": "00010100",
+            "target": 0,
+            "valid": true,
+            "group": "two-gate"
+          }
+        ]
+      },
+      "xor": {
+        "count": 7168,
+        "correct": 3511,
+        "runtime_errors": 0,
+        "mean_loss": 5.601557762772258,
+        "failures": [
+          {
+            "program": "((A|B)\u0026(!(A\u0026B))).",
+            "register": "00000000",
+            "target": 0,
+            "valid": true,
+            "group": "xor"
+          },
+          {
+            "program": "((A|B)\u0026(!(A\u0026B))).",
+            "register": "00000001",
+            "target": 0,
+            "valid": true,
+            "group": "xor"
+          },
+          {
+            "program": "((A|B)\u0026(!(A\u0026B))).",
+            "register": "00000010",
+            "target": 0,
+            "valid": true,
+            "group": "xor"
+          },
+          {
+            "program": "((A|B)\u0026(!(A\u0026B))).",
+            "register": "00000011",
+            "target": 0,
+            "valid": true,
+            "group": "xor"
+          },
+          {
+            "program": "((A|B)\u0026(!(A\u0026B))).",
+            "register": "00000100",
+            "target": 0,
+            "valid": true,
+            "group": "xor"
+          },
+          {
+            "program": "((A|B)\u0026(!(A\u0026B))).",
+            "register": "00000101",
+            "target": 0,
+            "valid": true,
+            "group": "xor"
+          },
+          {
+            "program": "((A|B)\u0026(!(A\u0026B))).",
+            "register": "00000110",
+            "target": 0,
+            "valid": true,
+            "group": "xor"
+          },
+          {
+            "program": "((A|B)\u0026(!(A\u0026B))).",
+            "register": "00000111",
+            "target": 0,
+            "valid": true,
+            "group": "xor"
+          },
+          {
+            "program": "((A|B)\u0026(!(A\u0026B))).",
+            "register": "00001000",
+            "target": 0,
+            "valid": true,
+            "group": "xor"
+          },
+          {
+            "program": "((A|B)\u0026(!(A\u0026B))).",
+            "register": "00001001",
+            "target": 0,
+            "valid": true,
+            "group": "xor"
+          },
+          {
+            "program": "((A|B)\u0026(!(A\u0026B))).",
+            "register": "00001010",
+            "target": 0,
+            "valid": true,
+            "group": "xor"
+          },
+          {
+            "program": "((A|B)\u0026(!(A\u0026B))).",
+            "register": "00001011",
+            "target": 0,
+            "valid": true,
+            "group": "xor"
+          },
+          {
+            "program": "((A|B)\u0026(!(A\u0026B))).",
+            "register": "00001100",
+            "target": 0,
+            "valid": true,
+            "group": "xor"
+          },
+          {
+            "program": "((A|B)\u0026(!(A\u0026B))).",
+            "register": "00001101",
+            "target": 0,
+            "valid": true,
+            "group": "xor"
+          },
+          {
+            "program": "((A|B)\u0026(!(A\u0026B))).",
+            "register": "00001110",
+            "target": 0,
+            "valid": true,
+            "group": "xor"
+          },
+          {
+            "program": "((A|B)\u0026(!(A\u0026B))).",
+            "register": "00001111",
+            "target": 0,
+            "valid": true,
+            "group": "xor"
+          },
+          {
+            "program": "((A|B)\u0026(!(A\u0026B))).",
+            "register": "00010000",
+            "target": 0,
+            "valid": true,
+            "group": "xor"
+          },
+          {
+            "program": "((A|B)\u0026(!(A\u0026B))).",
+            "register": "00010001",
+            "target": 0,
+            "valid": true,
+            "group": "xor"
+          },
+          {
+            "program": "((A|B)\u0026(!(A\u0026B))).",
+            "register": "00010010",
+            "target": 0,
+            "valid": true,
+            "group": "xor"
+          },
+          {
+            "program": "((A|B)\u0026(!(A\u0026B))).",
+            "register": "00010011",
+            "target": 0,
+            "valid": true,
+            "group": "xor"
+          }
+        ]
+      }
+    },
+    "selected_sha256": "53d58070c5080eaf5bccca43632b7a987630ede3593ff45efa450daae60982cd",
+    "training": {
+      "all": {
+        "count": 6144,
+        "correct": 6144,
+        "runtime_errors": 0,
+        "mean_loss": 0.00007220047866934779,
+        "failures": []
+      },
+      "and": {
+        "count": 2048,
+        "correct": 2048,
+        "runtime_errors": 0,
+        "mean_loss": 0.000025890329377631582,
+        "failures": []
+      },
+      "lookup": {
+        "count": 1024,
+        "correct": 1024,
+        "runtime_errors": 0,
+        "mean_loss": 0.00016738746776957821,
+        "failures": []
+      },
+      "not": {
+        "count": 1024,
+        "correct": 1024,
+        "runtime_errors": 0,
+        "mean_loss": 0.00004733795170536412,
+        "failures": []
+      },
+      "or": {
+        "count": 2048,
+        "correct": 2048,
+        "runtime_errors": 0,
+        "mean_loss": 0.0000833483968929403,
+        "failures": []
+      }
+    },
+    "validation": {
+      "all": {
+        "count": 6144,
+        "correct": 6144,
+        "runtime_errors": 0,
+        "mean_loss": 0.0000966710410459473,
+        "failures": []
+      },
+      "and": {
+        "count": 2048,
+        "correct": 2048,
+        "runtime_errors": 0,
+        "mean_loss": 0.00008150496577251185,
+        "failures": []
+      },
+      "lookup": {
+        "count": 1024,
+        "correct": 1024,
+        "runtime_errors": 0,
+        "mean_loss": 0.00017356332796908207,
+        "failures": []
+      },
+      "not": {
+        "count": 1024,
+        "correct": 1024,
+        "runtime_errors": 0,
+        "mean_loss": 0.00006853190379039872,
+        "failures": []
+      },
+      "or": {
+        "count": 2048,
+        "correct": 2048,
+        "runtime_errors": 0,
+        "mean_loss": 0.0000874605414855898,
+        "failures": []
+      }
+    }
+  }
+}

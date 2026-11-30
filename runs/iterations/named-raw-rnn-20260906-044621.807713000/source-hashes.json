@@ -1,0 +1,7 @@
+{
+  "experiments/named-raw-rnn-plan.md": "ed51d20ebbdbc32b65217e2865a7112ff0581188790646cfb0e57c1728168621",
+  "named_final_experiment_test.go": "27da7773c0b8ae1f4a8259079505ec2ce201df56e5c3db25ed7d85d38cc4fb1c",
+  "named_rnn.go": "8c476e1f24a24af2c878e3f9c254ad03095e9d8e55a353631501476760f32405",
+  "named_rnn_experiment_test.go": "95aac312a0dbf98d2d9a9154022a2170c08f8cfd7f367eda1b8f7b9d0059f79d",
+  "optimizer.go": "05e5de0f9f2c9e4fa3f20eb357469ee28b6e8a08fc90e6f7f5048e21df7e72be"
+}

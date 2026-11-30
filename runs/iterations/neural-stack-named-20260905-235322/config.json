@@ -1,0 +1,17 @@
+{
+  "architecture": "neural-stack-named-v1",
+  "batch": 128,
+  "limit_seconds": 300,
+  "limit_updates": 100000,
+  "literal_substitution_at_inference": false,
+  "optimizer": "fresh Adam .001",
+  "parameters": 5198,
+  "parent": "runs/iterations/neural-stack-reject-scratch-20260905-223433/seed-1/selected.json",
+  "parent_sha256": "49167c71d450dd3194beb9dec350bd4c36706d24fc16d6cd75aba8bbe9603308",
+  "raw_names": true,
+  "register_width": 8,
+  "sampling_seed": 98101,
+  "seed": 1,
+  "selection": "zero exhaustive local errors and margin \u003e= .01; development checks trigger exhaustive check",
+  "supervision": "local action and named-lookup labels"
+}

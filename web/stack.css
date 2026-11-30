@@ -1,0 +1,26 @@
+.stack-cells,.hidden-cells { display: flex; flex-wrap: wrap; gap: 5px; min-height: 48px; }
+.stack-cells span { padding: 6px 12px; border: 1px solid var(--border); border-radius: 5px; font: 20px ui-monospace,monospace; }
+.stack-cells span:last-child { border-color: var(--teal); }
+.hidden-cells span { width: 18px; height: 20px; }
+#weights { width: 100%; height: 320px; cursor: crosshair; }
+#action { color: var(--teal); }
+.controls { flex-wrap: wrap; }
+#program { width: min(100%,700px); }
+select { max-width: 100%; }
+.register-bits { display:flex; flex-wrap:wrap; gap:8px; margin:12px 0 20px; }
+.register-bits button { font: 17px ui-monospace,monospace; min-width:80px; }
+.register-bits button[aria-pressed="true"] { background:var(--teal); color:#10201b; }
+#wiring { overflow-x:auto; }
+#wiring svg { width:100%; min-width:600px; max-height:650px; }
+.wire { fill:none; stroke:#677e85; stroke-width:2; }
+.wire.active { stroke:var(--teal); stroke-width:4; }
+.circuit-node rect { fill:#16242c; stroke:#82959e; stroke-width:1.5; }
+.circuit-node.active rect { stroke:var(--teal); stroke-width:3; }
+.circuit-node text { fill:#eef2f2; font:16px ui-monospace,monospace; }
+.circuit-node .output-label { font-size:12px; fill:#aebfc4; }
+.truth-scroll { max-height:400px; overflow:auto; }
+.truth-scroll table { border-collapse:collapse; width:100%; }
+.truth-scroll td,.truth-scroll th { padding:8px 14px; text-align:center; border-bottom:1px solid var(--border); }
+.truth-scroll tbody tr { cursor:pointer; }
+.truth-scroll tbody tr:hover,.truth-scroll tbody tr:focus { background:#234038; outline:2px solid var(--teal); }
+[hidden] { display:none !important; }

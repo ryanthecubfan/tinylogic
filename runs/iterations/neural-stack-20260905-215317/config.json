@@ -1,0 +1,18 @@
+{
+  "architecture": "teacher-supervised-neural-stack",
+  "batch_size": 64,
+  "hidden": 64,
+  "host": "local MacBook",
+  "learned": "raw-character-to-stack-action controller, including predicted reduction bits",
+  "max_seconds_per_seed": 180,
+  "max_updates": 20000,
+  "parameters": 3148,
+  "rate": 0.001,
+  "seeds": [
+    1,
+    2,
+    3
+  ],
+  "selection": "first zero local errors with minimum probability margin \u003e= .05",
+  "supplied": "generic stack, top four slots, twelve generic actions"
+}

@@ -1,0 +1,18 @@
+{
+  "checkpoint_sha256": "262265f1e24a7bc8e00b889e66a216624de4c340b63bb6f0fe0980d205d1cede",
+  "frozen_labels_crosschecked": 25344,
+  "frozen_score": {
+    "count": 25344,
+    "correct": 25344,
+    "runtime_errors": 0,
+    "failures": []
+  },
+  "independent_score": {
+    "count": 22856,
+    "correct": 22856,
+    "runtime_errors": 0,
+    "failures": []
+  },
+  "note": "Independent alias, unused-bit and boundary tests; no training or checkpoint selection.",
+  "original_checkpoints_unchanged": 5
+}

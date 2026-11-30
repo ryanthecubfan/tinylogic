@@ -1,0 +1,7 @@
+{
+  "runs/iterations/neural-stack-20260905-215317/seed-1/selected.json": "7b1e697def5e36afc5a2a536f517e0f0a479bbccef60e49d903c95f86030e378",
+  "runs/iterations/neural-stack-20260905-215317/seed-2/selected.json": "b748c06eaad0eda7f2719558d508de2858a10d06e43afc1d0dc0f892b982ac92",
+  "runs/iterations/neural-stack-20260905-215317/seed-3/selected.json": "28744a4aa12bcec0db2ff710ee0945f817479fea5f63b667f6b1bc19d0383f2d",
+  "runs/iterations/neural-stack-reject-finetune-20260905-223433/seed-1/selected.json": "d37cbd7af4dc91c28b53372c43049761b18ef04d4e4f3168f2ec15bec38cbd0e",
+  "runs/iterations/neural-stack-reject-scratch-20260905-223433/seed-1/selected.json": "49167c71d450dd3194beb9dec350bd4c36706d24fc16d6cd75aba8bbe9603308"
+}

@@ -1,0 +1,10 @@
+{
+  "architecture": "dense-moe",
+  "host": "local MacBook",
+  "max_seconds": 180,
+  "max_steps": 250000,
+  "parameters": 14392,
+  "rate": 0.0003,
+  "sampling": "balanced random trees, ops up to 6, structural exclusions",
+  "seed": 1
+}

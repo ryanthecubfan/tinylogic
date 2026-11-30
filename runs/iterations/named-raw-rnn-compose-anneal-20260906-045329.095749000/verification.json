@@ -1,0 +1,28 @@
+{
+  "composition_baselines": {
+    "all": {
+      "always_one_correct": 4200,
+      "always_zero_correct": 3992,
+      "count": 8192
+    },
+    "fresh-deep": {
+      "always_one_correct": 2296,
+      "always_zero_correct": 1800,
+      "count": 4096
+    },
+    "fresh-shallow": {
+      "always_one_correct": 1904,
+      "always_zero_correct": 2192,
+      "count": 4096
+    }
+  },
+  "independent_labels": 52224,
+  "initializations_verified": 2,
+  "prior_checkpoints_unchanged": 33,
+  "scores_reproduced": true,
+  "selected_sha256": {
+    "1": "5f74af35a13b72e0b1c35abcf7f01abacabce79699d0d0a9c3180375e09c527b",
+    "2": "3da557759b677158720c63f4a96841cb7fea154c35a92d6b581e57dee7a78a8d"
+  },
+  "warm_start": true
+}

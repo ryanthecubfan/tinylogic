@@ -1,0 +1,3436 @@
+{
+  "1": {
+    "composition": {
+      "all": {
+        "count": 8192,
+        "correct": 4736,
+        "runtime_errors": 0,
+        "mean_loss": 3.750763365683875,
+        "failures": [
+          {
+            "program": "(!(B\u0026(F|H))).",
+            "register": "00001001",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-shallow"
+          },
+          {
+            "program": "(!(B\u0026(F|H))).",
+            "register": "00001010",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-shallow"
+          },
+          {
+            "program": "(!(B\u0026(F|H))).",
+            "register": "00001011",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-shallow"
+          },
+          {
+            "program": "(!(B\u0026(F|H))).",
+            "register": "00001101",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-shallow"
+          },
+          {
+            "program": "(!(B\u0026(F|H))).",
+            "register": "00001111",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-shallow"
+          },
+          {
+            "program": "(!(B\u0026(F|H))).",
+            "register": "00010011",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-shallow"
+          },
+          {
+            "program": "(!(B\u0026(F|H))).",
+            "register": "00010111",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-shallow"
+          },
+          {
+            "program": "(!(B\u0026(F|H))).",
+            "register": "00011001",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-shallow"
+          },
+          {
+            "program": "(!(B\u0026(F|H))).",
+            "register": "00011010",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-shallow"
+          },
+          {
+            "program": "(!(B\u0026(F|H))).",
+            "register": "00011011",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-shallow"
+          },
+          {
+            "program": "(!(B\u0026(F|H))).",
+            "register": "00011101",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-shallow"
+          },
+          {
+            "program": "(!(B\u0026(F|H))).",
+            "register": "00011111",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-shallow"
+          },
+          {
+            "program": "(!(B\u0026(F|H))).",
+            "register": "00100101",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-shallow"
+          },
+          {
+            "program": "(!(B\u0026(F|H))).",
+            "register": "00101001",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-shallow"
+          },
+          {
+            "program": "(!(B\u0026(F|H))).",
+            "register": "00101011",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-shallow"
+          },
+          {
+            "program": "(!(B\u0026(F|H))).",
+            "register": "00101101",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-shallow"
+          },
+          {
+            "program": "(!(B\u0026(F|H))).",
+            "register": "00101111",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-shallow"
+          },
+          {
+            "program": "(!(B\u0026(F|H))).",
+            "register": "00110101",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-shallow"
+          },
+          {
+            "program": "(!(B\u0026(F|H))).",
+            "register": "00111001",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-shallow"
+          },
+          {
+            "program": "(!(B\u0026(F|H))).",
+            "register": "00111011",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-shallow"
+          }
+        ]
+      },
+      "fresh-deep": {
+        "count": 4096,
+        "correct": 2396,
+        "runtime_errors": 0,
+        "mean_loss": 3.6268792216511456,
+        "failures": [
+          {
+            "program": "((!C)|(!(!((!F)\u0026B)))).",
+            "register": "00000000",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-deep"
+          },
+          {
+            "program": "((!C)|(!(!((!F)\u0026B)))).",
+            "register": "00000001",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-deep"
+          },
+          {
+            "program": "((!C)|(!(!((!F)\u0026B)))).",
+            "register": "00000100",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-deep"
+          },
+          {
+            "program": "((!C)|(!(!((!F)\u0026B)))).",
+            "register": "00000101",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-deep"
+          },
+          {
+            "program": "((!C)|(!(!((!F)\u0026B)))).",
+            "register": "00000110",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-deep"
+          },
+          {
+            "program": "((!C)|(!(!((!F)\u0026B)))).",
+            "register": "00001000",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-deep"
+          },
+          {
+            "program": "((!C)|(!(!((!F)\u0026B)))).",
+            "register": "00001001",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-deep"
+          },
+          {
+            "program": "((!C)|(!(!((!F)\u0026B)))).",
+            "register": "00001100",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-deep"
+          },
+          {
+            "program": "((!C)|(!(!((!F)\u0026B)))).",
+            "register": "00001101",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-deep"
+          },
+          {
+            "program": "((!C)|(!(!((!F)\u0026B)))).",
+            "register": "00001110",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-deep"
+          },
+          {
+            "program": "((!C)|(!(!((!F)\u0026B)))).",
+            "register": "00010000",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-deep"
+          },
+          {
+            "program": "((!C)|(!(!((!F)\u0026B)))).",
+            "register": "00010100",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-deep"
+          },
+          {
+            "program": "((!C)|(!(!((!F)\u0026B)))).",
+            "register": "00010111",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-deep"
+          },
+          {
+            "program": "((!C)|(!(!((!F)\u0026B)))).",
+            "register": "00011010",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-deep"
+          },
+          {
+            "program": "((!C)|(!(!((!F)\u0026B)))).",
+            "register": "00011011",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-deep"
+          },
+          {
+            "program": "((!C)|(!(!((!F)\u0026B)))).",
+            "register": "00011101",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-deep"
+          },
+          {
+            "program": "((!C)|(!(!((!F)\u0026B)))).",
+            "register": "00011111",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-deep"
+          },
+          {
+            "program": "((!C)|(!(!((!F)\u0026B)))).",
+            "register": "00100010",
+            "target": 0,
+            "valid": true,
+            "group": "fresh-deep"
+          },
+          {
+            "program": "((!C)|(!(!((!F)\u0026B)))).",
+            "register": "00100011",
+            "target": 0,
+            "valid": true,
+            "group": "fresh-deep"
+          },
+          {
+            "program": "((!C)|(!(!((!F)\u0026B)))).",
+            "register": "00110000",
+            "target": 0,
+            "valid": true,
+            "group": "fresh-deep"
+          }
+        ]
+      },
+      "fresh-shallow": {
+        "count": 4096,
+        "correct": 2340,
+        "runtime_errors": 0,
+        "mean_loss": 3.8746475097166226,
+        "failures": [
+          {
+            "program": "(!(B\u0026(F|H))).",
+            "register": "00001001",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-shallow"
+          },
+          {
+            "program": "(!(B\u0026(F|H))).",
+            "register": "00001010",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-shallow"
+          },
+          {
+            "program": "(!(B\u0026(F|H))).",
+            "register": "00001011",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-shallow"
+          },
+          {
+            "program": "(!(B\u0026(F|H))).",
+            "register": "00001101",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-shallow"
+          },
+          {
+            "program": "(!(B\u0026(F|H))).",
+            "register": "00001111",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-shallow"
+          },
+          {
+            "program": "(!(B\u0026(F|H))).",
+            "register": "00010011",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-shallow"
+          },
+          {
+            "program": "(!(B\u0026(F|H))).",
+            "register": "00010111",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-shallow"
+          },
+          {
+            "program": "(!(B\u0026(F|H))).",
+            "register": "00011001",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-shallow"
+          },
+          {
+            "program": "(!(B\u0026(F|H))).",
+            "register": "00011010",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-shallow"
+          },
+          {
+            "program": "(!(B\u0026(F|H))).",
+            "register": "00011011",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-shallow"
+          },
+          {
+            "program": "(!(B\u0026(F|H))).",
+            "register": "00011101",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-shallow"
+          },
+          {
+            "program": "(!(B\u0026(F|H))).",
+            "register": "00011111",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-shallow"
+          },
+          {
+            "program": "(!(B\u0026(F|H))).",
+            "register": "00100101",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-shallow"
+          },
+          {
+            "program": "(!(B\u0026(F|H))).",
+            "register": "00101001",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-shallow"
+          },
+          {
+            "program": "(!(B\u0026(F|H))).",
+            "register": "00101011",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-shallow"
+          },
+          {
+            "program": "(!(B\u0026(F|H))).",
+            "register": "00101101",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-shallow"
+          },
+          {
+            "program": "(!(B\u0026(F|H))).",
+            "register": "00101111",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-shallow"
+          },
+          {
+            "program": "(!(B\u0026(F|H))).",
+            "register": "00110101",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-shallow"
+          },
+          {
+            "program": "(!(B\u0026(F|H))).",
+            "register": "00111001",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-shallow"
+          },
+          {
+            "program": "(!(B\u0026(F|H))).",
+            "register": "00111011",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-shallow"
+          }
+        ]
+      }
+    },
+    "selected_sha256": "96aae65a10aa08a53e7ccf1c00735e58bff1dbc872fcf21a61faa95ebcd1c11d",
+    "training": {
+      "all": {
+        "count": 22016,
+        "correct": 18423,
+        "runtime_errors": 0,
+        "mean_loss": 1.4240770365028352,
+        "failures": [
+          {
+            "program": "(A\u0026B).",
+            "register": "01111000",
+            "target": 0,
+            "valid": true,
+            "group": "and"
+          },
+          {
+            "program": "(A\u0026H).",
+            "register": "10011010",
+            "target": 0,
+            "valid": true,
+            "group": "and"
+          },
+          {
+            "program": "(A\u0026H).",
+            "register": "10111000",
+            "target": 0,
+            "valid": true,
+            "group": "and"
+          },
+          {
+            "program": "(A\u0026H).",
+            "register": "10111110",
+            "target": 0,
+            "valid": true,
+            "group": "and"
+          },
+          {
+            "program": "(A\u0026H).",
+            "register": "11011000",
+            "target": 0,
+            "valid": true,
+            "group": "and"
+          },
+          {
+            "program": "(A\u0026H).",
+            "register": "11111010",
+            "target": 0,
+            "valid": true,
+            "group": "and"
+          },
+          {
+            "program": "(A|B).",
+            "register": "00101011",
+            "target": 0,
+            "valid": true,
+            "group": "or"
+          },
+          {
+            "program": "(A|B).",
+            "register": "00111001",
+            "target": 0,
+            "valid": true,
+            "group": "or"
+          },
+          {
+            "program": "(C\u0026B).",
+            "register": "00100111",
+            "target": 0,
+            "valid": true,
+            "group": "and"
+          },
+          {
+            "program": "(C\u0026B).",
+            "register": "00111001",
+            "target": 0,
+            "valid": true,
+            "group": "and"
+          },
+          {
+            "program": "(C\u0026B).",
+            "register": "00111111",
+            "target": 0,
+            "valid": true,
+            "group": "and"
+          },
+          {
+            "program": "(C\u0026B).",
+            "register": "10100110",
+            "target": 0,
+            "valid": true,
+            "group": "and"
+          },
+          {
+            "program": "(C\u0026B).",
+            "register": "10101111",
+            "target": 0,
+            "valid": true,
+            "group": "and"
+          },
+          {
+            "program": "(C\u0026B).",
+            "register": "10111000",
+            "target": 0,
+            "valid": true,
+            "group": "and"
+          },
+          {
+            "program": "(C\u0026B).",
+            "register": "10111101",
+            "target": 0,
+            "valid": true,
+            "group": "and"
+          },
+          {
+            "program": "(C\u0026B).",
+            "register": "10111110",
+            "target": 0,
+            "valid": true,
+            "group": "and"
+          },
+          {
+            "program": "(C\u0026B).",
+            "register": "11000101",
+            "target": 0,
+            "valid": true,
+            "group": "and"
+          },
+          {
+            "program": "(C\u0026B).",
+            "register": "11000110",
+            "target": 0,
+            "valid": true,
+            "group": "and"
+          },
+          {
+            "program": "(D\u0026E).",
+            "register": "10110100",
+            "target": 0,
+            "valid": true,
+            "group": "and"
+          },
+          {
+            "program": "(H\u0026A).",
+            "register": "01000111",
+            "target": 0,
+            "valid": true,
+            "group": "and"
+          }
+        ]
+      },
+      "and": {
+        "count": 2048,
+        "correct": 2028,
+        "runtime_errors": 0,
+        "mean_loss": 0.03037230245157799,
+        "failures": [
+          {
+            "program": "(A\u0026B).",
+            "register": "01111000",
+            "target": 0,
+            "valid": true,
+            "group": "and"
+          },
+          {
+            "program": "(A\u0026H).",
+            "register": "10011010",
+            "target": 0,
+            "valid": true,
+            "group": "and"
+          },
+          {
+            "program": "(A\u0026H).",
+            "register": "10111000",
+            "target": 0,
+            "valid": true,
+            "group": "and"
+          },
+          {
+            "program": "(A\u0026H).",
+            "register": "10111110",
+            "target": 0,
+            "valid": true,
+            "group": "and"
+          },
+          {
+            "program": "(A\u0026H).",
+            "register": "11011000",
+            "target": 0,
+            "valid": true,
+            "group": "and"
+          },
+          {
+            "program": "(A\u0026H).",
+            "register": "11111010",
+            "target": 0,
+            "valid": true,
+            "group": "and"
+          },
+          {
+            "program": "(C\u0026B).",
+            "register": "00100111",
+            "target": 0,
+            "valid": true,
+            "group": "and"
+          },
+          {
+            "program": "(C\u0026B).",
+            "register": "00111001",
+            "target": 0,
+            "valid": true,
+            "group": "and"
+          },
+          {
+            "program": "(C\u0026B).",
+            "register": "00111111",
+            "target": 0,
+            "valid": true,
+            "group": "and"
+          },
+          {
+            "program": "(C\u0026B).",
+            "register": "10100110",
+            "target": 0,
+            "valid": true,
+            "group": "and"
+          },
+          {
+            "program": "(C\u0026B).",
+            "register": "10101111",
+            "target": 0,
+            "valid": true,
+            "group": "and"
+          },
+          {
+            "program": "(C\u0026B).",
+            "register": "10111000",
+            "target": 0,
+            "valid": true,
+            "group": "and"
+          },
+          {
+            "program": "(C\u0026B).",
+            "register": "10111101",
+            "target": 0,
+            "valid": true,
+            "group": "and"
+          },
+          {
+            "program": "(C\u0026B).",
+            "register": "10111110",
+            "target": 0,
+            "valid": true,
+            "group": "and"
+          },
+          {
+            "program": "(C\u0026B).",
+            "register": "11000101",
+            "target": 0,
+            "valid": true,
+            "group": "and"
+          },
+          {
+            "program": "(C\u0026B).",
+            "register": "11000110",
+            "target": 0,
+            "valid": true,
+            "group": "and"
+          },
+          {
+            "program": "(D\u0026E).",
+            "register": "10110100",
+            "target": 0,
+            "valid": true,
+            "group": "and"
+          },
+          {
+            "program": "(H\u0026A).",
+            "register": "01000111",
+            "target": 0,
+            "valid": true,
+            "group": "and"
+          },
+          {
+            "program": "(H\u0026G).",
+            "register": "11101110",
+            "target": 0,
+            "valid": true,
+            "group": "and"
+          },
+          {
+            "program": "(H\u0026G).",
+            "register": "11111010",
+            "target": 0,
+            "valid": true,
+            "group": "and"
+          }
+        ]
+      },
+      "lookup": {
+        "count": 1024,
+        "correct": 1024,
+        "runtime_errors": 0,
+        "mean_loss": 0.00038634019604818885,
+        "failures": []
+      },
+      "nested2": {
+        "count": 7680,
+        "correct": 7611,
+        "runtime_errors": 0,
+        "mean_loss": 0.025198413541148667,
+        "failures": [
+          {
+            "program": "(!(C\u0026A)).",
+            "register": "00111100",
+            "target": 1,
+            "valid": true,
+            "group": "nested2"
+          },
+          {
+            "program": "(!(C\u0026A)).",
+            "register": "01110100",
+            "target": 1,
+            "valid": true,
+            "group": "nested2"
+          },
+          {
+            "program": "(!(C\u0026A)).",
+            "register": "10010000",
+            "target": 1,
+            "valid": true,
+            "group": "nested2"
+          },
+          {
+            "program": "(!(C\u0026A)).",
+            "register": "10010110",
+            "target": 1,
+            "valid": true,
+            "group": "nested2"
+          },
+          {
+            "program": "(!(C\u0026A)).",
+            "register": "10011100",
+            "target": 1,
+            "valid": true,
+            "group": "nested2"
+          },
+          {
+            "program": "(!(E|D)).",
+            "register": "00001111",
+            "target": 0,
+            "valid": true,
+            "group": "nested2"
+          },
+          {
+            "program": "(!(E|D)).",
+            "register": "01101111",
+            "target": 0,
+            "valid": true,
+            "group": "nested2"
+          },
+          {
+            "program": "(!(E|D)).",
+            "register": "10101001",
+            "target": 0,
+            "valid": true,
+            "group": "nested2"
+          },
+          {
+            "program": "(!(E|D)).",
+            "register": "11001001",
+            "target": 0,
+            "valid": true,
+            "group": "nested2"
+          },
+          {
+            "program": "((!H)\u0026B).",
+            "register": "01110111",
+            "target": 0,
+            "valid": true,
+            "group": "nested2"
+          },
+          {
+            "program": "((!H)\u0026D).",
+            "register": "01100000",
+            "target": 0,
+            "valid": true,
+            "group": "nested2"
+          },
+          {
+            "program": "((!B)\u0026F).",
+            "register": "10000100",
+            "target": 1,
+            "valid": true,
+            "group": "nested2"
+          },
+          {
+            "program": "((!D)\u0026F).",
+            "register": "01100011",
+            "target": 0,
+            "valid": true,
+            "group": "nested2"
+          },
+          {
+            "program": "((!E)|B).",
+            "register": "10111101",
+            "target": 0,
+            "valid": true,
+            "group": "nested2"
+          },
+          {
+            "program": "((!B)|B).",
+            "register": "10000001",
+            "target": 1,
+            "valid": true,
+            "group": "nested2"
+          },
+          {
+            "program": "((!B)|B).",
+            "register": "10001101",
+            "target": 1,
+            "valid": true,
+            "group": "nested2"
+          },
+          {
+            "program": "((!B)|B).",
+            "register": "10101001",
+            "target": 1,
+            "valid": true,
+            "group": "nested2"
+          },
+          {
+            "program": "((!E)|F).",
+            "register": "00011000",
+            "target": 0,
+            "valid": true,
+            "group": "nested2"
+          },
+          {
+            "program": "((!E)|F).",
+            "register": "00011011",
+            "target": 0,
+            "valid": true,
+            "group": "nested2"
+          },
+          {
+            "program": "((!E)|F).",
+            "register": "01111011",
+            "target": 0,
+            "valid": true,
+            "group": "nested2"
+          }
+        ]
+      },
+      "nested34": {
+        "count": 8192,
+        "correct": 4690,
+        "runtime_errors": 0,
+        "mean_loss": 3.7948743439463977,
+        "failures": [
+          {
+            "program": "(!(C|(!A))).",
+            "register": "00000011",
+            "target": 0,
+            "valid": true,
+            "group": "nested34"
+          },
+          {
+            "program": "(!(C|(!A))).",
+            "register": "00010100",
+            "target": 0,
+            "valid": true,
+            "group": "nested34"
+          },
+          {
+            "program": "(!(C|(!A))).",
+            "register": "00010111",
+            "target": 0,
+            "valid": true,
+            "group": "nested34"
+          },
+          {
+            "program": "(!(C|(!A))).",
+            "register": "00011011",
+            "target": 0,
+            "valid": true,
+            "group": "nested34"
+          },
+          {
+            "program": "(!(C|(!A))).",
+            "register": "00011101",
+            "target": 0,
+            "valid": true,
+            "group": "nested34"
+          },
+          {
+            "program": "(!(C|(!A))).",
+            "register": "00011110",
+            "target": 0,
+            "valid": true,
+            "group": "nested34"
+          },
+          {
+            "program": "(!(C|(!A))).",
+            "register": "00100001",
+            "target": 0,
+            "valid": true,
+            "group": "nested34"
+          },
+          {
+            "program": "(!(C|(!A))).",
+            "register": "00100010",
+            "target": 0,
+            "valid": true,
+            "group": "nested34"
+          },
+          {
+            "program": "(!(C|(!A))).",
+            "register": "00100100",
+            "target": 0,
+            "valid": true,
+            "group": "nested34"
+          },
+          {
+            "program": "(!(C|(!A))).",
+            "register": "00100111",
+            "target": 0,
+            "valid": true,
+            "group": "nested34"
+          },
+          {
+            "program": "(!(C|(!A))).",
+            "register": "00101000",
+            "target": 0,
+            "valid": true,
+            "group": "nested34"
+          },
+          {
+            "program": "(!(C|(!A))).",
+            "register": "00101011",
+            "target": 0,
+            "valid": true,
+            "group": "nested34"
+          },
+          {
+            "program": "(!(C|(!A))).",
+            "register": "00101101",
+            "target": 0,
+            "valid": true,
+            "group": "nested34"
+          },
+          {
+            "program": "(!(C|(!A))).",
+            "register": "00101110",
+            "target": 0,
+            "valid": true,
+            "group": "nested34"
+          },
+          {
+            "program": "(!(C|(!A))).",
+            "register": "00110011",
+            "target": 0,
+            "valid": true,
+            "group": "nested34"
+          },
+          {
+            "program": "(!(C|(!A))).",
+            "register": "00110101",
+            "target": 0,
+            "valid": true,
+            "group": "nested34"
+          },
+          {
+            "program": "(!(C|(!A))).",
+            "register": "00110110",
+            "target": 0,
+            "valid": true,
+            "group": "nested34"
+          },
+          {
+            "program": "(!(C|(!A))).",
+            "register": "00111001",
+            "target": 0,
+            "valid": true,
+            "group": "nested34"
+          },
+          {
+            "program": "(!(C|(!A))).",
+            "register": "00111010",
+            "target": 0,
+            "valid": true,
+            "group": "nested34"
+          },
+          {
+            "program": "(!(C|(!A))).",
+            "register": "00111100",
+            "target": 0,
+            "valid": true,
+            "group": "nested34"
+          }
+        ]
+      },
+      "not": {
+        "count": 1024,
+        "correct": 1024,
+        "runtime_errors": 0,
+        "mean_loss": 0.0006752338851383192,
+        "failures": []
+      },
+      "or": {
+        "count": 2048,
+        "correct": 2046,
+        "runtime_errors": 0,
+        "mean_loss": 0.003933626348405509,
+        "failures": [
+          {
+            "program": "(A|B).",
+            "register": "00101011",
+            "target": 0,
+            "valid": true,
+            "group": "or"
+          },
+          {
+            "program": "(A|B).",
+            "register": "00111001",
+            "target": 0,
+            "valid": true,
+            "group": "or"
+          }
+        ]
+      }
+    },
+    "validation": {
+      "all": {
+        "count": 22016,
+        "correct": 18384,
+        "runtime_errors": 0,
+        "mean_loss": 1.4210639302375654,
+        "failures": [
+          {
+            "program": "(A\u0026B).",
+            "register": "01111001",
+            "target": 0,
+            "valid": true,
+            "group": "and"
+          },
+          {
+            "program": "(A\u0026H).",
+            "register": "10011110",
+            "target": 0,
+            "valid": true,
+            "group": "and"
+          },
+          {
+            "program": "(A\u0026H).",
+            "register": "10101110",
+            "target": 0,
+            "valid": true,
+            "group": "and"
+          },
+          {
+            "program": "(A\u0026H).",
+            "register": "10111010",
+            "target": 0,
+            "valid": true,
+            "group": "and"
+          },
+          {
+            "program": "(A\u0026H).",
+            "register": "11111000",
+            "target": 0,
+            "valid": true,
+            "group": "and"
+          },
+          {
+            "program": "(A|B).",
+            "register": "00101010",
+            "target": 0,
+            "valid": true,
+            "group": "or"
+          },
+          {
+            "program": "(A|B).",
+            "register": "00110100",
+            "target": 0,
+            "valid": true,
+            "group": "or"
+          },
+          {
+            "program": "(A|B).",
+            "register": "00111000",
+            "target": 0,
+            "valid": true,
+            "group": "or"
+          },
+          {
+            "program": "(A|B).",
+            "register": "00111101",
+            "target": 0,
+            "valid": true,
+            "group": "or"
+          },
+          {
+            "program": "(C\u0026B).",
+            "register": "10100111",
+            "target": 0,
+            "valid": true,
+            "group": "and"
+          },
+          {
+            "program": "(C\u0026B).",
+            "register": "10101101",
+            "target": 0,
+            "valid": true,
+            "group": "and"
+          },
+          {
+            "program": "(C\u0026B).",
+            "register": "10101110",
+            "target": 0,
+            "valid": true,
+            "group": "and"
+          },
+          {
+            "program": "(C\u0026B).",
+            "register": "10110101",
+            "target": 0,
+            "valid": true,
+            "group": "and"
+          },
+          {
+            "program": "(C\u0026B).",
+            "register": "10110110",
+            "target": 0,
+            "valid": true,
+            "group": "and"
+          },
+          {
+            "program": "(C\u0026B).",
+            "register": "10111001",
+            "target": 0,
+            "valid": true,
+            "group": "and"
+          },
+          {
+            "program": "(C\u0026B).",
+            "register": "10111100",
+            "target": 0,
+            "valid": true,
+            "group": "and"
+          },
+          {
+            "program": "(C\u0026B).",
+            "register": "10111111",
+            "target": 0,
+            "valid": true,
+            "group": "and"
+          },
+          {
+            "program": "(C\u0026B).",
+            "register": "11000100",
+            "target": 0,
+            "valid": true,
+            "group": "and"
+          },
+          {
+            "program": "(C\u0026B).",
+            "register": "11010110",
+            "target": 0,
+            "valid": true,
+            "group": "and"
+          },
+          {
+            "program": "(C|B).",
+            "register": "10011101",
+            "target": 0,
+            "valid": true,
+            "group": "or"
+          }
+        ]
+      },
+      "and": {
+        "count": 2048,
+        "correct": 2027,
+        "runtime_errors": 0,
+        "mean_loss": 0.03015572719672559,
+        "failures": [
+          {
+            "program": "(A\u0026B).",
+            "register": "01111001",
+            "target": 0,
+            "valid": true,
+            "group": "and"
+          },
+          {
+            "program": "(A\u0026H).",
+            "register": "10011110",
+            "target": 0,
+            "valid": true,
+            "group": "and"
+          },
+          {
+            "program": "(A\u0026H).",
+            "register": "10101110",
+            "target": 0,
+            "valid": true,
+            "group": "and"
+          },
+          {
+            "program": "(A\u0026H).",
+            "register": "10111010",
+            "target": 0,
+            "valid": true,
+            "group": "and"
+          },
+          {
+            "program": "(A\u0026H).",
+            "register": "11111000",
+            "target": 0,
+            "valid": true,
+            "group": "and"
+          },
+          {
+            "program": "(C\u0026B).",
+            "register": "10100111",
+            "target": 0,
+            "valid": true,
+            "group": "and"
+          },
+          {
+            "program": "(C\u0026B).",
+            "register": "10101101",
+            "target": 0,
+            "valid": true,
+            "group": "and"
+          },
+          {
+            "program": "(C\u0026B).",
+            "register": "10101110",
+            "target": 0,
+            "valid": true,
+            "group": "and"
+          },
+          {
+            "program": "(C\u0026B).",
+            "register": "10110101",
+            "target": 0,
+            "valid": true,
+            "group": "and"
+          },
+          {
+            "program": "(C\u0026B).",
+            "register": "10110110",
+            "target": 0,
+            "valid": true,
+            "group": "and"
+          },
+          {
+            "program": "(C\u0026B).",
+            "register": "10111001",
+            "target": 0,
+            "valid": true,
+            "group": "and"
+          },
+          {
+            "program": "(C\u0026B).",
+            "register": "10111100",
+            "target": 0,
+            "valid": true,
+            "group": "and"
+          },
+          {
+            "program": "(C\u0026B).",
+            "register": "10111111",
+            "target": 0,
+            "valid": true,
+            "group": "and"
+          },
+          {
+            "program": "(C\u0026B).",
+            "register": "11000100",
+            "target": 0,
+            "valid": true,
+            "group": "and"
+          },
+          {
+            "program": "(C\u0026B).",
+            "register": "11010110",
+            "target": 0,
+            "valid": true,
+            "group": "and"
+          },
+          {
+            "program": "(D\u0026C).",
+            "register": "10011101",
+            "target": 0,
+            "valid": true,
+            "group": "and"
+          },
+          {
+            "program": "(G\u0026F).",
+            "register": "00001011",
+            "target": 0,
+            "valid": true,
+            "group": "and"
+          },
+          {
+            "program": "(H\u0026G).",
+            "register": "01110101",
+            "target": 0,
+            "valid": true,
+            "group": "and"
+          },
+          {
+            "program": "(H\u0026G).",
+            "register": "11011010",
+            "target": 0,
+            "valid": true,
+            "group": "and"
+          },
+          {
+            "program": "(H\u0026G).",
+            "register": "11101010",
+            "target": 0,
+            "valid": true,
+            "group": "and"
+          }
+        ]
+      },
+      "lookup": {
+        "count": 1024,
+        "correct": 1024,
+        "runtime_errors": 0,
+        "mean_loss": 0.000397835279358604,
+        "failures": []
+      },
+      "nested2": {
+        "count": 7680,
+        "correct": 7601,
+        "runtime_errors": 0,
+        "mean_loss": 0.03045413719369919,
+        "failures": [
+          {
+            "program": "(!(C\u0026A)).",
+            "register": "00111101",
+            "target": 1,
+            "valid": true,
+            "group": "nested2"
+          },
+          {
+            "program": "(!(C\u0026A)).",
+            "register": "00111110",
+            "target": 1,
+            "valid": true,
+            "group": "nested2"
+          },
+          {
+            "program": "(!(C\u0026A)).",
+            "register": "10010010",
+            "target": 1,
+            "valid": true,
+            "group": "nested2"
+          },
+          {
+            "program": "(!(C\u0026A)).",
+            "register": "10010100",
+            "target": 1,
+            "valid": true,
+            "group": "nested2"
+          },
+          {
+            "program": "(!(C\u0026A)).",
+            "register": "10010111",
+            "target": 1,
+            "valid": true,
+            "group": "nested2"
+          },
+          {
+            "program": "(!(C\u0026A)).",
+            "register": "10011000",
+            "target": 1,
+            "valid": true,
+            "group": "nested2"
+          },
+          {
+            "program": "(!(E|D)).",
+            "register": "01101101",
+            "target": 0,
+            "valid": true,
+            "group": "nested2"
+          },
+          {
+            "program": "(!(E|D)).",
+            "register": "10001001",
+            "target": 0,
+            "valid": true,
+            "group": "nested2"
+          },
+          {
+            "program": "(!(E|D)).",
+            "register": "11001110",
+            "target": 0,
+            "valid": true,
+            "group": "nested2"
+          },
+          {
+            "program": "((!H)\u0026B).",
+            "register": "01001100",
+            "target": 1,
+            "valid": true,
+            "group": "nested2"
+          },
+          {
+            "program": "((!H)\u0026D).",
+            "register": "00001000",
+            "target": 0,
+            "valid": true,
+            "group": "nested2"
+          },
+          {
+            "program": "((!H)\u0026D).",
+            "register": "00100000",
+            "target": 0,
+            "valid": true,
+            "group": "nested2"
+          },
+          {
+            "program": "((!H)\u0026D).",
+            "register": "01100010",
+            "target": 0,
+            "valid": true,
+            "group": "nested2"
+          },
+          {
+            "program": "((!D)\u0026F).",
+            "register": "01101011",
+            "target": 0,
+            "valid": true,
+            "group": "nested2"
+          },
+          {
+            "program": "((!E)|B).",
+            "register": "10011101",
+            "target": 0,
+            "valid": true,
+            "group": "nested2"
+          },
+          {
+            "program": "((!E)|B).",
+            "register": "10101011",
+            "target": 0,
+            "valid": true,
+            "group": "nested2"
+          },
+          {
+            "program": "((!E)|B).",
+            "register": "10111100",
+            "target": 0,
+            "valid": true,
+            "group": "nested2"
+          },
+          {
+            "program": "((!B)|B).",
+            "register": "10001001",
+            "target": 1,
+            "valid": true,
+            "group": "nested2"
+          },
+          {
+            "program": "((!B)|B).",
+            "register": "10011011",
+            "target": 1,
+            "valid": true,
+            "group": "nested2"
+          },
+          {
+            "program": "((!B)|B).",
+            "register": "10100001",
+            "target": 1,
+            "valid": true,
+            "group": "nested2"
+          }
+        ]
+      },
+      "nested34": {
+        "count": 8192,
+        "correct": 4666,
+        "runtime_errors": 0,
+        "mean_loss": 3.7817059815884777,
+        "failures": [
+          {
+            "program": "(!(C|(!A))).",
+            "register": "00010011",
+            "target": 0,
+            "valid": true,
+            "group": "nested34"
+          },
+          {
+            "program": "(!(C|(!A))).",
+            "register": "00010101",
+            "target": 0,
+            "valid": true,
+            "group": "nested34"
+          },
+          {
+            "program": "(!(C|(!A))).",
+            "register": "00010110",
+            "target": 0,
+            "valid": true,
+            "group": "nested34"
+          },
+          {
+            "program": "(!(C|(!A))).",
+            "register": "00011001",
+            "target": 0,
+            "valid": true,
+            "group": "nested34"
+          },
+          {
+            "program": "(!(C|(!A))).",
+            "register": "00011010",
+            "target": 0,
+            "valid": true,
+            "group": "nested34"
+          },
+          {
+            "program": "(!(C|(!A))).",
+            "register": "00011111",
+            "target": 0,
+            "valid": true,
+            "group": "nested34"
+          },
+          {
+            "program": "(!(C|(!A))).",
+            "register": "00100000",
+            "target": 0,
+            "valid": true,
+            "group": "nested34"
+          },
+          {
+            "program": "(!(C|(!A))).",
+            "register": "00100011",
+            "target": 0,
+            "valid": true,
+            "group": "nested34"
+          },
+          {
+            "program": "(!(C|(!A))).",
+            "register": "00100101",
+            "target": 0,
+            "valid": true,
+            "group": "nested34"
+          },
+          {
+            "program": "(!(C|(!A))).",
+            "register": "00100110",
+            "target": 0,
+            "valid": true,
+            "group": "nested34"
+          },
+          {
+            "program": "(!(C|(!A))).",
+            "register": "00101001",
+            "target": 0,
+            "valid": true,
+            "group": "nested34"
+          },
+          {
+            "program": "(!(C|(!A))).",
+            "register": "00101010",
+            "target": 0,
+            "valid": true,
+            "group": "nested34"
+          },
+          {
+            "program": "(!(C|(!A))).",
+            "register": "00101100",
+            "target": 0,
+            "valid": true,
+            "group": "nested34"
+          },
+          {
+            "program": "(!(C|(!A))).",
+            "register": "00101111",
+            "target": 0,
+            "valid": true,
+            "group": "nested34"
+          },
+          {
+            "program": "(!(C|(!A))).",
+            "register": "00110001",
+            "target": 0,
+            "valid": true,
+            "group": "nested34"
+          },
+          {
+            "program": "(!(C|(!A))).",
+            "register": "00110100",
+            "target": 0,
+            "valid": true,
+            "group": "nested34"
+          },
+          {
+            "program": "(!(C|(!A))).",
+            "register": "00110111",
+            "target": 0,
+            "valid": true,
+            "group": "nested34"
+          },
+          {
+            "program": "(!(C|(!A))).",
+            "register": "00111000",
+            "target": 0,
+            "valid": true,
+            "group": "nested34"
+          },
+          {
+            "program": "(!(C|(!A))).",
+            "register": "00111011",
+            "target": 0,
+            "valid": true,
+            "group": "nested34"
+          },
+          {
+            "program": "(!(C|(!A))).",
+            "register": "00111101",
+            "target": 0,
+            "valid": true,
+            "group": "nested34"
+          }
+        ]
+      },
+      "not": {
+        "count": 1024,
+        "correct": 1024,
+        "runtime_errors": 0,
+        "mean_loss": 0.0006593131509471881,
+        "failures": []
+      },
+      "or": {
+        "count": 2048,
+        "correct": 2042,
+        "runtime_errors": 0,
+        "mean_loss": 0.004726007811659113,
+        "failures": [
+          {
+            "program": "(A|B).",
+            "register": "00101010",
+            "target": 0,
+            "valid": true,
+            "group": "or"
+          },
+          {
+            "program": "(A|B).",
+            "register": "00110100",
+            "target": 0,
+            "valid": true,
+            "group": "or"
+          },
+          {
+            "program": "(A|B).",
+            "register": "00111000",
+            "target": 0,
+            "valid": true,
+            "group": "or"
+          },
+          {
+            "program": "(A|B).",
+            "register": "00111101",
+            "target": 0,
+            "valid": true,
+            "group": "or"
+          },
+          {
+            "program": "(C|B).",
+            "register": "10011101",
+            "target": 0,
+            "valid": true,
+            "group": "or"
+          },
+          {
+            "program": "(C|B).",
+            "register": "10011110",
+            "target": 0,
+            "valid": true,
+            "group": "or"
+          }
+        ]
+      }
+    }
+  },
+  "2": {
+    "composition": {
+      "all": {
+        "count": 8192,
+        "correct": 4512,
+        "runtime_errors": 0,
+        "mean_loss": 3.4005933511789186,
+        "failures": [
+          {
+            "program": "(!(B\u0026(F|H))).",
+            "register": "00000010",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-shallow"
+          },
+          {
+            "program": "(!(B\u0026(F|H))).",
+            "register": "00000011",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-shallow"
+          },
+          {
+            "program": "(!(B\u0026(F|H))).",
+            "register": "00000100",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-shallow"
+          },
+          {
+            "program": "(!(B\u0026(F|H))).",
+            "register": "00000101",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-shallow"
+          },
+          {
+            "program": "(!(B\u0026(F|H))).",
+            "register": "00000110",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-shallow"
+          },
+          {
+            "program": "(!(B\u0026(F|H))).",
+            "register": "00000111",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-shallow"
+          },
+          {
+            "program": "(!(B\u0026(F|H))).",
+            "register": "00001001",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-shallow"
+          },
+          {
+            "program": "(!(B\u0026(F|H))).",
+            "register": "00001010",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-shallow"
+          },
+          {
+            "program": "(!(B\u0026(F|H))).",
+            "register": "00001011",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-shallow"
+          },
+          {
+            "program": "(!(B\u0026(F|H))).",
+            "register": "00001100",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-shallow"
+          },
+          {
+            "program": "(!(B\u0026(F|H))).",
+            "register": "00001101",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-shallow"
+          },
+          {
+            "program": "(!(B\u0026(F|H))).",
+            "register": "00001110",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-shallow"
+          },
+          {
+            "program": "(!(B\u0026(F|H))).",
+            "register": "00001111",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-shallow"
+          },
+          {
+            "program": "(!(B\u0026(F|H))).",
+            "register": "00010010",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-shallow"
+          },
+          {
+            "program": "(!(B\u0026(F|H))).",
+            "register": "00010011",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-shallow"
+          },
+          {
+            "program": "(!(B\u0026(F|H))).",
+            "register": "00010100",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-shallow"
+          },
+          {
+            "program": "(!(B\u0026(F|H))).",
+            "register": "00010101",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-shallow"
+          },
+          {
+            "program": "(!(B\u0026(F|H))).",
+            "register": "00010110",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-shallow"
+          },
+          {
+            "program": "(!(B\u0026(F|H))).",
+            "register": "00010111",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-shallow"
+          },
+          {
+            "program": "(!(B\u0026(F|H))).",
+            "register": "00011010",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-shallow"
+          }
+        ]
+      },
+      "fresh-deep": {
+        "count": 4096,
+        "correct": 2272,
+        "runtime_errors": 0,
+        "mean_loss": 3.502916077534297,
+        "failures": [
+          {
+            "program": "((!C)|(!(!((!F)\u0026B)))).",
+            "register": "00000000",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-deep"
+          },
+          {
+            "program": "((!C)|(!(!((!F)\u0026B)))).",
+            "register": "00000010",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-deep"
+          },
+          {
+            "program": "((!C)|(!(!((!F)\u0026B)))).",
+            "register": "00000011",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-deep"
+          },
+          {
+            "program": "((!C)|(!(!((!F)\u0026B)))).",
+            "register": "00000100",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-deep"
+          },
+          {
+            "program": "((!C)|(!(!((!F)\u0026B)))).",
+            "register": "00000101",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-deep"
+          },
+          {
+            "program": "((!C)|(!(!((!F)\u0026B)))).",
+            "register": "00000110",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-deep"
+          },
+          {
+            "program": "((!C)|(!(!((!F)\u0026B)))).",
+            "register": "00000111",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-deep"
+          },
+          {
+            "program": "((!C)|(!(!((!F)\u0026B)))).",
+            "register": "00001000",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-deep"
+          },
+          {
+            "program": "((!C)|(!(!((!F)\u0026B)))).",
+            "register": "00001001",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-deep"
+          },
+          {
+            "program": "((!C)|(!(!((!F)\u0026B)))).",
+            "register": "00001010",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-deep"
+          },
+          {
+            "program": "((!C)|(!(!((!F)\u0026B)))).",
+            "register": "00001011",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-deep"
+          },
+          {
+            "program": "((!C)|(!(!((!F)\u0026B)))).",
+            "register": "00001110",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-deep"
+          },
+          {
+            "program": "((!C)|(!(!((!F)\u0026B)))).",
+            "register": "00010000",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-deep"
+          },
+          {
+            "program": "((!C)|(!(!((!F)\u0026B)))).",
+            "register": "00010001",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-deep"
+          },
+          {
+            "program": "((!C)|(!(!((!F)\u0026B)))).",
+            "register": "00010010",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-deep"
+          },
+          {
+            "program": "((!C)|(!(!((!F)\u0026B)))).",
+            "register": "00010011",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-deep"
+          },
+          {
+            "program": "((!C)|(!(!((!F)\u0026B)))).",
+            "register": "00010100",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-deep"
+          },
+          {
+            "program": "((!C)|(!(!((!F)\u0026B)))).",
+            "register": "00010110",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-deep"
+          },
+          {
+            "program": "((!C)|(!(!((!F)\u0026B)))).",
+            "register": "00010111",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-deep"
+          },
+          {
+            "program": "((!C)|(!(!((!F)\u0026B)))).",
+            "register": "00011001",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-deep"
+          }
+        ]
+      },
+      "fresh-shallow": {
+        "count": 4096,
+        "correct": 2240,
+        "runtime_errors": 0,
+        "mean_loss": 3.298270624823562,
+        "failures": [
+          {
+            "program": "(!(B\u0026(F|H))).",
+            "register": "00000010",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-shallow"
+          },
+          {
+            "program": "(!(B\u0026(F|H))).",
+            "register": "00000011",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-shallow"
+          },
+          {
+            "program": "(!(B\u0026(F|H))).",
+            "register": "00000100",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-shallow"
+          },
+          {
+            "program": "(!(B\u0026(F|H))).",
+            "register": "00000101",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-shallow"
+          },
+          {
+            "program": "(!(B\u0026(F|H))).",
+            "register": "00000110",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-shallow"
+          },
+          {
+            "program": "(!(B\u0026(F|H))).",
+            "register": "00000111",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-shallow"
+          },
+          {
+            "program": "(!(B\u0026(F|H))).",
+            "register": "00001001",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-shallow"
+          },
+          {
+            "program": "(!(B\u0026(F|H))).",
+            "register": "00001010",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-shallow"
+          },
+          {
+            "program": "(!(B\u0026(F|H))).",
+            "register": "00001011",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-shallow"
+          },
+          {
+            "program": "(!(B\u0026(F|H))).",
+            "register": "00001100",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-shallow"
+          },
+          {
+            "program": "(!(B\u0026(F|H))).",
+            "register": "00001101",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-shallow"
+          },
+          {
+            "program": "(!(B\u0026(F|H))).",
+            "register": "00001110",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-shallow"
+          },
+          {
+            "program": "(!(B\u0026(F|H))).",
+            "register": "00001111",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-shallow"
+          },
+          {
+            "program": "(!(B\u0026(F|H))).",
+            "register": "00010010",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-shallow"
+          },
+          {
+            "program": "(!(B\u0026(F|H))).",
+            "register": "00010011",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-shallow"
+          },
+          {
+            "program": "(!(B\u0026(F|H))).",
+            "register": "00010100",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-shallow"
+          },
+          {
+            "program": "(!(B\u0026(F|H))).",
+            "register": "00010101",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-shallow"
+          },
+          {
+            "program": "(!(B\u0026(F|H))).",
+            "register": "00010110",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-shallow"
+          },
+          {
+            "program": "(!(B\u0026(F|H))).",
+            "register": "00010111",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-shallow"
+          },
+          {
+            "program": "(!(B\u0026(F|H))).",
+            "register": "00011010",
+            "target": 1,
+            "valid": true,
+            "group": "fresh-shallow"
+          }
+        ]
+      }
+    },
+    "selected_sha256": "57696e7bc0c148d2221a2fca5a465978ddd95eb7c7352c24e459a0325be92e90",
+    "training": {
+      "all": {
+        "count": 22016,
+        "correct": 18197,
+        "runtime_errors": 0,
+        "mean_loss": 1.4003497005952164,
+        "failures": [
+          {
+            "program": "(!B).",
+            "register": "00100001",
+            "target": 1,
+            "valid": true,
+            "group": "not"
+          },
+          {
+            "program": "(B|C).",
+            "register": "00100111",
+            "target": 1,
+            "valid": true,
+            "group": "or"
+          },
+          {
+            "program": "(B|C).",
+            "register": "00101110",
+            "target": 1,
+            "valid": true,
+            "group": "or"
+          },
+          {
+            "program": "(C\u0026D).",
+            "register": "00110000",
+            "target": 1,
+            "valid": true,
+            "group": "and"
+          },
+          {
+            "program": "(C\u0026D).",
+            "register": "00111100",
+            "target": 1,
+            "valid": true,
+            "group": "and"
+          },
+          {
+            "program": "(C\u0026D).",
+            "register": "01110100",
+            "target": 1,
+            "valid": true,
+            "group": "and"
+          },
+          {
+            "program": "(C|B).",
+            "register": "00101110",
+            "target": 1,
+            "valid": true,
+            "group": "or"
+          },
+          {
+            "program": "(C|D).",
+            "register": "10011010",
+            "target": 1,
+            "valid": true,
+            "group": "or"
+          },
+          {
+            "program": "(C|D).",
+            "register": "10011100",
+            "target": 1,
+            "valid": true,
+            "group": "or"
+          },
+          {
+            "program": "(D\u0026C).",
+            "register": "01111101",
+            "target": 1,
+            "valid": true,
+            "group": "and"
+          },
+          {
+            "program": "(D|C).",
+            "register": "00100001",
+            "target": 1,
+            "valid": true,
+            "group": "or"
+          },
+          {
+            "program": "(D|C).",
+            "register": "00101110",
+            "target": 1,
+            "valid": true,
+            "group": "or"
+          },
+          {
+            "program": "(D|C).",
+            "register": "01100011",
+            "target": 1,
+            "valid": true,
+            "group": "or"
+          },
+          {
+            "program": "(D|C).",
+            "register": "01100110",
+            "target": 1,
+            "valid": true,
+            "group": "or"
+          },
+          {
+            "program": "(D|C).",
+            "register": "10100011",
+            "target": 1,
+            "valid": true,
+            "group": "or"
+          },
+          {
+            "program": "(D|C).",
+            "register": "11100100",
+            "target": 1,
+            "valid": true,
+            "group": "or"
+          },
+          {
+            "program": "(D|E).",
+            "register": "10101100",
+            "target": 1,
+            "valid": true,
+            "group": "or"
+          },
+          {
+            "program": "(D|E).",
+            "register": "11010100",
+            "target": 1,
+            "valid": true,
+            "group": "or"
+          },
+          {
+            "program": "(F\u0026E).",
+            "register": "10110111",
+            "target": 0,
+            "valid": true,
+            "group": "and"
+          },
+          {
+            "program": "(!(!F)).",
+            "register": "01111011",
+            "target": 0,
+            "valid": true,
+            "group": "nested2"
+          }
+        ]
+      },
+      "and": {
+        "count": 2048,
+        "correct": 2043,
+        "runtime_errors": 0,
+        "mean_loss": 0.007330706899235184,
+        "failures": [
+          {
+            "program": "(C\u0026D).",
+            "register": "00110000",
+            "target": 1,
+            "valid": true,
+            "group": "and"
+          },
+          {
+            "program": "(C\u0026D).",
+            "register": "00111100",
+            "target": 1,
+            "valid": true,
+            "group": "and"
+          },
+          {
+            "program": "(C\u0026D).",
+            "register": "01110100",
+            "target": 1,
+            "valid": true,
+            "group": "and"
+          },
+          {
+            "program": "(D\u0026C).",
+            "register": "01111101",
+            "target": 1,
+            "valid": true,
+            "group": "and"
+          },
+          {
+            "program": "(F\u0026E).",
+            "register": "10110111",
+            "target": 0,
+            "valid": true,
+            "group": "and"
+          }
+        ]
+      },
+      "lookup": {
+        "count": 1024,
+        "correct": 1024,
+        "runtime_errors": 0,
+        "mean_loss": 0.00018266743223100513,
+        "failures": []
+      },
+      "nested2": {
+        "count": 7680,
+        "correct": 7547,
+        "runtime_errors": 0,
+        "mean_loss": 0.05532353613486545,
+        "failures": [
+          {
+            "program": "(!(!F)).",
+            "register": "01111011",
+            "target": 0,
+            "valid": true,
+            "group": "nested2"
+          },
+          {
+            "program": "(!(!F)).",
+            "register": "11001010",
+            "target": 0,
+            "valid": true,
+            "group": "nested2"
+          },
+          {
+            "program": "(!(!F)).",
+            "register": "11111010",
+            "target": 0,
+            "valid": true,
+            "group": "nested2"
+          },
+          {
+            "program": "(!(C\u0026A)).",
+            "register": "10110010",
+            "target": 0,
+            "valid": true,
+            "group": "nested2"
+          },
+          {
+            "program": "(!(C\u0026A)).",
+            "register": "11110000",
+            "target": 0,
+            "valid": true,
+            "group": "nested2"
+          },
+          {
+            "program": "(!(D\u0026G)).",
+            "register": "01111110",
+            "target": 0,
+            "valid": true,
+            "group": "nested2"
+          },
+          {
+            "program": "(!(A\u0026E)).",
+            "register": "10001101",
+            "target": 0,
+            "valid": true,
+            "group": "nested2"
+          },
+          {
+            "program": "(!(A\u0026E)).",
+            "register": "10111110",
+            "target": 0,
+            "valid": true,
+            "group": "nested2"
+          },
+          {
+            "program": "(!(A\u0026E)).",
+            "register": "11111111",
+            "target": 0,
+            "valid": true,
+            "group": "nested2"
+          },
+          {
+            "program": "(!(E|D)).",
+            "register": "11010001",
+            "target": 0,
+            "valid": true,
+            "group": "nested2"
+          },
+          {
+            "program": "(!(E|D)).",
+            "register": "11010111",
+            "target": 0,
+            "valid": true,
+            "group": "nested2"
+          },
+          {
+            "program": "(!(E|D)).",
+            "register": "11101000",
+            "target": 0,
+            "valid": true,
+            "group": "nested2"
+          },
+          {
+            "program": "(!(E|D)).",
+            "register": "11101011",
+            "target": 0,
+            "valid": true,
+            "group": "nested2"
+          },
+          {
+            "program": "(!(E|D)).",
+            "register": "11101110",
+            "target": 0,
+            "valid": true,
+            "group": "nested2"
+          },
+          {
+            "program": "(!(F|F)).",
+            "register": "11000101",
+            "target": 0,
+            "valid": true,
+            "group": "nested2"
+          },
+          {
+            "program": "(!(C|D)).",
+            "register": "00010001",
+            "target": 0,
+            "valid": true,
+            "group": "nested2"
+          },
+          {
+            "program": "(!(C|D)).",
+            "register": "00010010",
+            "target": 0,
+            "valid": true,
+            "group": "nested2"
+          },
+          {
+            "program": "(!(C|D)).",
+            "register": "00011101",
+            "target": 0,
+            "valid": true,
+            "group": "nested2"
+          },
+          {
+            "program": "(!(C|D)).",
+            "register": "00011110",
+            "target": 0,
+            "valid": true,
+            "group": "nested2"
+          },
+          {
+            "program": "(!(C|D)).",
+            "register": "00100001",
+            "target": 0,
+            "valid": true,
+            "group": "nested2"
+          }
+        ]
+      },
+      "nested34": {
+        "count": 8192,
+        "correct": 4525,
+        "runtime_errors": 0,
+        "mean_loss": 3.7062695654955577,
+        "failures": [
+          {
+            "program": "(!(C|(!A))).",
+            "register": "10000001",
+            "target": 1,
+            "valid": true,
+            "group": "nested34"
+          },
+          {
+            "program": "(!(C|(!A))).",
+            "register": "10000010",
+            "target": 1,
+            "valid": true,
+            "group": "nested34"
+          },
+          {
+            "program": "(!(C|(!A))).",
+            "register": "10000100",
+            "target": 1,
+            "valid": true,
+            "group": "nested34"
+          },
+          {
+            "program": "(!(C|(!A))).",
+            "register": "10000111",
+            "target": 1,
+            "valid": true,
+            "group": "nested34"
+          },
+          {
+            "program": "(!(C|(!A))).",
+            "register": "10001000",
+            "target": 1,
+            "valid": true,
+            "group": "nested34"
+          },
+          {
+            "program": "(!(C|(!A))).",
+            "register": "10001011",
+            "target": 1,
+            "valid": true,
+            "group": "nested34"
+          },
+          {
+            "program": "(!(C|(!A))).",
+            "register": "10001101",
+            "target": 1,
+            "valid": true,
+            "group": "nested34"
+          },
+          {
+            "program": "(!(C|(!A))).",
+            "register": "10001110",
+            "target": 1,
+            "valid": true,
+            "group": "nested34"
+          },
+          {
+            "program": "(!(C|(!A))).",
+            "register": "10010000",
+            "target": 1,
+            "valid": true,
+            "group": "nested34"
+          },
+          {
+            "program": "(!(C|(!A))).",
+            "register": "10010011",
+            "target": 1,
+            "valid": true,
+            "group": "nested34"
+          },
+          {
+            "program": "(!(C|(!A))).",
+            "register": "10010101",
+            "target": 1,
+            "valid": true,
+            "group": "nested34"
+          },
+          {
+            "program": "(!(C|(!A))).",
+            "register": "10010110",
+            "target": 1,
+            "valid": true,
+            "group": "nested34"
+          },
+          {
+            "program": "(!(C|(!A))).",
+            "register": "10011001",
+            "target": 1,
+            "valid": true,
+            "group": "nested34"
+          },
+          {
+            "program": "(!(C|(!A))).",
+            "register": "10011010",
+            "target": 1,
+            "valid": true,
+            "group": "nested34"
+          },
+          {
+            "program": "(!(C|(!A))).",
+            "register": "10011100",
+            "target": 1,
+            "valid": true,
+            "group": "nested34"
+          },
+          {
+            "program": "(!(C|(!A))).",
+            "register": "10011111",
+            "target": 1,
+            "valid": true,
+            "group": "nested34"
+          },
+          {
+            "program": "(!(C|(!A))).",
+            "register": "10100101",
+            "target": 0,
+            "valid": true,
+            "group": "nested34"
+          },
+          {
+            "program": "(!(C|(!A))).",
+            "register": "10101100",
+            "target": 0,
+            "valid": true,
+            "group": "nested34"
+          },
+          {
+            "program": "(!(C|(!A))).",
+            "register": "10101111",
+            "target": 0,
+            "valid": true,
+            "group": "nested34"
+          },
+          {
+            "program": "(!(C|(!A))).",
+            "register": "11000000",
+            "target": 1,
+            "valid": true,
+            "group": "nested34"
+          }
+        ]
+      },
+      "not": {
+        "count": 1024,
+        "correct": 1023,
+        "runtime_errors": 0,
+        "mean_loss": 0.0021866410449161797,
+        "failures": [
+          {
+            "program": "(!B).",
+            "register": "00100001",
+            "target": 1,
+            "valid": true,
+            "group": "not"
+          }
+        ]
+      },
+      "or": {
+        "count": 2048,
+        "correct": 2035,
+        "runtime_errors": 0,
+        "mean_loss": 0.012702397772796484,
+        "failures": [
+          {
+            "program": "(B|C).",
+            "register": "00100111",
+            "target": 1,
+            "valid": true,
+            "group": "or"
+          },
+          {
+            "program": "(B|C).",
+            "register": "00101110",
+            "target": 1,
+            "valid": true,
+            "group": "or"
+          },
+          {
+            "program": "(C|B).",
+            "register": "00101110",
+            "target": 1,
+            "valid": true,
+            "group": "or"
+          },
+          {
+            "program": "(C|D).",
+            "register": "10011010",
+            "target": 1,
+            "valid": true,
+            "group": "or"
+          },
+          {
+            "program": "(C|D).",
+            "register": "10011100",
+            "target": 1,
+            "valid": true,
+            "group": "or"
+          },
+          {
+            "program": "(D|C).",
+            "register": "00100001",
+            "target": 1,
+            "valid": true,
+            "group": "or"
+          },
+          {
+            "program": "(D|C).",
+            "register": "00101110",
+            "target": 1,
+            "valid": true,
+            "group": "or"
+          },
+          {
+            "program": "(D|C).",
+            "register": "01100011",
+            "target": 1,
+            "valid": true,
+            "group": "or"
+          },
+          {
+            "program": "(D|C).",
+            "register": "01100110",
+            "target": 1,
+            "valid": true,
+            "group": "or"
+          },
+          {
+            "program": "(D|C).",
+            "register": "10100011",
+            "target": 1,
+            "valid": true,
+            "group": "or"
+          },
+          {
+            "program": "(D|C).",
+            "register": "11100100",
+            "target": 1,
+            "valid": true,
+            "group": "or"
+          },
+          {
+            "program": "(D|E).",
+            "register": "10101100",
+            "target": 1,
+            "valid": true,
+            "group": "or"
+          },
+          {
+            "program": "(D|E).",
+            "register": "11010100",
+            "target": 1,
+            "valid": true,
+            "group": "or"
+          }
+        ]
+      }
+    },
+    "validation": {
+      "all": {
+        "count": 22016,
+        "correct": 18263,
+        "runtime_errors": 0,
+        "mean_loss": 1.4009264542403328,
+        "failures": [
+          {
+            "program": "(!H).",
+            "register": "01101110",
+            "target": 1,
+            "valid": true,
+            "group": "not"
+          },
+          {
+            "program": "(B|C).",
+            "register": "00101111",
+            "target": 1,
+            "valid": true,
+            "group": "or"
+          },
+          {
+            "program": "(C\u0026B).",
+            "register": "01101110",
+            "target": 1,
+            "valid": true,
+            "group": "and"
+          },
+          {
+            "program": "(C\u0026D).",
+            "register": "00110100",
+            "target": 1,
+            "valid": true,
+            "group": "and"
+          },
+          {
+            "program": "(C\u0026D).",
+            "register": "01110000",
+            "target": 1,
+            "valid": true,
+            "group": "and"
+          },
+          {
+            "program": "(C\u0026D).",
+            "register": "01111100",
+            "target": 1,
+            "valid": true,
+            "group": "and"
+          },
+          {
+            "program": "(C|B).",
+            "register": "00101111",
+            "target": 1,
+            "valid": true,
+            "group": "or"
+          },
+          {
+            "program": "(C|D).",
+            "register": "00011100",
+            "target": 1,
+            "valid": true,
+            "group": "or"
+          },
+          {
+            "program": "(C|D).",
+            "register": "10010010",
+            "target": 1,
+            "valid": true,
+            "group": "or"
+          },
+          {
+            "program": "(C|D).",
+            "register": "10011000",
+            "target": 1,
+            "valid": true,
+            "group": "or"
+          },
+          {
+            "program": "(C|D).",
+            "register": "10011101",
+            "target": 1,
+            "valid": true,
+            "group": "or"
+          },
+          {
+            "program": "(C|D).",
+            "register": "10011110",
+            "target": 1,
+            "valid": true,
+            "group": "or"
+          },
+          {
+            "program": "(D\u0026C).",
+            "register": "01110101",
+            "target": 1,
+            "valid": true,
+            "group": "and"
+          },
+          {
+            "program": "(D|C).",
+            "register": "00100011",
+            "target": 1,
+            "valid": true,
+            "group": "or"
+          },
+          {
+            "program": "(D|C).",
+            "register": "00101111",
+            "target": 1,
+            "valid": true,
+            "group": "or"
+          },
+          {
+            "program": "(D|C).",
+            "register": "10101011",
+            "target": 1,
+            "valid": true,
+            "group": "or"
+          },
+          {
+            "program": "(D|C).",
+            "register": "11100110",
+            "target": 1,
+            "valid": true,
+            "group": "or"
+          },
+          {
+            "program": "(D|E).",
+            "register": "01010100",
+            "target": 1,
+            "valid": true,
+            "group": "or"
+          },
+          {
+            "program": "(D|E).",
+            "register": "10001100",
+            "target": 1,
+            "valid": true,
+            "group": "or"
+          },
+          {
+            "program": "(F\u0026G).",
+            "register": "00010101",
+            "target": 0,
+            "valid": true,
+            "group": "and"
+          }
+        ]
+      },
+      "and": {
+        "count": 2048,
+        "correct": 2041,
+        "runtime_errors": 0,
+        "mean_loss": 0.009753180495280593,
+        "failures": [
+          {
+            "program": "(C\u0026B).",
+            "register": "01101110",
+            "target": 1,
+            "valid": true,
+            "group": "and"
+          },
+          {
+            "program": "(C\u0026D).",
+            "register": "00110100",
+            "target": 1,
+            "valid": true,
+            "group": "and"
+          },
+          {
+            "program": "(C\u0026D).",
+            "register": "01110000",
+            "target": 1,
+            "valid": true,
+            "group": "and"
+          },
+          {
+            "program": "(C\u0026D).",
+            "register": "01111100",
+            "target": 1,
+            "valid": true,
+            "group": "and"
+          },
+          {
+            "program": "(D\u0026C).",
+            "register": "01110101",
+            "target": 1,
+            "valid": true,
+            "group": "and"
+          },
+          {
+            "program": "(F\u0026G).",
+            "register": "00010101",
+            "target": 0,
+            "valid": true,
+            "group": "and"
+          },
+          {
+            "program": "(F\u0026G).",
+            "register": "10110101",
+            "target": 0,
+            "valid": true,
+            "group": "and"
+          }
+        ]
+      },
+      "lookup": {
+        "count": 1024,
+        "correct": 1024,
+        "runtime_errors": 0,
+        "mean_loss": 0.0001621253909705,
+        "failures": []
+      },
+      "nested2": {
+        "count": 7680,
+        "correct": 7542,
+        "runtime_errors": 0,
+        "mean_loss": 0.058122899944580614,
+        "failures": [
+          {
+            "program": "(!(!F)).",
+            "register": "10111010",
+            "target": 0,
+            "valid": true,
+            "group": "nested2"
+          },
+          {
+            "program": "(!(!F)).",
+            "register": "11101010",
+            "target": 0,
+            "valid": true,
+            "group": "nested2"
+          },
+          {
+            "program": "(!(C\u0026A)).",
+            "register": "10100010",
+            "target": 0,
+            "valid": true,
+            "group": "nested2"
+          },
+          {
+            "program": "(!(C\u0026A)).",
+            "register": "11110010",
+            "target": 0,
+            "valid": true,
+            "group": "nested2"
+          },
+          {
+            "program": "(!(D\u0026G)).",
+            "register": "01111010",
+            "target": 0,
+            "valid": true,
+            "group": "nested2"
+          },
+          {
+            "program": "(!(A\u0026E)).",
+            "register": "11101111",
+            "target": 0,
+            "valid": true,
+            "group": "nested2"
+          },
+          {
+            "program": "(!(E|D)).",
+            "register": "11010101",
+            "target": 0,
+            "valid": true,
+            "group": "nested2"
+          },
+          {
+            "program": "(!(E|D)).",
+            "register": "11101001",
+            "target": 0,
+            "valid": true,
+            "group": "nested2"
+          },
+          {
+            "program": "(!(E|D)).",
+            "register": "11101111",
+            "target": 0,
+            "valid": true,
+            "group": "nested2"
+          },
+          {
+            "program": "(!(F|F)).",
+            "register": "11001101",
+            "target": 0,
+            "valid": true,
+            "group": "nested2"
+          },
+          {
+            "program": "(!(C|D)).",
+            "register": "00010011",
+            "target": 0,
+            "valid": true,
+            "group": "nested2"
+          },
+          {
+            "program": "(!(C|D)).",
+            "register": "00010101",
+            "target": 0,
+            "valid": true,
+            "group": "nested2"
+          },
+          {
+            "program": "(!(C|D)).",
+            "register": "00010110",
+            "target": 0,
+            "valid": true,
+            "group": "nested2"
+          },
+          {
+            "program": "(!(C|D)).",
+            "register": "00011001",
+            "target": 0,
+            "valid": true,
+            "group": "nested2"
+          },
+          {
+            "program": "(!(C|D)).",
+            "register": "00011100",
+            "target": 0,
+            "valid": true,
+            "group": "nested2"
+          },
+          {
+            "program": "(!(C|D)).",
+            "register": "00100000",
+            "target": 0,
+            "valid": true,
+            "group": "nested2"
+          },
+          {
+            "program": "(!(C|D)).",
+            "register": "00100011",
+            "target": 0,
+            "valid": true,
+            "group": "nested2"
+          },
+          {
+            "program": "(!(C|D)).",
+            "register": "00100110",
+            "target": 0,
+            "valid": true,
+            "group": "nested2"
+          },
+          {
+            "program": "(!(C|D)).",
+            "register": "00101010",
+            "target": 0,
+            "valid": true,
+            "group": "nested2"
+          },
+          {
+            "program": "(!(C|D)).",
+            "register": "00101100",
+            "target": 0,
+            "valid": true,
+            "group": "nested2"
+          }
+        ]
+      },
+      "nested34": {
+        "count": 8192,
+        "correct": 4600,
+        "runtime_errors": 0,
+        "mean_loss": 3.703133522108911,
+        "failures": [
+          {
+            "program": "(!(C|(!A))).",
+            "register": "01011011",
+            "target": 0,
+            "valid": true,
+            "group": "nested34"
+          },
+          {
+            "program": "(!(C|(!A))).",
+            "register": "01011110",
+            "target": 0,
+            "valid": true,
+            "group": "nested34"
+          },
+          {
+            "program": "(!(C|(!A))).",
+            "register": "10000000",
+            "target": 1,
+            "valid": true,
+            "group": "nested34"
+          },
+          {
+            "program": "(!(C|(!A))).",
+            "register": "10000011",
+            "target": 1,
+            "valid": true,
+            "group": "nested34"
+          },
+          {
+            "program": "(!(C|(!A))).",
+            "register": "10000101",
+            "target": 1,
+            "valid": true,
+            "group": "nested34"
+          },
+          {
+            "program": "(!(C|(!A))).",
+            "register": "10000110",
+            "target": 1,
+            "valid": true,
+            "group": "nested34"
+          },
+          {
+            "program": "(!(C|(!A))).",
+            "register": "10001001",
+            "target": 1,
+            "valid": true,
+            "group": "nested34"
+          },
+          {
+            "program": "(!(C|(!A))).",
+            "register": "10001010",
+            "target": 1,
+            "valid": true,
+            "group": "nested34"
+          },
+          {
+            "program": "(!(C|(!A))).",
+            "register": "10001100",
+            "target": 1,
+            "valid": true,
+            "group": "nested34"
+          },
+          {
+            "program": "(!(C|(!A))).",
+            "register": "10001111",
+            "target": 1,
+            "valid": true,
+            "group": "nested34"
+          },
+          {
+            "program": "(!(C|(!A))).",
+            "register": "10010010",
+            "target": 1,
+            "valid": true,
+            "group": "nested34"
+          },
+          {
+            "program": "(!(C|(!A))).",
+            "register": "10010100",
+            "target": 1,
+            "valid": true,
+            "group": "nested34"
+          },
+          {
+            "program": "(!(C|(!A))).",
+            "register": "10010111",
+            "target": 1,
+            "valid": true,
+            "group": "nested34"
+          },
+          {
+            "program": "(!(C|(!A))).",
+            "register": "10011000",
+            "target": 1,
+            "valid": true,
+            "group": "nested34"
+          },
+          {
+            "program": "(!(C|(!A))).",
+            "register": "10011011",
+            "target": 1,
+            "valid": true,
+            "group": "nested34"
+          },
+          {
+            "program": "(!(C|(!A))).",
+            "register": "10011101",
+            "target": 1,
+            "valid": true,
+            "group": "nested34"
+          },
+          {
+            "program": "(!(C|(!A))).",
+            "register": "10011110",
+            "target": 1,
+            "valid": true,
+            "group": "nested34"
+          },
+          {
+            "program": "(!(C|(!A))).",
+            "register": "10100001",
+            "target": 0,
+            "valid": true,
+            "group": "nested34"
+          },
+          {
+            "program": "(!(C|(!A))).",
+            "register": "10100100",
+            "target": 0,
+            "valid": true,
+            "group": "nested34"
+          },
+          {
+            "program": "(!(C|(!A))).",
+            "register": "10101101",
+            "target": 0,
+            "valid": true,
+            "group": "nested34"
+          }
+        ]
+      },
+      "not": {
+        "count": 1024,
+        "correct": 1023,
+        "runtime_errors": 0,
+        "mean_loss": 0.0026078517252864407,
+        "failures": [
+          {
+            "program": "(!H).",
+            "register": "01101110",
+            "target": 1,
+            "valid": true,
+            "group": "not"
+          }
+        ]
+      },
+      "or": {
+        "count": 2048,
+        "correct": 2033,
+        "runtime_errors": 0,
+        "mean_loss": 0.018326250802355178,
+        "failures": [
+          {
+            "program": "(B|C).",
+            "register": "00101111",
+            "target": 1,
+            "valid": true,
+            "group": "or"
+          },
+          {
+            "program": "(C|B).",
+            "register": "00101111",
+            "target": 1,
+            "valid": true,
+            "group": "or"
+          },
+          {
+            "program": "(C|D).",
+            "register": "00011100",
+            "target": 1,
+            "valid": true,
+            "group": "or"
+          },
+          {
+            "program": "(C|D).",
+            "register": "10010010",
+            "target": 1,
+            "valid": true,
+            "group": "or"
+          },
+          {
+            "program": "(C|D).",
+            "register": "10011000",
+            "target": 1,
+            "valid": true,
+            "group": "or"
+          },
+          {
+            "program": "(C|D).",
+            "register": "10011101",
+            "target": 1,
+            "valid": true,
+            "group": "or"
+          },
+          {
+            "program": "(C|D).",
+            "register": "10011110",
+            "target": 1,
+            "valid": true,
+            "group": "or"
+          },
+          {
+            "program": "(D|C).",
+            "register": "00100011",
+            "target": 1,
+            "valid": true,
+            "group": "or"
+          },
+          {
+            "program": "(D|C).",
+            "register": "00101111",
+            "target": 1,
+            "valid": true,
+            "group": "or"
+          },
+          {
+            "program": "(D|C).",
+            "register": "10101011",
+            "target": 1,
+            "valid": true,
+            "group": "or"
+          },
+          {
+            "program": "(D|C).",
+            "register": "11100110",
+            "target": 1,
+            "valid": true,
+            "group": "or"
+          },
+          {
+            "program": "(D|E).",
+            "register": "01010100",
+            "target": 1,
+            "valid": true,
+            "group": "or"
+          },
+          {
+            "program": "(D|E).",
+            "register": "10001100",
+            "target": 1,
+            "valid": true,
+            "group": "or"
+          },
+          {
+            "program": "(G|F).",
+            "register": "01000101",
+            "target": 1,
+            "valid": true,
+            "group": "or"
+          },
+          {
+            "program": "(G|F).",
+            "register": "10101011",
+            "target": 1,
+            "valid": true,
+            "group": "or"
+          }
+        ]
+      }
+    }
+  }
+}

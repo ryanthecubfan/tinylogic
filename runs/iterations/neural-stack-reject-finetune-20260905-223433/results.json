@@ -1,0 +1,19 @@
+{
+  "evaluation_sha256": "d6300d760e654fa0caba34efdf1631dbbe70e5788c93f1704538143896896f09",
+  "local_errors": 0,
+  "minimum_margin": 0.16008928713740883,
+  "mode": "finetune",
+  "score": {
+    "count": 81763,
+    "correct": 81763,
+    "valid": 26901,
+    "valid_correct": 26901,
+    "invalid": 54862,
+    "rejected": 54862,
+    "runtime_errors": 0,
+    "failures": []
+  },
+  "seconds": 2.94178725,
+  "seed": 1,
+  "updates": 4500
+}
