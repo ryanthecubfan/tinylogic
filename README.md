@@ -153,4 +153,4 @@ project that aren't in this repo; they weren't part of the video.
 
 ## License
 
-Not chosen yet.
+MIT. See [LICENSE](LICENSE).
