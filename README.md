@@ -8,6 +8,9 @@ The code, the training runs and the exact answer checker were all written by
 ChatGPT, working as Ryan's agent, in September 2026. This repo holds the parts of that project the video talks about: the code, the
 saved training runs and the write-ups ChatGPT kept as it went.
 
+**Watch the video:** [TinyLogic on Ry on AI](https://www.youtube.com/watch?v=yG-HB7Ernj4)
+(YouTube, 7 minutes).
+
 **Watch the training happen:** the
 [interactive weight map](https://ryanthecubfan.github.io/Ry-on-AI/playground/2026/11/tinylogic/)
 plays back every weight in the 3,662-weight model as it trains from scratch.
