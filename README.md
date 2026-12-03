@@ -12,7 +12,7 @@ saved training runs and the write-ups ChatGPT kept as it went.
 (YouTube, 7 minutes).
 
 **Watch the training happen:** the
-[interactive weight map](https://ryanthecubfan.github.io/Ry-on-AI/playground/2026/11/tinylogic/)
+[interactive weight map](https://ryanthecubfan.github.io/Ry-on-AI/playground/2026/11/tinylogic/weightmapdemo)
 plays back every weight in the 3,662-weight model as it trains from scratch.
 
 ## What the expressions look like
